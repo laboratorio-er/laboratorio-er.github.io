@@ -7,6 +7,11 @@ numero: 2
 total: 3
 seccion: "temas"
 grupo: "Filosofía y ciencia"
+migas:
+  - label: "II. Temas"
+    slug: "temas"
+  - label: "Filosofía y ciencia"
+    slug: "temas/filosofia-y-ciencia"
 description: "(El \"Cómo\" estratégico)"
 sidebar:
   order: 25

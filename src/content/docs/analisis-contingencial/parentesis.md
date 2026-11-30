@@ -3,7 +3,12 @@ title: "Paréntesis: el libro en mejor calidad"
 tituloOriginal: "=== PARENTESIS ===="
 tipo: "Nota"
 seccion: "analisis-contingencial"
-grupo: "Notas y cierre"
+grupo: "Notas del canal sobre la serie"
+migas:
+  - label: "III. Análisis Contingencial"
+    slug: "analisis-contingencial"
+  - label: "Notas del canal sobre la serie"
+    slug: "analisis-contingencial/notas"
 description: "Hace ya algunos meses hablamos del análisis contingencial."
 sidebar:
   order: 49

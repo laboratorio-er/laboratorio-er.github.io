@@ -4,6 +4,11 @@ tituloOriginal: "[Historia] MINI BIOGRAFÍA DE EMILIO RIBES."
 tipo: "Historia"
 seccion: "ribes"
 grupo: "Biografía"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Biografía"
+    slug: "ribes/biografia"
 cover: "../../../assets/portadas/emilio-ribes.jpg"
 coverAlt: "Emilio Ribes, ilustración en una galería de arte."
 coverEnCuerpo: true

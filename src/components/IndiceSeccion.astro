@@ -1,54 +1,75 @@
 ---
-// Índice de sección o de subgrupo: tarjetas con portada (o la mascota) e insignia.
+// Índice de una sección o carpeta (obra, nivel): descripción y tarjetas.
+// En la página de una obra se muestran las entradas directas y una tarjeta por
+// cada subcarpeta (nivel); las entradas de esa subcarpeta se ven en su índice.
 import { getCollection } from 'astro:content';
 import { Image } from 'astro:assets';
 import estructura from '../data/estructura.json';
 import mascota from '../assets/brand/elefante-mascota-256.png';
 
-interface Props { seccion: string; grupo?: string }
-const { seccion, grupo } = Astro.props;
-const sec = estructura.find((s) => s.slug === seccion)!;
-const grupos = grupo ? sec.grupos.filter((g) => g.slug === grupo) : sec.grupos;
+interface Props { nodo: string }
+const buscar = (ns: any[], slug: string): any => {
+	for (const n of ns) {
+		if (n.kind !== 'entrada' && n.slug === slug) return n;
+		const r = n.hijos && buscar(n.hijos, slug);
+		if (r) return r;
+	}
+};
+const actual = buscar(estructura, Astro.props.nodo);
 const docs = await getCollection('docs');
-const porId = new Map(docs.map((d) => [d.id, d]));
+const porId = new Map(docs.map((d) => [d.id, d.data as any]));
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const href = (slug: string) => `${base}/${slug}/`;
+const aplanar = (n: any): any[] => (n.kind === 'entrada' ? [n, ...n.hijos.flatMap(aplanar)] : n.hijos.flatMap(aplanar));
+const portadaDe = (n: any) => aplanar(n).map((e) => porId.get(e.slug)?.cover).find(Boolean);
+
+const tarjeta = (e: any) => {
+	const d = porId.get(e.slug) ?? {};
+	return { href: href(e.slug), d, titulo: d.title ?? e.label, carpeta: false };
+};
+const tarjetaCarpeta = (c: any) => ({
+	href: href(c.slug),
+	d: { cover: portadaDe(c), coverAlt: '', tipo: c.obra ? 'Obra' : 'Carpeta' },
+	titulo: c.label,
+	carpeta: true,
+	extra: `${aplanar(c).length} ${aplanar(c).length === 1 ? 'entrada' : 'entradas'}`,
+});
+// Hijos directos: entrada (con sus ejemplos debajo, no como carpetas) o subcarpeta.
+const items: any[] = [];
+for (const h of actual.hijos) {
+	if (h.kind === 'entrada') {
+		items.push(tarjeta(h));
+		for (const n of h.hijos) items.push(tarjeta(n));
+	} else {
+		items.push(tarjetaCarpeta(h));
+	}
+}
 ---
 
-<p class="er-intro">{grupo ? grupos[0].descripcion : sec.descripcion}</p>
+<p class="er-intro">{actual.descripcion}</p>
+{actual.nota && <p class="er-nota">{actual.nota}</p>}
 
 {
-	grupos.map((g) => (
-		<section class="er-grupo-bloque">
-			{!grupo && (
-				<h2>
-					{g.pagina ? <a href={href(g.pagina)}>{g.label}</a> : g.label}
-				</h2>
-			)}
-			{!grupo && <p class="er-grupo-desc">{g.descripcion}</p>}
-			<ul class="er-portadas not-content">
-				{g.entradas.map((e) => {
-					const doc = porId.get(e.slug);
-					const d: any = doc?.data ?? {};
-					return (
-						<li>
-							<a class="er-index-card" href={href(e.slug)}>
-								{d.cover ? (
-									<Image src={d.cover} alt={d.coverAlt ?? ''} width={360} />
-								) : (
-									<span class="er-card-sin-portada">
-										<img src={mascota.src} alt="" width="120" />
-									</span>
-								)}
-								<span class="er-card-texto">
-									{d.tipo && <span class="er-badge">{d.tipo}</span>}
-									<span class="er-card-titulo">{d.title ?? e.label}</span>
-								</span>
-							</a>
-						</li>
-					);
-				})}
-			</ul>
-		</section>
-	))
+	items.length > 0 && (
+		<ul class="er-portadas not-content">
+			{items.map((t) => (
+				<li>
+					<a class="er-index-card" href={t.href}>
+						{t.d.cover ? (
+							<Image src={t.d.cover} alt={t.d.coverAlt ?? ''} width={360} />
+						) : (
+							<span class="er-card-sin-portada">
+								<img src={mascota.src} alt="" width="120" />
+							</span>
+						)}
+						<span class="er-card-texto">
+							{t.d.tipo && <span class="er-badge">{t.d.tipo}</span>}
+							<span class="er-card-titulo">{t.titulo}</span>
+							{t.extra && <span class="er-card-extra">{t.extra}</span>}
+						</span>
+					</a>
+				</li>
+			))}
+		</ul>
+	)
 }

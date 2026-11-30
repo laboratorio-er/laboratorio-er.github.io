@@ -3,10 +3,15 @@ title: "Interludio"
 tituloOriginal: "Interludio. Respiren, ahorita seguimos con el AC"
 tipo: "Nota"
 seccion: "analisis-contingencial"
-grupo: "Pasos 1 a 5"
+grupo: "Notas del canal sobre la serie"
+migas:
+  - label: "III. Análisis Contingencial"
+    slug: "analisis-contingencial"
+  - label: "Notas del canal sobre la serie"
+    slug: "analisis-contingencial/notas"
 description: "Uno de nuestros colaboradores quiere compartirles un comentario interesante, de una de sus lecturas."
 sidebar:
-  order: 42
+  order: 48
 ---
 Uno de nuestros colaboradores quiere compartirles un comentario interesante, de una de sus lecturas.
 

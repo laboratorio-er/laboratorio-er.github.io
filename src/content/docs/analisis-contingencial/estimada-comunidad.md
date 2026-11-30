@@ -3,7 +3,12 @@ title: "Estimada comunidad (cierre de la serie)"
 tituloOriginal: "ESTIMADA COMUNIDAD."
 tipo: "Nota"
 seccion: "analisis-contingencial"
-grupo: "Notas y cierre"
+grupo: "Notas del canal sobre la serie"
+migas:
+  - label: "III. Análisis Contingencial"
+    slug: "analisis-contingencial"
+  - label: "Notas del canal sobre la serie"
+    slug: "analisis-contingencial/notas"
 cover: "../../../assets/portadas/analisis-contingencial-laboratorio.jpg"
 coverAlt: "Ilustración del elefantito leyendo «Análisis Contingencial», de Ma. Lourdes Rodríguez Campuzano."
 coverEnCuerpo: true

@@ -3,7 +3,12 @@ title: "Bibliografía que sustenta el Análisis Contingencial"
 tituloOriginal: "[Libro] BIBLIOGRÁFIA QUE SUSTENTA EL ANÁLISIS CONTINGENCIAL"
 tipo: "Libro"
 seccion: "analisis-contingencial"
-grupo: "Introducción"
+grupo: "Presentación de la obra"
+migas:
+  - label: "III. Análisis Contingencial"
+    slug: "analisis-contingencial"
+  - label: "Presentación de la obra"
+    slug: "analisis-contingencial/presentacion"
 description: "[Enlace] Primer artículo, de análisis Contingencial, el origen:"
 sidebar:
   order: 36

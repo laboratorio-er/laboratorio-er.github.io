@@ -3,13 +3,20 @@ title: "Ejemplo final integrador"
 tituloOriginal: "EJEMPLO FINAL, FINAL, AHORA ESTE SI ES EL EJEMPLO MAXIMO FINAL DEFINITIVO ASDASDASD .DOCX"
 tipo: "Ejemplo"
 serie: "Nivel 3. Contactos funcionales"
-numero: 10
+numero: 11
 total: 11
 seccion: "ribes"
 grupo: "Nivel 3. Contactos funcionales"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
+  - label: "Nivel 3. Contactos funcionales"
+    slug: "ribes/tp/nivel-3"
 description: "Estás en el jardín y sientes el calor del sol en tu piel, por lo que sudas (comportamiento biológico). Ves la planta"
 sidebar:
-  order: 92
+  order: 93
 ---
 Estás en el jardín y sientes el calor del sol en tu piel, por lo que sudas (comportamiento biológico). Ves la planta marchita y sientes desagrado. Simplemente reaccionas a los estímulos (luz, temperatura) tal como se presentan. **CONTINGENCIAS DE ACOPLAMIENTO**
 

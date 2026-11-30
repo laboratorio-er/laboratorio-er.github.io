@@ -4,6 +4,11 @@ tituloOriginal: "[Comentario Admin] EL EVENTO PRIVADO."
 tipo: "Comentario"
 seccion: "temas"
 grupo: "Conceptos en la vida diaria"
+migas:
+  - label: "II. Temas"
+    slug: "temas"
+  - label: "Conceptos en la vida diaria"
+    slug: "temas/conceptos-basicos"
 cover: "../../../assets/portadas/evento-privado.jpg"
 coverAlt: "La interconducta del «evento privado»: regulación social y cultural."
 coverEnCuerpo: true

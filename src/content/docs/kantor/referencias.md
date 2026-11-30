@@ -3,7 +3,12 @@ title: "Referencias"
 tituloOriginal: "[Cita]Referencias :"
 tipo: "Cita"
 seccion: "kantor"
-grupo: "Referencias y cierre"
+grupo: "Referencias"
+migas:
+  - label: "I. J. R. Kantor"
+    slug: "kantor"
+  - label: "Referencias"
+    slug: "kantor/referencias"
 description: "(En un futuro no lejano les pondré un drive con los documentos en la descripción del Canal)"
 sidebar:
   order: 15

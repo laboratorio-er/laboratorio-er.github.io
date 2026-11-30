@@ -4,6 +4,11 @@ tituloOriginal: "[Enlace] Link directo a:"
 tipo: "Enlace"
 seccion: "temas"
 grupo: "Aplicaciones"
+migas:
+  - label: "II. Temas"
+    slug: "temas"
+  - label: "Aplicaciones"
+    slug: "temas/aplicaciones"
 description: "Cordero-Beltrán, I. (2022). Relaciones de liderazgo desde la perspectiva interconductual: La influencia social y la"
 sidebar:
   order: 30

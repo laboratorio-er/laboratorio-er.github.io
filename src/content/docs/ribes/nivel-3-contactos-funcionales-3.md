@@ -7,6 +7,13 @@ numero: 3
 total: 11
 seccion: "ribes"
 grupo: "Nivel 3. Contactos funcionales"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
+  - label: "Nivel 3. Contactos funcionales"
+    slug: "ribes/tp/nivel-3"
 description: "CONTINGENCIAS DE ACOPLAMIENTO"
 sidebar:
   order: 73

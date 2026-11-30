@@ -7,6 +7,13 @@ numero: 1
 total: 2
 seccion: "ribes"
 grupo: "Nivel 2. Categorías explicativas"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
+  - label: "Nivel 2. Categorías explicativas"
+    slug: "ribes/tp/nivel-2"
 description: "LAS CAUSAS ARISTOTELICAS"
 sidebar:
   order: 68

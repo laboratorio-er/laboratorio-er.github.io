@@ -4,6 +4,11 @@ tituloOriginal: "[Comentario Admin] ¿Y DONDE ESTÁ MI QUESO (REFORZADOR)?"
 tipo: "Comentario"
 seccion: "temas"
 grupo: "Conceptos en la vida diaria"
+migas:
+  - label: "II. Temas"
+    slug: "temas"
+  - label: "Conceptos en la vida diaria"
+    slug: "temas/conceptos-basicos"
 cover: "../../../assets/portadas/reforzador-queso.jpg"
 coverAlt: "¿Y dónde está mi queso (reforzador)?: el laboratorio y el campo."
 coverEnCuerpo: true

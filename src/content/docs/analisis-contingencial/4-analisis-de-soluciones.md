@@ -6,10 +6,15 @@ serie: "Análisis Contingencial"
 numero: 4
 total: 5
 seccion: "analisis-contingencial"
-grupo: "Pasos 1 a 5"
+grupo: "Pasos del método"
+migas:
+  - label: "III. Análisis Contingencial"
+    slug: "analisis-contingencial"
+  - label: "Pasos del método"
+    slug: "analisis-contingencial/pasos"
 description: "El objetivo principal del Análisis de Soluciones es delinear los elementos considerados para la toma de"
 sidebar:
-  order: 46
+  order: 45
 ---
 El objetivo principal del Análisis de Soluciones es **delinear los elementos considerados para la toma de decisiones relevantes que conduzcan al cambio conductual**.
 

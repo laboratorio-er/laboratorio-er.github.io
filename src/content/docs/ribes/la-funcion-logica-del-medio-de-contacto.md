@@ -3,10 +3,15 @@ title: "La función lógica del medio de contacto"
 tituloOriginal: "[Artículo] LA FUNCIÓN LÓGICA DEL MEDIO DE CONTACTO"
 tipo: "Artículo"
 seccion: "ribes"
-grupo: "La obra: plan y primer capítulo"
+grupo: "Obra: Teoría de la Psicología (TP)"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
 description: "> Recomendación de artículo"
 sidebar:
-  order: 60
+  order: 61
 ---
 > Recomendación de artículo
 

@@ -7,9 +7,16 @@ numero: 3
 total: 3
 seccion: "roca"
 grupo: "Nivel 3. Modelo de campo y taxonomía"
+migas:
+  - label: "V. Josep Roca i Balasch"
+    slug: "roca"
+  - label: "Obra: Psicología, una introducción teórica"
+    slug: "roca/introduccion-teorica"
+  - label: "Nivel 3. Modelo de campo y taxonomía"
+    slug: "roca/introduccion-teorica/nivel-3"
 description: "El primer objetivo de una ciencia funcional es definir qué tipo de fenómenos estudia, puesto que esto significa"
 sidebar:
-  order: 115
+  order: 111
 ---
 El primer objetivo de una ciencia funcional es definir qué tipo de fenómenos estudia, puesto que esto significa identificarlos y mostrarlos como diferentes respecto de otros fenómenos naturales.
 

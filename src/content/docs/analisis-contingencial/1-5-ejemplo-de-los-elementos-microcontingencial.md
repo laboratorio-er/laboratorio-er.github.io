@@ -6,7 +6,14 @@ serie: "Análisis Contingencial"
 numero: 1
 total: 5
 seccion: "analisis-contingencial"
-grupo: "Pasos 1 a 5"
+grupo: "Paso 1. Análisis microcontingencial"
+migas:
+  - label: "III. Análisis Contingencial"
+    slug: "analisis-contingencial"
+  - label: "Pasos del método"
+    slug: "analisis-contingencial/pasos"
+  - label: "Paso 1. Análisis microcontingencial"
+    slug: "analisis-contingencial/1-analisis-microcontingencial"
 description: "Para hacerlo de forma dinámica realizaremos una localización de los elementos en un reporte situacional ficticio."
 sidebar:
   order: 38

@@ -3,7 +3,12 @@ title: "Enlaces del canal"
 tituloOriginal: "Enlaces"
 tipo: "Enlace"
 seccion: "cierre"
-grupo: "Cierre del canal"
+grupo: "Cierre"
+migas:
+  - label: "Avisos y cierre del canal"
+    slug: "cierre"
+  - label: "Cierre"
+    slug: "cierre/cierre"
 description: "https://ngl.link/intercomducteams"
 sidebar:
   order: 117

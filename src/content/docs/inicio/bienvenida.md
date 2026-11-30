@@ -3,7 +3,10 @@ title: "Bienvenida al canal"
 tituloOriginal: "Bienvenida"
 tipo: "Nota"
 seccion: "inicio"
-grupo: "Presentación"
+grupo: "Inicio"
+migas:
+  - label: "Inicio"
+    slug: "inicio"
 description: "La conducta, como evento psicológico, debe entenderse como interconducta (Kantor, 1924), que significa la"
 sidebar:
   order: 1

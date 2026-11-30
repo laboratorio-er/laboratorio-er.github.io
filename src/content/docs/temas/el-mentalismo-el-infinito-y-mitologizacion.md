@@ -4,6 +4,11 @@ tituloOriginal: "[Historia] EL MENTALISMO. El infinito y Mitologización."
 tipo: "Historia"
 seccion: "temas"
 grupo: "Filosofía y ciencia"
+migas:
+  - label: "II. Temas"
+    slug: "temas"
+  - label: "Filosofía y ciencia"
+    slug: "temas/filosofia-y-ciencia"
 description: "El mentalismo le confiere potencia causal asumiendo que las acciones humanas son el resultado de lo que sucede"
 sidebar:
   order: 23

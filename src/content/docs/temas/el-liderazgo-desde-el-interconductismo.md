@@ -4,6 +4,11 @@ tituloOriginal: "[Artículo] EL LIDERAZGO DESDE EL INTERCONDUCTISMO."
 tipo: "Artículo"
 seccion: "temas"
 grupo: "Aplicaciones"
+migas:
+  - label: "II. Temas"
+    slug: "temas"
+  - label: "Aplicaciones"
+    slug: "temas/aplicaciones"
 description: "Cordero-Beltrán, I."
 sidebar:
   order: 29

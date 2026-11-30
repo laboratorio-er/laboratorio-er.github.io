@@ -3,7 +3,12 @@ title: "Sobre el canal"
 tituloOriginal: "Sobre el canal"
 tipo: "Nota"
 seccion: "cierre"
-grupo: "Cierre del canal"
+grupo: "Cierre"
+migas:
+  - label: "Avisos y cierre del canal"
+    slug: "cierre"
+  - label: "Cierre"
+    slug: "cierre/cierre"
 description: "Una de las razones por las que se creó un canal y no un grupo es por que ESTO NO ES UNA DEMOCRACIA, no"
 sidebar:
   order: 120

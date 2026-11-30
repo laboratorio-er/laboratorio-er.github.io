@@ -4,9 +4,14 @@ tituloOriginal: "[Concepto] LIMITE DE CAMPO"
 tipo: "Concepto"
 seccion: "kantor"
 grupo: "Conceptos del campo interconductual"
+migas:
+  - label: "I. J. R. Kantor"
+    slug: "kantor"
+  - label: "Conceptos del campo interconductual"
+    slug: "kantor/conceptos"
 description: "Definición"
 sidebar:
-  order: 9
+  order: 8
 ---
 Definición
 

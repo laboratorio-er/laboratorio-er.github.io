@@ -4,9 +4,14 @@ tituloOriginal: "[Concepto] MEDIO DE CONTACTO."
 tipo: "Concepto"
 seccion: "kantor"
 grupo: "Conceptos del campo interconductual"
+migas:
+  - label: "I. J. R. Kantor"
+    slug: "kantor"
+  - label: "Conceptos del campo interconductual"
+    slug: "kantor/conceptos"
 description: "La interacción ER solo es posible a través de un Medio."
 sidebar:
-  order: 6
+  order: 5
 ---
 La interacción ER solo es posible a través de un Medio.
 

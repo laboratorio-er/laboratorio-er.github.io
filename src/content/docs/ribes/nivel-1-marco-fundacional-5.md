@@ -7,9 +7,16 @@ numero: 5
 total: 6
 seccion: "ribes"
 grupo: "Nivel 1. Marco fundacional"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
+  - label: "Nivel 1. Marco fundacional"
+    slug: "ribes/tp/nivel-1"
 description: "CONTINGENCIA DE OCURRENCIA Y CONTINGENCIA DE FUNCIÓN."
 sidebar:
-  order: 65
+  order: 66
 ---
 **CONTINGENCIA DE OCURRENCIA Y CONTINGENCIA DE FUNCIÓN**.
 

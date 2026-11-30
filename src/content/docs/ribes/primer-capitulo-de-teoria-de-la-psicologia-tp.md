@@ -3,10 +3,15 @@ title: "Primer capítulo de Teoría de la Psicología"
 tituloOriginal: "[Concepto] PRIMER CAPITULO DE TEORIA DE LA PSICOLOGÍA (TP)"
 tipo: "Concepto"
 seccion: "ribes"
-grupo: "La obra: plan y primer capítulo"
+grupo: "Obra: Teoría de la Psicología (TP)"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
 description: "LOS FENÓMENOS PSICOLÓGICOS Y EL LENGUAJE ORDINARIO."
 sidebar:
-  order: 59
+  order: 60
 ---
 ### LOS FENÓMENOS PSICOLÓGICOS Y EL LENGUAJE ORDINARIO.
 

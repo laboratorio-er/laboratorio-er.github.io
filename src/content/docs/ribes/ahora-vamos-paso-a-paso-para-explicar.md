@@ -4,6 +4,13 @@ tituloOriginal: "Ahora vamos paso a paso, para explicar."
 tipo: "Comentario"
 seccion: "ribes"
 grupo: "Nivel 2. Categorías explicativas"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
+  - label: "Nivel 2. Categorías explicativas"
+    slug: "ribes/tp/nivel-2"
 description: "> Ojo al dato, antes de que continúes con esto, debes tener claro que no debes echarle tanta cabeza ahorita a la"
 sidebar:
   order: 70

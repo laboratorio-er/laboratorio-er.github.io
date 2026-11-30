@@ -4,9 +4,14 @@ tituloOriginal: "[Comentario Admin] DIFERENCIAS ENTRE SEGMENTO CONDUCTUAL, HISTO
 tipo: "Comentario"
 seccion: "kantor"
 grupo: "Conceptos del campo interconductual"
+migas:
+  - label: "I. J. R. Kantor"
+    slug: "kantor"
+  - label: "Conceptos del campo interconductual"
+    slug: "kantor/conceptos"
 description: "Los 3 conceptos observan las mismas interacciones: Funcion E-R, Medio de contacto, Limite de campo, Factores"
 sidebar:
-  order: 13
+  order: 12
 ---
 Los 3 conceptos observan las mismas interacciones: Funcion E-R, Medio de contacto, Limite de campo, Factores ambientales, segmentos posteriores (Historia interconductual), por eso luego las personas lo usan como sinonimo pero son diferentes:
 

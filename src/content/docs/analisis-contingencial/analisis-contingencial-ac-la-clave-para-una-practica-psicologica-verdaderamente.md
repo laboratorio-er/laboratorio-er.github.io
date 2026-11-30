@@ -3,7 +3,12 @@ title: "Análisis Contingencial (AC): ¿la clave para una práctica psicológica
 tituloOriginal: "[Concepto] Análisis Contingencial (AC): ¿La clave para una práctica psicológica verdaderamente científica y contextualizada?"
 tipo: "Concepto"
 seccion: "analisis-contingencial"
-grupo: "Introducción"
+grupo: "Presentación de la obra"
+migas:
+  - label: "III. Análisis Contingencial"
+    slug: "analisis-contingencial"
+  - label: "Presentación de la obra"
+    slug: "analisis-contingencial/presentacion"
 cover: "../../../assets/portadas/analisis-contingencial-libro.jpg"
 coverAlt: "El elefante lee el libro Análisis Contingencial, de Ma. Lourdes Rodríguez Campuzano."
 coverEnCuerpo: true

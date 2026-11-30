@@ -3,10 +3,15 @@ title: "Ejemplos didácticos"
 tituloOriginal: "EJEMPLOS DIDACTICOS"
 tipo: "Ejemplo"
 seccion: "roca"
-grupo: "Ejemplos"
+grupo: "Obra: Psicología, una introducción teórica"
+migas:
+  - label: "V. Josep Roca i Balasch"
+    slug: "roca"
+  - label: "Obra: Psicología, una introducción teórica"
+    slug: "roca/introduccion-teorica"
 description: "De forma estricta, estos ejemplos, son contra intuitivos. Dijimos que la teoría se basa en puras cuestiones"
 sidebar:
-  order: 116
+  order: 112
 ---
 De forma estricta, estos ejemplos, son contra intuitivos. Dijimos que la teoría se basa en puras cuestiones funcionales y no morfológicas.
 

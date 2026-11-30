@@ -4,9 +4,14 @@ tituloOriginal: "[Concepto] FACTORES AMBIENTALES (CONTEXTUALES)"
 tipo: "Concepto"
 seccion: "kantor"
 grupo: "Conceptos del campo interconductual"
+migas:
+  - label: "I. J. R. Kantor"
+    slug: "kantor"
+  - label: "Conceptos del campo interconductual"
+    slug: "kantor/conceptos"
 description: "Definición"
 sidebar:
-  order: 8
+  order: 7
 ---
 Definición
 

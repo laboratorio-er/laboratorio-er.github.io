@@ -4,6 +4,11 @@ tituloOriginal: "[Comentario Admin] ¿QUÉ ES ELPENSAMIENTO?"
 tipo: "Comentario"
 seccion: "temas"
 grupo: "Conceptos en la vida diaria"
+migas:
+  - label: "II. Temas"
+    slug: "temas"
+  - label: "Conceptos en la vida diaria"
+    slug: "temas/conceptos-basicos"
 description: "UNA EXPLICACIÓN INTERCONDUCTUAL."
 sidebar:
   order: 19

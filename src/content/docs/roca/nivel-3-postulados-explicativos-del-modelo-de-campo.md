@@ -7,9 +7,16 @@ numero: 2
 total: 3
 seccion: "roca"
 grupo: "Nivel 3. Modelo de campo y taxonomía"
+migas:
+  - label: "V. Josep Roca i Balasch"
+    slug: "roca"
+  - label: "Obra: Psicología, una introducción teórica"
+    slug: "roca/introduccion-teorica"
+  - label: "Nivel 3. Modelo de campo y taxonomía"
+    slug: "roca/introduccion-teorica/nivel-3"
 description: "Roca desarrolla a detalle 11 postulados que sustentan el modelo explicativo de campo y definen científicamente"
 sidebar:
-  order: 113
+  order: 109
 ---
 Roca desarrolla a detalle **11 postulados** que sustentan el modelo explicativo de campo y definen científicamente los fenómenos psicológicos.
 

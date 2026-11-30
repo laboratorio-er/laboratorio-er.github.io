@@ -7,6 +7,13 @@ numero: 2
 total: 4
 seccion: "ribes"
 grupo: "Nivel 4. Factores adicionales y medidas molares"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
+  - label: "Nivel 4. Factores adicionales y medidas molares"
+    slug: "ribes/tp/nivel-4"
 description: "Las dimensiones que hablamos en la nota anterior no son simples metricas, sino indicadores del Campo"
 sidebar:
   order: 95

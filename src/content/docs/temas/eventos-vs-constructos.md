@@ -4,6 +4,11 @@ tituloOriginal: "EVENTOS VS. CONSTRUCTOS"
 tipo: "Comentario"
 seccion: "temas"
 grupo: "Conceptos en la vida diaria"
+migas:
+  - label: "II. Temas"
+    slug: "temas"
+  - label: "Conceptos en la vida diaria"
+    slug: "temas/conceptos-basicos"
 cover: "../../../assets/portadas/eventos-vs-constructos.jpg"
 coverAlt: "Infografía «El evento vs. el constructo»: realidad bruta y herramienta de abstracción."
 coverEnCuerpo: true

@@ -4,6 +4,11 @@ tituloOriginal: "[Comentario Admin] ¿QUE ES EL DUELO PARA EL INTERCONDUCTISMO?"
 tipo: "Comentario"
 seccion: "temas"
 grupo: "Aplicaciones"
+migas:
+  - label: "II. Temas"
+    slug: "temas"
+  - label: "Aplicaciones"
+    slug: "temas/aplicaciones"
 description: "Una propuesta explicativa de las 5 etapas."
 sidebar:
   order: 33

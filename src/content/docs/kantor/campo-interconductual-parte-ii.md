@@ -7,9 +7,14 @@ numero: 2
 total: 2
 seccion: "kantor"
 grupo: "Conceptos del campo interconductual"
+migas:
+  - label: "I. J. R. Kantor"
+    slug: "kantor"
+  - label: "Conceptos del campo interconductual"
+    slug: "kantor/conceptos"
 description: "Componentes del Campo interconductual:"
 sidebar:
-  order: 7
+  order: 6
 ---
 Componentes del Campo interconductual:
 

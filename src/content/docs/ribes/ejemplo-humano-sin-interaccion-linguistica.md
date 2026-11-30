@@ -6,7 +6,16 @@ serie: "Nivel 3. Contactos funcionales"
 numero: 7
 total: 11
 seccion: "ribes"
-grupo: "Nivel 3. Contactos funcionales"
+grupo: "Parte 7. Contacto de comparación"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
+  - label: "Nivel 3. Contactos funcionales"
+    slug: "ribes/tp/nivel-3"
+  - label: "Parte 7. Contacto de comparación"
+    slug: "ribes/nivel-3-contactos-funcionales-7"
 description: "Un artesano que, trabajando en silencio, busca entre un montón de trozos de madera aquel que sea el más recto y"
 sidebar:
   order: 85

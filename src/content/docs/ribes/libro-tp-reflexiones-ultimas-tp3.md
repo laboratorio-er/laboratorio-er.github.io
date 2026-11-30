@@ -3,7 +3,12 @@ title: "Libro: TP Reflexiones últimas (TP3)"
 tituloOriginal: "[Comentario Admin] LIBRO: TP Reflexiones ultimas TP3"
 tipo: "Comentario"
 seccion: "ribes"
-grupo: "Corolarios y reflexiones"
+grupo: "Obra: Teoría de la Psicología, Reflexiones últimas (TP3)"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología, Reflexiones últimas (TP3)"
+    slug: "ribes/tp3"
 description: "Con este libro cerramos la teoría Ribesiana de la teoría de la Psicología. Y con ello concluimos tambien este viaje"
 sidebar:
   order: 99

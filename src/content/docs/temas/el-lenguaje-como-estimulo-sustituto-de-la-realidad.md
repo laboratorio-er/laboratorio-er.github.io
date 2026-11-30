@@ -4,6 +4,11 @@ tituloOriginal: "[Comentario Admin] EL LENGUAJE COMO ESTÍMULO SUSTITUTO DE LA R
 tipo: "Comentario"
 seccion: "temas"
 grupo: "Conceptos en la vida diaria"
+migas:
+  - label: "II. Temas"
+    slug: "temas"
+  - label: "Conceptos en la vida diaria"
+    slug: "temas/conceptos-basicos"
 cover: "../../../assets/portadas/lenguaje-estimulo-sustituto.jpg"
 coverAlt: "El lenguaje como estímulo sustituto de la realidad (Man-Sah-Nah)."
 coverEnCuerpo: true

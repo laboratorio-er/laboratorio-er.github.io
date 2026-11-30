@@ -6,7 +6,12 @@ serie: "Análisis Contingencial"
 numero: 1
 total: 5
 seccion: "analisis-contingencial"
-grupo: "Pasos 1 a 5"
+grupo: "Pasos del método"
+migas:
+  - label: "III. Análisis Contingencial"
+    slug: "analisis-contingencial"
+  - label: "Pasos del método"
+    slug: "analisis-contingencial/pasos"
 description: "Microcontingencia: Relaciones inmediatas en la interacción."
 sidebar:
   order: 37

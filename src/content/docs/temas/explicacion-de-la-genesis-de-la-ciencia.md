@@ -7,6 +7,11 @@ numero: 1
 total: 3
 seccion: "temas"
 grupo: "Filosofía y ciencia"
+migas:
+  - label: "II. Temas"
+    slug: "temas"
+  - label: "Filosofía y ciencia"
+    slug: "temas/filosofia-y-ciencia"
 cover: "../../../assets/portadas/genesis-de-la-ciencia.jpg"
 coverAlt: "Infografía «Génesis de la ciencia»: fundamentos, marcos y práctica."
 coverEnCuerpo: true

@@ -4,6 +4,11 @@ tituloOriginal: "[Comentario Admin]LA INEFICIENCIA DEL DUALISMO Y LA INEXISTENCI
 tipo: "Comentario"
 seccion: "temas"
 grupo: "Filosofía y ciencia"
+migas:
+  - label: "II. Temas"
+    slug: "temas"
+  - label: "Filosofía y ciencia"
+    slug: "temas/filosofia-y-ciencia"
 description: "El dualismo y el mentalismo son considerados \"malos\" o problemáticos dentro de ciertas perspectivas de la"
 sidebar:
   order: 22

@@ -4,9 +4,14 @@ tituloOriginal: "[Concepto] FUNCION DE ESTIMULO Y FUNCION DE RESPUESTA"
 tipo: "Concepto"
 seccion: "kantor"
 grupo: "Conceptos del campo interconductual"
+migas:
+  - label: "I. J. R. Kantor"
+    slug: "kantor"
+  - label: "Conceptos del campo interconductual"
+    slug: "kantor/conceptos"
 description: "E↔R"
 sidebar:
-  order: 5
+  order: 4
 ---
 E↔R
 

@@ -1,6 +1,8 @@
-"""Aplica scripts/estructura.py: genera la tabla de títulos, reescribe SOLO el
-frontmatter de cada publicación (el cuerpo no se toca), genera
-src/data/estructura.json y las páginas índice de sección y subgrupo.
+"""Aplica scripts/estructura.py (árbol de secciones > carpetas > entradas):
+- genera scripts/cambios-titulos.md,
+- reescribe SOLO el frontmatter de cada publicación (el cuerpo no se toca),
+- genera src/data/estructura.json (menú lateral e índices),
+- regenera las páginas índice de sección y de carpeta.
 Uso: python3 scripts/aplicar_estructura.py [--solo-tabla]"""
 import json, re, sys
 from pathlib import Path
@@ -10,8 +12,9 @@ DOCS = ROOT / 'src/content/docs'
 sys.path.insert(0, str(ROOT / 'scripts'))
 from estructura import SECCIONES  # noqa
 
+q = lambda s: json.dumps(s, ensure_ascii=False)
+
 def split(text):
-    assert text.startswith('---\n')
     end = text.index('\n---\n', 3)
     return text[4:end], text[end + 5:]
 
@@ -20,114 +23,121 @@ def fm_get(fm, key):
     if not m:
         return None
     v = m.group(1).strip()
-    if v.startswith('"'):
-        return json.loads(v)
-    return v.strip("'")
+    return json.loads(v) if v.startswith('"') else v.strip("'")
 
-def sidebar_label(titulo):
-    return re.sub(r'^Nivel \d+ · ', '', titulo)
+def label_de(ent):
+    if ent.get('label'):
+        return ent['label']
+    t = re.sub(r'^Nivel \d+(?: · |, )', '', ent['titulo'])
+    m = re.match(r'^(Acoplamiento|Alteración|Comparación|Extensión|Transformación): (.*)$', t)
+    if m:
+        t = m.group(2)
+    return t[0].upper() + t[1:]
 
-def q(s):
-    return json.dumps(s, ensure_ascii=False)
+entradas, carpetas, arbol = [], [], []
 
-# ---------- recolectar ----------
-filas = []
+def walk(nodo, page_path, migas, seccion):
+    """Devuelve el nodo JSON para el menú."""
+    if nodo['kind'] == 'entrada':
+        ent = dict(nodo, migas=list(migas), seccion=seccion['slug'], seccionLabel=seccion['label'],
+                   orden=len(entradas) + 1, ubicacion=' › '.join(m['label'] for m in migas))
+        entradas.append(ent)
+        hijos_migas = migas + [{'label': label_de(nodo), 'slug': nodo['slug']}]
+        hijos = [walk(h, page_path, hijos_migas, seccion) for h in nodo['hijos']]
+        return {'kind': 'entrada', 'slug': nodo['slug'], 'label': label_de(nodo), 'hijos': hijos}
+    path = f"{page_path}/{nodo['slug']}" if nodo['kind'] == 'carpeta' else nodo['slug']
+    mig = migas + [{'label': nodo['label'], 'slug': path}]
+    hijos = [walk(h, path, mig, seccion) for h in nodo['hijos']]
+    j = {'kind': nodo['kind'], 'slug': path, 'label': nodo['label'], 'descripcion': nodo['descripcion'],
+         'obra': nodo.get('obra', False), 'nota': nodo.get('nota'), 'hijos': hijos}
+    carpetas.append(dict(j, migas=migas, seccion=seccion['slug']))
+    return j
+
 for s in SECCIONES:
-    for gi, g in enumerate(s['grupos']):
-        for i, (slug, tipo, titulo, serie, num, tot) in enumerate(g['entradas']):
-            path = DOCS / f'{slug}.md'
-            fm, body = split(path.read_text())
-            orig = fm_get(fm, 'tituloOriginal') or fm_get(fm, 'title')
-            filas.append(dict(slug=slug, path=path, fm=fm, body=body, tipo=tipo, titulo=titulo,
-                              serie=serie, numero=num, total=tot, orig=orig,
-                              seccion=s['slug'], seccionLabel=s['label'],
-                              grupo=g['slug'], grupoLabel=g['label'], orden=len(filas) + 1))
+    arbol.append(walk(s, '', [], s))
 
 # ---------- tabla ----------
-lines = ['# Cambios de títulos', '',
-         'Tabla para revisión. El cuerpo de cada publicación no cambia; solo el título mostrado, el tipo, la serie y el orden. El título original de WhatsApp queda en el frontmatter (`tituloOriginal`) y visible arriba de cada entrada.', '',
-         '| # | Título original (WhatsApp) | Título nuevo | Tipo | Serie | Sección / subgrupo | URL (sin cambios) |',
-         '|---|---|---|---|---|---|---|']
-for f in filas:
-    serie = f"{f['serie']} {f['numero']}/{f['total']}" if f['serie'] else ''
-    esc = lambda t: (t or '').replace('|', '\\|')
-    lines.append(f"| {f['orden']} | {esc(f['orig'])} | {esc(f['titulo'])} | {f['tipo']} | {esc(serie)} | {f['seccionLabel']} / {f['grupoLabel']} | `/{f['slug']}/` |")
-lines += ['', 'Las páginas de Conceptos y Diagramas siguen existiendo en sus URLs, pero ya no aparecen en el menú ni en la portada. RB-1 y RB-2 se muestran dentro de Ribes → Actualizaciones conceptuales.', '']
-(ROOT / 'scripts/cambios-titulos.md').write_text('\n'.join(lines))
-print('tabla:', len(filas), 'filas')
+for ent in entradas:
+    fm, body = split((DOCS / f"{ent['slug']}.md").read_text())
+    ent['orig'] = fm_get(fm, 'tituloOriginal') or fm_get(fm, 'title')
+    ent['fm'], ent['body'] = fm, body
+esc = lambda t: (t or '').replace('|', '\\|')
+L = ['# Cambios de títulos y ubicación', '',
+     'El cuerpo de cada publicación no cambia: solo el título mostrado, el tipo, la serie y la ubicación en el menú. El título original de WhatsApp queda en `tituloOriginal` y se muestra bajo el título. Ninguna URL cambió.', '',
+     '| # | Título original (WhatsApp) | Título nuevo | Tipo | Serie | Ubicación (Autor › Obra › Nivel) | URL |',
+     '|---|---|---|---|---|---|---|']
+for ent in entradas:
+    serie = f"{ent['serie']} {ent['numero']}/{ent['total']}" if ent['serie'] else ''
+    L.append(f"| {ent['orden']} | {esc(ent['orig'])} | {esc(ent['titulo'])} | {ent['tipo']} | {esc(serie)} | {esc(ent['ubicacion'])} | `/{ent['slug']}/` |")
+L += ['', 'Las páginas de Conceptos (`/conceptos/...`) siguen publicadas en sus URLs, pero no aparecen en el menú ni en la portada.', '']
+(ROOT / 'scripts/cambios-titulos.md').write_text('\n'.join(L))
+print('tabla:', len(entradas), 'entradas,', len(carpetas), 'carpetas/secciones')
 if '--solo-tabla' in sys.argv:
     sys.exit(0)
 
 # ---------- frontmatter ----------
-for f in filas:
-    fm = f['fm']
-    keep = []
-    skip_block = False
-    for line in fm.splitlines():
-        if re.match(r'^(title|tituloOriginal|tipo|serie|numero|total|seccion|grupo|cover|coverAlt|coverEnCuerpo|sidebar|pagefind):', line):
-            skip_block = line.startswith('sidebar:') or line.startswith('pagefind:')
+CAMPOS = r'^(title|tituloOriginal|tipo|serie|numero|total|seccion|grupo|migas|cover|coverAlt|coverEnCuerpo|sidebar|pagefind):'
+for ent in entradas:
+    keep, skip = [], False
+    for line in ent['fm'].splitlines():
+        if re.match(CAMPOS, line):
+            skip = True
             continue
-        if skip_block and (line.startswith(' ') or line.startswith('\t')):
+        if skip and line.startswith((' ', '\t', '-')):
             continue
-        skip_block = False
+        skip = False
         keep.append(line)
-    new = [f"title: {q(f['titulo'])}", f"tituloOriginal: {q(f['orig'])}", f"tipo: {q(f['tipo'])}"]
-    if f['serie']:
-        new += [f"serie: {q(f['serie'])}", f"numero: {f['numero']}", f"total: {f['total']}"]
-    new += [f"seccion: {q(f['seccion'])}", f"grupo: {q(f['grupoLabel'])}"]
-    m = re.match(r'!\[([^\]]*)\]\((\.\./\.\./\.\./assets/portadas/[^)]+)\)', f['body'])
+    new = [f"title: {q(ent['titulo'])}", f"tituloOriginal: {q(ent['orig'])}", f"tipo: {q(ent['tipo'])}"]
+    if ent['serie']:
+        new += [f"serie: {q(ent['serie'])}", f"numero: {ent['numero']}", f"total: {ent['total']}"]
+    new += [f"seccion: {q(ent['seccion'])}", f"grupo: {q(ent['migas'][-1]['label'])}", 'migas:']
+    new += [f"  - label: {q(m['label'])}\n    slug: {q(m['slug'])}" for m in ent['migas']]
+    cov = re.search(r'^cover:\s*(.*)$', ent['fm'], re.M)
+    m = re.match(r'!\[([^\]]*)\]\((\.\./\.\./\.\./assets/portadas/[^)]+)\)', ent['body'])
     if m:
         new += [f"cover: {q(m.group(2))}", f"coverAlt: {q(m.group(1))}", 'coverEnCuerpo: true']
-    new += keep
-    new += ['sidebar:', f"  order: {f['orden']}"]
-    f['path'].write_text('---\n' + '\n'.join(new) + '\n---\n' + f['body'])
+    elif cov:  # portada futura añadida a mano
+        new += [f"cover: {cov.group(1)}"]
+        ca = re.search(r'^coverAlt:\s*(.*)$', ent['fm'], re.M)
+        if ca:
+            new += [f"coverAlt: {ca.group(1)}"]
+    new += keep + ['sidebar:', f"  order: {ent['orden']}"]
+    (DOCS / f"{ent['slug']}.md").write_text('---\n' + '\n'.join(new) + '\n---\n' + ent['body'])
 
-# ---------- JSON para config y componentes ----------
-data = []
-for s in SECCIONES:
-    grupos = []
-    for g in s['grupos']:
-        grupos.append({'slug': g['slug'], 'label': g['label'], 'descripcion': g['descripcion'],
-                       'pagina': f"{s['slug']}/{g['slug']}" if len(s['grupos']) > 1 else None,
-                       'entradas': [{'slug': e[0], 'label': sidebar_label(e[2])} for e in g['entradas']]})
-    data.append({'slug': s['slug'], 'label': s['label'], 'descripcion': s['descripcion'], 'grupos': grupos})
+# ---------- JSON ----------
 (ROOT / 'src/data').mkdir(exist_ok=True)
-(ROOT / 'src/data/estructura.json').write_text(json.dumps(data, ensure_ascii=False, indent=1))
+(ROOT / 'src/data/estructura.json').write_text(json.dumps(arbol, ensure_ascii=False, indent=1))
 
 # ---------- índices ----------
-for s in data:
-    for old in (DOCS / s['slug'] / 'index.md', DOCS / s['slug'] / 'index.mdx'):
+for p in DOCS.rglob('index.mdx'):
+    t = p.read_text()
+    if 'IndiceSeccion' in t and p.parent != DOCS:
+        p.unlink()
+for p in sorted(DOCS.rglob('*'), reverse=True):
+    if p.is_dir() and not any(p.iterdir()):
+        p.rmdir()
+for s in SECCIONES:
+    for old in (DOCS / s['slug'] / 'index.md',):
         if old.exists():
             old.unlink()
-    (DOCS / s['slug'] / 'index.mdx').write_text(f"""---
-title: {q(s['label'])}
-description: {q(s['descripcion'])}
-tipo: "Sección"
+for cp in carpetas:
+    d = DOCS / cp['slug']
+    d.mkdir(parents=True, exist_ok=True)
+    rel = '../' * (cp['slug'].count('/') + 3)
+    tipo = 'Sección' if cp['kind'] == 'seccion' else ('Obra' if cp['obra'] else 'Carpeta')
+    mig = ''.join(f"\n  - label: {q(m['label'])}\n    slug: {q(m['slug'])}" for m in cp['migas'])
+    (d / 'index.mdx').write_text(f"""---
+title: {q(cp['label'])}
+description: {q(cp['descripcion'])}
+tipo: {q(tipo)}
+seccion: {q(cp['seccion'])}
+migas:{mig if mig else ' []'}
 sidebar:
   order: 0
 ---
 
-import IndiceSeccion from '../../../components/IndiceSeccion.astro';
+import IndiceSeccion from '{rel}components/IndiceSeccion.astro';
 
-<IndiceSeccion seccion={q(s['slug'])} />
-""")
-    for g in s['grupos']:
-        if not g['pagina']:
-            continue
-        d = DOCS / g['pagina']
-        d.mkdir(parents=True, exist_ok=True)
-        (d / 'index.mdx').write_text(f"""---
-title: {q(g['label'])}
-description: {q(g['descripcion'])}
-tipo: "Subgrupo"
-seccion: {q(s['slug'])}
-grupo: {q(s['label'])}
-sidebar:
-  order: 0
----
-
-import IndiceSeccion from '../../../../components/IndiceSeccion.astro';
-
-<IndiceSeccion seccion={q(s['slug'])} grupo={q(g['slug'])} />
+<IndiceSeccion nodo={q(cp['slug'])} />
 """)
 print('ok')

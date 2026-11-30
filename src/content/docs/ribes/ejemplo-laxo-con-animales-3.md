@@ -6,7 +6,16 @@ serie: "Nivel 3. Contactos funcionales"
 numero: 7
 total: 11
 seccion: "ribes"
-grupo: "Nivel 3. Contactos funcionales"
+grupo: "Parte 7. Contacto de comparación"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
+  - label: "Nivel 3. Contactos funcionales"
+    slug: "ribes/tp/nivel-3"
+  - label: "Parte 7. Contacto de comparación"
+    slug: "ribes/nivel-3-contactos-funcionales-7"
 description: "Una hembra pavo real en la selva que debe elegir a su pareja entre un grupo de machos que despliegan sus colas"
 sidebar:
   order: 84

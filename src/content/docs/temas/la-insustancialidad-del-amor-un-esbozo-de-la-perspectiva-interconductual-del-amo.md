@@ -4,6 +4,11 @@ tituloOriginal: "[Por definir] LA INSUSTANCIALIDAD DEL AMOR. UN ESBOZO DE LA PER
 tipo: "Por definir"
 seccion: "temas"
 grupo: "Aplicaciones"
+migas:
+  - label: "II. Temas"
+    slug: "temas"
+  - label: "Aplicaciones"
+    slug: "temas/aplicaciones"
 description: "> Ensayo en desarrollo."
 sidebar:
   order: 34

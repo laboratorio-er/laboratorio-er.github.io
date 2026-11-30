@@ -4,6 +4,11 @@ tituloOriginal: "[Comentario Admin] ¿COMO SE APLICA EL INTERCONDUCTISMO?"
 tipo: "Comentario"
 seccion: "temas"
 grupo: "Aplicaciones"
+migas:
+  - label: "II. Temas"
+    slug: "temas"
+  - label: "Aplicaciones"
+    slug: "temas/aplicaciones"
 description: "El interconductismo es una metateoría, no busca explicar un fenómeno en concreto sino que examina los"
 sidebar:
   order: 28

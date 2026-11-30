@@ -6,7 +6,12 @@ serie: "Actualizaciones conceptuales"
 numero: 2
 total: 3
 seccion: "ribes"
-grupo: "Actualizaciones conceptuales"
+grupo: "Antes de la obra: de Kantor a Ribes"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Antes de la obra: de Kantor a Ribes"
+    slug: "ribes/antes-de-la-obra"
 description: "ACTUALIZACIONES CONCEPTUALES DEL INTERCONDUCTISMO QUE LE DAN FORMA A LA"
 sidebar:
   order: 54

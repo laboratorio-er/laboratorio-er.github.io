@@ -6,10 +6,17 @@ serie: "Análisis Contingencial"
 numero: 3
 total: 5
 seccion: "analisis-contingencial"
-grupo: "Pasos 1 a 5"
+grupo: "Paso 3. Análisis de la génesis del comportamiento (problema)"
+migas:
+  - label: "III. Análisis Contingencial"
+    slug: "analisis-contingencial"
+  - label: "Pasos del método"
+    slug: "analisis-contingencial/pasos"
+  - label: "Paso 3. Análisis de la génesis del comportamiento (problema)"
+    slug: "analisis-contingencial/3-analisis-de-la-genesis-del-comportamiento-problema"
 description: "Existen opiniones de aplicantes de AC que primero tenemos que abarcar el origen del comportamiento o problema"
 sidebar:
-  order: 44
+  order: 43
 ---
 Existen opiniones de aplicantes de AC que primero tenemos que abarcar el origen del comportamiento o problema como primer paso del AC.
 

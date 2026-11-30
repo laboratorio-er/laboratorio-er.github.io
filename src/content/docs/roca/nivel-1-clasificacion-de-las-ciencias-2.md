@@ -7,9 +7,16 @@ numero: 2
 total: 2
 seccion: "roca"
 grupo: "Nivel 1. Clasificación de las ciencias"
+migas:
+  - label: "V. Josep Roca i Balasch"
+    slug: "roca"
+  - label: "Obra: Psicología, una introducción teórica"
+    slug: "roca/introduccion-teorica"
+  - label: "Nivel 1. Clasificación de las ciencias"
+    slug: "roca/introduccion-teorica/nivel-1"
 description: "COMENTARIO para repasar el tema"
 sidebar:
-  order: 110
+  order: 106
 ---
 ### COMENTARIO para repasar el tema
 

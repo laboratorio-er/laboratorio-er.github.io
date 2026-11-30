@@ -7,6 +7,13 @@ numero: 6
 total: 11
 seccion: "ribes"
 grupo: "Nivel 3. Contactos funcionales"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
+  - label: "Nivel 3. Contactos funcionales"
+    slug: "ribes/tp/nivel-3"
 description: "COEXISTENCIA Y CONTRASTE DE PARADIGMAS"
 sidebar:
   order: 82

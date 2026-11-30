@@ -4,12 +4,17 @@ tituloOriginal: "[Concepto] EVENTO PSICOLÓGICO"
 tipo: "Concepto"
 seccion: "kantor"
 grupo: "Conceptos del campo interconductual"
+migas:
+  - label: "I. J. R. Kantor"
+    slug: "kantor"
+  - label: "Conceptos del campo interconductual"
+    slug: "kantor/conceptos"
 cover: "../../../assets/portadas/evento-psicologico.jpg"
 coverAlt: "Infografía «Evento psicológico» con el Dr. Elefantor."
 coverEnCuerpo: true
 description: "Un evento psicológico es la interacción total del organismo con el entorno, dicho de otra forma, todos los términos"
 sidebar:
-  order: 11
+  order: 10
 ---
 ![Infografía «Evento psicológico» con el Dr. Elefantor.](../../../assets/portadas/evento-psicologico.jpg)
 

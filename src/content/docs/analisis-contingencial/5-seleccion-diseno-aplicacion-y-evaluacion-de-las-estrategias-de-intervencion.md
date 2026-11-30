@@ -6,10 +6,15 @@ serie: "Análisis Contingencial"
 numero: 5
 total: 5
 seccion: "analisis-contingencial"
-grupo: "Pasos 1 a 5"
+grupo: "Pasos del método"
+migas:
+  - label: "III. Análisis Contingencial"
+    slug: "analisis-contingencial"
+  - label: "Pasos del método"
+    slug: "analisis-contingencial/pasos"
 description: "Antes de continuar es importante mencionar sobre:"
 sidebar:
-  order: 48
+  order: 47
 ---
 Antes de continuar es importante mencionar sobre:
 

@@ -4,6 +4,11 @@ tituloOriginal: "[Por definir] ‼Dato random sobre Emilio Ribes"
 tipo: "Por definir"
 seccion: "ribes"
 grupo: "Biografía"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Biografía"
+    slug: "ribes/biografia"
 description: "Sabías que Ribes dice explícitamente que no sabe mucho sobre Kantor (teóricamente hablando) y que en realidad"
 sidebar:
   order: 52

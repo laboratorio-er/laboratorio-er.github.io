@@ -3,7 +3,10 @@ title: "Imágenes y matrices de anexo"
 tituloOriginal: "Anexos"
 tipo: "Galería"
 seccion: "anexos"
-grupo: "Imágenes"
+grupo: "Anexos"
+migas:
+  - label: "Anexos"
+    slug: "anexos"
 description: "Imágenes del canal sin título en el original"
 sidebar:
   order: 121

@@ -4,6 +4,11 @@ tituloOriginal: "[Comentario Admin] NOCHES DE SANGRE"
 tipo: "Comentario"
 seccion: "temas"
 grupo: "Aplicaciones"
+migas:
+  - label: "II. Temas"
+    slug: "temas"
+  - label: "Aplicaciones"
+    slug: "temas/aplicaciones"
 cover: "../../../assets/portadas/noches-de-sangre.jpg"
 coverAlt: "Póster conceptual «Noches de sangre», de Interconductismo Films."
 coverEnCuerpo: true

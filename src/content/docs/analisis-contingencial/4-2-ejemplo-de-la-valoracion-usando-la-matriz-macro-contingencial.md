@@ -6,10 +6,17 @@ serie: "Análisis Contingencial"
 numero: 4
 total: 5
 seccion: "analisis-contingencial"
-grupo: "Pasos 1 a 5"
+grupo: "Paso 4. Análisis de soluciones"
+migas:
+  - label: "III. Análisis Contingencial"
+    slug: "analisis-contingencial"
+  - label: "Pasos del método"
+    slug: "analisis-contingencial/pasos"
+  - label: "Paso 4. Análisis de soluciones"
+    slug: "analisis-contingencial/4-analisis-de-soluciones"
 description: "En el siguiente ejemplo seguiremos usando el caso de violencia intrafamiliar, en este caso vamos a unir los"
 sidebar:
-  order: 47
+  order: 46
 ---
 En el siguiente ejemplo seguiremos usando el caso de violencia intrafamiliar, en este caso vamos a unir los últimos dos temas, que vendría siendo la ubicación de los conflictos y y el elemento de la disposición de la historia de aprendizaje de la usuaria.
 

@@ -7,9 +7,16 @@ numero: 1
 total: 2
 seccion: "roca"
 grupo: "Nivel 1. Clasificación de las ciencias"
+migas:
+  - label: "V. Josep Roca i Balasch"
+    slug: "roca"
+  - label: "Obra: Psicología, una introducción teórica"
+    slug: "roca/introduccion-teorica"
+  - label: "Nivel 1. Clasificación de las ciencias"
+    slug: "roca/introduccion-teorica/nivel-1"
 description: "> Si leiste el PDF de Ciencia General, entenderás esto de forma muy rapida. Si no, te invito a leerlo, realmente le"
 sidebar:
-  order: 109
+  order: 105
 ---
 > Si leiste el PDF de Ciencia General, entenderás esto de forma muy rapida. Si no, te invito a leerlo, realmente le da mucho "jugo" a este Nivel.
 

@@ -6,7 +6,12 @@ serie: "Análisis Contingencial"
 numero: 2
 total: 5
 seccion: "analisis-contingencial"
-grupo: "Pasos 1 a 5"
+grupo: "Pasos del método"
+migas:
+  - label: "III. Análisis Contingencial"
+    slug: "analisis-contingencial"
+  - label: "Pasos del método"
+    slug: "analisis-contingencial/pasos"
 description: "> Advertencia: En este apartado, se ha editado de tal forma que pueda ser entendida sin tener que mencionar"
 sidebar:
   order: 39

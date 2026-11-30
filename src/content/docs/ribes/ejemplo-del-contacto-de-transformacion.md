@@ -6,7 +6,16 @@ serie: "Nivel 3. Contactos funcionales"
 numero: 10
 total: 11
 seccion: "ribes"
-grupo: "Nivel 3. Contactos funcionales"
+grupo: "Parte 10. Contacto de transformación"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
+  - label: "Nivel 3. Contactos funcionales"
+    slug: "ribes/tp/nivel-3"
+  - label: "Parte 10. Contacto de transformación"
+    slug: "ribes/nivel-3-contactos-funcionales-10"
 description: "La redacción de una nueva Constitución Política."
 sidebar:
   order: 90

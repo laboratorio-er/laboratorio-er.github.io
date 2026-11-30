@@ -6,7 +6,7 @@ import { docsSchema } from '@astrojs/starlight/schema';
 // - tituloOriginal: título tal cual se publicó en WhatsApp.
 // - tipo: insignia (Concepto, Libro, Historia, Comentario, Ejemplo, Paso…).
 // - serie / numero / total: posición dentro de una serie.
-// - seccion / grupo: sección y subgrupo del menú.
+// - seccion / grupo / migas: sección, carpeta y ruta Autor › Obra › Nivel.
 // - cover: portada de la entrada (ruta relativa a la imagen en src/assets/portadas/).
 // - coverAlt: texto alternativo de la portada.
 // - coverEnCuerpo: true si la portada ya va como primera imagen del cuerpo.
@@ -23,6 +23,7 @@ export const collections = {
 					total: z.number().optional(),
 					seccion: z.string().optional(),
 					grupo: z.string().optional(),
+					migas: z.array(z.object({ label: z.string(), slug: z.string() })).optional(),
 					cover: image().optional(),
 					coverAlt: z.string().optional(),
 					coverEnCuerpo: z.boolean().optional(),

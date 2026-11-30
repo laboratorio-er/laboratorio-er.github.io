@@ -4,6 +4,11 @@ tituloOriginal: "[Por definir] ¿AL NO TENER FÓRMULAS EL INTERCONDUCTISMO ES SE
 tipo: "Por definir"
 seccion: "temas"
 grupo: "Filosofía y ciencia"
+migas:
+  - label: "II. Temas"
+    slug: "temas"
+  - label: "Filosofía y ciencia"
+    slug: "temas/filosofia-y-ciencia"
 description: "Algunos dicen que el interconductismo es sencillo al no usar fórmulas complejas como el conductismo operante."
 sidebar:
   order: 27

@@ -6,7 +6,12 @@ serie: "Diagramas"
 numero: 2
 total: 2
 seccion: "ribes"
-grupo: "Actualizaciones conceptuales"
+grupo: "Antes de la obra: de Kantor a Ribes"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Antes de la obra: de Kantor a Ribes"
+    slug: "ribes/antes-de-la-obra"
 description: "-El Aris"
 sidebar:
   order: 57

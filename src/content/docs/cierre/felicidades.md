@@ -3,7 +3,12 @@ title: "¡Felicidades!"
 tituloOriginal: "¡FELICIDADES!"
 tipo: "Nota"
 seccion: "cierre"
-grupo: "Cierre del canal"
+grupo: "Cierre"
+migas:
+  - label: "Avisos y cierre del canal"
+    slug: "cierre"
+  - label: "Cierre"
+    slug: "cierre/cierre"
 description: "Felicidades, habéis desbloquiao todos los conceptos fundamentales del interconductismo."
 sidebar:
   order: 119

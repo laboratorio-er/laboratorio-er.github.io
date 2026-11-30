@@ -2,11 +2,16 @@
 title: "Buenos días a todos (año nuevo)"
 tituloOriginal: "BUENOS DIAS A TODOS."
 tipo: "Aviso"
-seccion: "ribes"
-grupo: "Avisos del canal"
+seccion: "cierre"
+grupo: "Avisos"
+migas:
+  - label: "Avisos y cierre del canal"
+    slug: "cierre"
+  - label: "Avisos"
+    slug: "cierre/avisos"
 description: "Espero hayan tenido bonitas fiestas, tranquilas o llenas de emociones."
 sidebar:
-  order: 102
+  order: 114
 ---
 Espero hayan tenido bonitas fiestas, tranquilas o llenas de emociones.
 

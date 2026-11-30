@@ -3,10 +3,15 @@ title: "Ejemplo del diagrama (la ducha con toallitas húmedas)"
 tituloOriginal: "[Comentario Admin] Ejemplo del diagrama."
 tipo: "Ejemplo"
 seccion: "ribes"
-grupo: "Nivel 1. Marco fundacional"
+grupo: "Antes de la obra: de Kantor a Ribes"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Antes de la obra: de Kantor a Ribes"
+    slug: "ribes/antes-de-la-obra"
 description: "Usaremos uno de los ejemplos que usamos en el Nivel 1."
 sidebar:
-  order: 67
+  order: 58
 ---
 Usaremos uno de los ejemplos que usamos en el Nivel 1.
 

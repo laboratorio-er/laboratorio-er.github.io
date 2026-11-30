@@ -3,10 +3,15 @@ title: "Nivel 2. Conocimiento psicológico ordinario y psicología diferencial"
 tituloOriginal: "[Concepto] NIVEL 2: CONOCIMIENTO PSICOLOGICO ORDINARIO Y PSICOLOGIA DIFERENCIAL."
 tipo: "Concepto"
 seccion: "roca"
-grupo: "Nivel 2. Conocimiento ordinario y diferencial"
+grupo: "Obra: Psicología, una introducción teórica"
+migas:
+  - label: "V. Josep Roca i Balasch"
+    slug: "roca"
+  - label: "Obra: Psicología, una introducción teórica"
+    slug: "roca/introduccion-teorica"
 description: "> Este nivel consta de solo esta nota, los capítulos relacionados son igual cortos, vale la pena leerlos pero les dejo"
 sidebar:
-  order: 111
+  order: 107
 ---
 > Este nivel consta de solo esta nota, los capítulos relacionados son igual cortos, vale la pena leerlos pero les dejo esta explicación que les ayudará a comprender mejor la lectura.
 

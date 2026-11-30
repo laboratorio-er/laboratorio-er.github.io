@@ -7,6 +7,11 @@ numero: 3
 total: 3
 seccion: "temas"
 grupo: "Filosofía y ciencia"
+migas:
+  - label: "II. Temas"
+    slug: "temas"
+  - label: "Filosofía y ciencia"
+    slug: "temas/filosofia-y-ciencia"
 description: "(El \"Qué\" operativo)"
 sidebar:
   order: 26

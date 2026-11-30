@@ -6,7 +6,14 @@ serie: "Análisis Contingencial"
 numero: 2
 total: 5
 seccion: "analisis-contingencial"
-grupo: "Pasos 1 a 5"
+grupo: "Paso 2. Análisis macrocontingencial"
+migas:
+  - label: "III. Análisis Contingencial"
+    slug: "analisis-contingencial"
+  - label: "Pasos del método"
+    slug: "analisis-contingencial/pasos"
+  - label: "Paso 2. Análisis macrocontingencial"
+    slug: "analisis-contingencial/2-analisis-macro-contingencial"
 description: "> Una disculpa, se me pasó marcar de rosa el 5-8"
 sidebar:
   order: 41

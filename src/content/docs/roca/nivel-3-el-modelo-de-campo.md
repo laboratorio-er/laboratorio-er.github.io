@@ -7,9 +7,16 @@ numero: 1
 total: 3
 seccion: "roca"
 grupo: "Nivel 3. Modelo de campo y taxonomía"
+migas:
+  - label: "V. Josep Roca i Balasch"
+    slug: "roca"
+  - label: "Obra: Psicología, una introducción teórica"
+    slug: "roca/introduccion-teorica"
+  - label: "Nivel 3. Modelo de campo y taxonomía"
+    slug: "roca/introduccion-teorica/nivel-3"
 description: "Ya alcanzamos el nivel 3, donde empezaremos a hablar de la psicologia funcional, osea la parte fuerte y nutritiva"
 sidebar:
-  order: 112
+  order: 108
 ---
 Ya alcanzamos el nivel 3, donde empezaremos a hablar de la psicologia funcional, osea la parte fuerte y nutritiva de la teoría interconductual de Roca.
 

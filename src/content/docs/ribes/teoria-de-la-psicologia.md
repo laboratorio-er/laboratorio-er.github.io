@@ -3,10 +3,15 @@ title: "Teoría de la Psicología: plan de revisión"
 tituloOriginal: "[Concepto] TEORÍA DE LA PSICOLOGÍA."
 tipo: "Concepto"
 seccion: "ribes"
-grupo: "La obra: plan y primer capítulo"
+grupo: "Obra: Teoría de la Psicología (TP)"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
 description: "-Plan de revisión de la obra."
 sidebar:
-  order: 58
+  order: 59
 ---
 -Plan de revisión de la obra.
 

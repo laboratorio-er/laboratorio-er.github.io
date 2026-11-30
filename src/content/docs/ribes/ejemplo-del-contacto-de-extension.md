@@ -6,7 +6,16 @@ serie: "Nivel 3. Contactos funcionales"
 numero: 9
 total: 11
 seccion: "ribes"
-grupo: "Nivel 3. Contactos funcionales"
+grupo: "Parte 9. Contacto de extensión"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
+  - label: "Nivel 3. Contactos funcionales"
+    slug: "ribes/tp/nivel-3"
+  - label: "Parte 9. Contacto de extensión"
+    slug: "ribes/nivel-3-contactos-funcionales-9"
 description: "> Nótese que no usamos ejemplo con animales porque... no hay."
 sidebar:
   order: 88

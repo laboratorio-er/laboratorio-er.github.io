@@ -7,9 +7,16 @@ numero: 1
 total: 6
 seccion: "ribes"
 grupo: "Nivel 1. Marco fundacional"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
+  - label: "Nivel 1. Marco fundacional"
+    slug: "ribes/tp/nivel-1"
 description: "MODELO INTERCONDUCTUAL (Campo Interconductual)."
 sidebar:
-  order: 61
+  order: 62
 ---
 **MODELO INTERCONDUCTUAL (Campo Interconductual)**.
 

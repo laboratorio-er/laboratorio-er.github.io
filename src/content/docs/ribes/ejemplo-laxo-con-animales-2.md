@@ -6,7 +6,16 @@ serie: "Nivel 3. Contactos funcionales"
 numero: 5
 total: 11
 seccion: "ribes"
-grupo: "Nivel 3. Contactos funcionales"
+grupo: "Parte 5. Contingencias de alteración"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
+  - label: "Nivel 3. Contactos funcionales"
+    slug: "ribes/tp/nivel-3"
+  - label: "Parte 5. Contingencias de alteración"
+    slug: "ribes/nivel-3-contactos-funcionales-5"
 description: "Castor la construcción de una presa como Contingencia de Alteración"
 sidebar:
   order: 79

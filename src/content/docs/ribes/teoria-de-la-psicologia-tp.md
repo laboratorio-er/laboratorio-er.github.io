@@ -6,7 +6,12 @@ serie: "Actualizaciones conceptuales"
 numero: 1
 total: 3
 seccion: "ribes"
-grupo: "Actualizaciones conceptuales"
+grupo: "Antes de la obra: de Kantor a Ribes"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Antes de la obra: de Kantor a Ribes"
+    slug: "ribes/antes-de-la-obra"
 cover: "../../../assets/portadas/teoria-de-la-psicologia.jpg"
 coverAlt: "El elefante lee Teoría de la Psicología, de Emilio Ribes Iñesta."
 coverEnCuerpo: true

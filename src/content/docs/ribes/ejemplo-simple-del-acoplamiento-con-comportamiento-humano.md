@@ -6,7 +6,16 @@ serie: "Nivel 3. Contactos funcionales"
 numero: 3
 total: 11
 seccion: "ribes"
-grupo: "Nivel 3. Contactos funcionales"
+grupo: "Parte 3. Contingencias de acoplamiento"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
+  - label: "Nivel 3. Contactos funcionales"
+    slug: "ribes/tp/nivel-3"
+  - label: "Parte 3. Contingencias de acoplamiento"
+    slug: "ribes/nivel-3-contactos-funcionales-3"
 description: "Imagina que es la primera vez que entras a una habitación oscura, y que nunca has usado un interruptor para"
 sidebar:
   order: 75

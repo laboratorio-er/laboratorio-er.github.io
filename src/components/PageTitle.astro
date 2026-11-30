@@ -1,38 +1,48 @@
 ---
-// Cabecera de cada entrada: insignias (tipo, serie y número), título,
-// título original de WhatsApp y portada opcional del frontmatter.
+// Cabecera de cada entrada: ruta (Autor › Obra › Nivel), insignias de tipo y serie,
+// título, título original de WhatsApp y portada opcional del frontmatter.
 // El cuerpo de la publicación no se modifica.
 import { Image } from 'astro:assets';
 const { entry } = Astro.locals.starlightRoute;
 const d = entry.data as any;
-const esIndice = d.tipo === 'Sección' || d.tipo === 'Subgrupo';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const esIndice = ['Sección', 'Obra', 'Carpeta'].includes(d.tipo);
 const mostrarOriginal = d.tituloOriginal && d.tituloOriginal.trim() !== d.title.trim();
+const migas = d.migas ?? [];
 ---
 
 <header class="er-cabecera">
 	{
-		(d.tipo || d.grupo) && !esIndice && (
+		migas.length > 0 && (
+			<nav class="er-migas" aria-label="Ubicación">
+				{migas.map((m: any, i: number) => (
+					<>
+						{i > 0 && <span class="er-migas-sep">›</span>}
+						<a href={`${base}/${m.slug}/`}>{m.label}</a>
+					</>
+				))}
+			</nav>
+		)
+	}
+	{
+		!esIndice && d.tipo && (
 			<p class="er-insignias">
-				{d.tipo && <span class={`er-badge er-badge-${d.tipo.toLowerCase().replace(/[^a-z]/g, '')}`}>{d.tipo}</span>}
+				<span class={`er-badge er-badge-${d.tipo.toLowerCase().replace(/[^a-z]/g, '')}`}>{d.tipo}</span>
 				{d.serie && (
 					<span class="er-badge er-badge-serie">
 						{d.serie}
 						{d.numero && d.total ? ` · ${d.numero} de ${d.total}` : ''}
 					</span>
 				)}
-				{d.grupo && !d.serie && <span class="er-grupo">{d.grupo}</span>}
 			</p>
 		)
 	}
+	{esIndice && d.tipo !== 'Sección' && <p class="er-insignias"><span class="er-badge er-badge-serie">{d.tipo}</span></p>}
 	<h1 id="_top">{d.title}</h1>
 	{mostrarOriginal && (
 		<p class="er-original">
 			<span>Título original en WhatsApp:</span> {d.tituloOriginal}
 		</p>
 	)}
-	{
-		d.cover && !d.coverEnCuerpo && (
-			<Image class="er-cover" src={d.cover} alt={d.coverAlt ?? ''} width={720} />
-		)
-	}
+	{d.cover && !d.coverEnCuerpo && <Image class="er-cover" src={d.cover} alt={d.coverAlt ?? ''} width={720} />}
 </header>

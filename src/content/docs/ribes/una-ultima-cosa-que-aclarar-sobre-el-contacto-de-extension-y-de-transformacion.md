@@ -7,6 +7,13 @@ numero: 10
 total: 11
 seccion: "ribes"
 grupo: "Nivel 3. Contactos funcionales"
+migas:
+  - label: "IV. Emilio Ribes"
+    slug: "ribes"
+  - label: "Obra: Teoría de la Psicología (TP)"
+    slug: "ribes/tp"
+  - label: "Nivel 3. Contactos funcionales"
+    slug: "ribes/tp/nivel-3"
 description: "En ambos se utiliza el DOMINIO"
 sidebar:
   order: 91

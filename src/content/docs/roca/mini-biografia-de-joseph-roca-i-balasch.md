@@ -4,9 +4,14 @@ tituloOriginal: "[Historia] MINI BIOGRAFÍA DE JOSEPH ROCA I BALASCH."
 tipo: "Historia"
 seccion: "roca"
 grupo: "Biografía"
+migas:
+  - label: "V. Josep Roca i Balasch"
+    slug: "roca"
+  - label: "Biografía"
+    slug: "roca/biografia"
 description: "Un joven español de nombre Josep Roca a sus 26 años (aprox) se encontraba dando clases en una facultad de"
 sidebar:
-  order: 105
+  order: 101
 ---
 Un joven español de nombre Josep Roca a sus 26 años (aprox) se encontraba dando clases en una facultad de educación física dando la clase de Psicología de la Actividad Física y el Deporte, se encontraba maravillado con entender el comportamiento en ambientes de competencia, entendiendo no solo el comportamiento como una acción si no como una cuestion biomecanica, fisiologica y sociologica, cuando de repente asiste a una conferencia de un joven psicologo extranjero que le haria repensar todas sus ideas, él esperaba encontrarse con una charla de modificación de la conducta para aplicar y enseñar a sus alumnos, cuando se ve sorprendido que el joven expositor empezo a hablar del modelo teorico de campo, estó significó el despertar del interés definitivo por los temas teóricos y conceptuales de la psicología y su relación con las otras ciencias naturales.
 

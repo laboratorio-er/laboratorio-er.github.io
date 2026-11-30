@@ -4,9 +4,16 @@ tituloOriginal: "Ahora, vamos a explicar de forma sencilla el cuadro."
 tipo: "Comentario"
 seccion: "roca"
 grupo: "Nivel 3. Modelo de campo y taxonomía"
+migas:
+  - label: "V. Josep Roca i Balasch"
+    slug: "roca"
+  - label: "Obra: Psicología, una introducción teórica"
+    slug: "roca/introduccion-teorica"
+  - label: "Nivel 3. Modelo de campo y taxonomía"
+    slug: "roca/introduccion-teorica/nivel-3"
 description: "No quisiera darle mas vueltas al tema pero... igual no es como que en el libro lo expliquen... jajaja"
 sidebar:
-  order: 114
+  order: 110
 ---
 No quisiera darle mas vueltas al tema pero... igual no es como que en el libro lo expliquen... jajaja
 

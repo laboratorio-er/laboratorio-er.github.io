@@ -9,24 +9,18 @@ import { readFileSync } from 'node:fs';
 const estructura = JSON.parse(
 	readFileSync(new URL('./src/data/estructura.json', import.meta.url), 'utf8'),
 );
-const sidebar = estructura.map((s) => {
-	const entradas = (g) => g.entradas.map((e) => ({ slug: e.slug, label: e.label }));
-	if (s.grupos.length === 1) {
-		return { label: s.label, collapsed: true, items: [{ slug: s.slug, label: 'Índice' }, ...entradas(s.grupos[0])] };
+const nodo = (n) => {
+	if (n.kind === 'entrada') {
+		if (!n.hijos.length) return { slug: n.slug, label: n.label };
+		return { label: n.label, collapsed: true, items: [{ slug: n.slug, label: 'Texto' }, ...n.hijos.map(nodo)] };
 	}
 	return {
-		label: s.label,
+		label: n.label,
 		collapsed: true,
-		items: [
-			{ slug: s.slug, label: 'Índice de la sección' },
-			...s.grupos.map((g) => ({
-				label: g.label,
-				collapsed: true,
-				items: [{ slug: g.pagina, label: 'Presentación' }, ...entradas(g)],
-			})),
-		],
+		items: [{ slug: n.slug, label: n.kind === 'seccion' ? 'Índice de la sección' : 'Presentación' }, ...n.hijos.map(nodo)],
 	};
-});
+};
+const sidebar = estructura.map(nodo);
 
 // ---------------------------------------------------------------------------
 // Publicación
