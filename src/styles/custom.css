@@ -589,8 +589,8 @@ header.header {
 .er-mascota-wrap:focus-visible { outline: 3px solid var(--er-coral); outline-offset: 6px; border-radius: 1rem; }
 .er-globo {
 	position: absolute;
-	top: 2%;
-	right: -14%;
+	top: -9%;
+	right: 4%;
 	z-index: 2;
 	padding: 0.35rem 0.8rem;
 	border-radius: 1rem;
@@ -608,7 +608,7 @@ header.header {
 .er-globo::after {
 	content: '';
 	position: absolute;
-	left: 14%;
+	left: 22%;
 	bottom: -7px;
 	border: 8px solid transparent;
 	border-top-color: #fff;
@@ -621,20 +621,8 @@ header.header {
 	20%, 75% { opacity: 1; transform: scale(1); }
 	100% { opacity: 0; transform: scale(0.9) translateY(-4px); }
 }
-@media (prefers-reduced-motion: no-preference) {
-	.saluda .er-mascota { animation: er-saludo 2.4s ease-in-out both; transform-origin: 50% 95%; }
-}
-@keyframes er-saludo {
-	0% { transform: translateY(0) rotate(0); }
-	8% { transform: translateY(-10px) rotate(0) scale(1.03); }
-	20% { transform: translateY(-6px) rotate(-9deg); }
-	33% { transform: translateY(-6px) rotate(7deg); }
-	46% { transform: translateY(-6px) rotate(-9deg); }
-	59% { transform: translateY(-6px) rotate(7deg); }
-	72% { transform: translateY(-4px) rotate(-5deg); }
-	86% { transform: translateY(-2px) rotate(2deg); }
-	100% { transform: translateY(0) rotate(0); }
-}
+/* Durante el saludo se pausa la flotación: el movimiento lo da el clip animado. */
+.saluda .er-mascota { animation: none; }
 @media (prefers-reduced-motion: reduce) {
 	.saluda .er-globo { animation: er-globo-quieto 2s linear both; }
 	@keyframes er-globo-quieto { 0%, 85% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }

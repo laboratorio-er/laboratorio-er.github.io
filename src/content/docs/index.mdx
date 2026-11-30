@@ -23,30 +23,38 @@ import portadaRibes from '../../assets/portadas/emilio-ribes.jpg';
 		/>
 	</div>
 	<div class="er-welcome">
-		<span class="er-mascota-wrap" id="er-mascota" tabindex="0" title="¡Hola!">
+		<span class="er-mascota-wrap" id="er-mascota" tabindex="0" role="button" aria-label="Saludar a la mascota" data-anim={import.meta.env.BASE_URL + 'mascota/saludo.webp'}>
 			<span class="er-globo" aria-hidden="true">¡Hola!</span>
 			<img
-				src={mascota.src}
+				src={import.meta.env.BASE_URL + 'mascota/quieto.webp'}
 				alt="Mascota de Interconducteams: un elefante gris de mirada curiosa."
 				class="er-mascota"
-				width={mascota.width}
-				height={mascota.height}
+				width="260"
+				height="285"
 			/>
 		</span>
 		<script>
 			{`(() => {
 				const w = document.getElementById('er-mascota');
 				if (!w) return;
-				let ocupado = false;
+				const img = w.querySelector('img');
+				const quieto = img.src;
+				const quietoMov = matchMedia('(prefers-reduced-motion: reduce)');
+				let blob = null, ocupado = false, url = null;
+				fetch(w.dataset.anim).then((r) => r.blob()).then((b) => { blob = b; }).catch(() => {});
 				const saludar = () => {
 					if (ocupado) return;
 					ocupado = true;
-					w.classList.remove('saluda');
-					void w.offsetWidth;
-					w.classList.add('saluda');
-					setTimeout(() => { w.classList.remove('saluda'); ocupado = false; }, 2600);
+					w.classList.remove('saluda'); void w.offsetWidth; w.classList.add('saluda');
+					if (blob && !quietoMov.matches) {
+						if (url) URL.revokeObjectURL(url);
+						url = URL.createObjectURL(blob);
+						img.src = url;
+					}
+					setTimeout(() => { img.src = quieto; w.classList.remove('saluda'); ocupado = false; }, 3000);
 				};
-				setTimeout(saludar, 500);
+				const inicio = () => (blob || quietoMov.matches ? saludar() : setTimeout(inicio, 150));
+				setTimeout(inicio, 400);
 				w.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') saludar(); });
 				w.addEventListener('click', saludar);
 				w.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); saludar(); } });
