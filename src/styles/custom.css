@@ -1,0 +1,34 @@
+/* Paleta tomada de la recopilación (morado #5b2986). */
+:root {
+	--sl-color-accent-low: #2a153d;
+	--sl-color-accent: #5b2986;
+	--sl-color-accent-high: #c9a6e8;
+	--sl-color-text-accent: #5b2986;
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: #f3eafb;
+	--sl-color-accent: #5b2986;
+	--sl-color-accent-high: #3d1a5c;
+	--sl-color-text-accent: #5b2986;
+}
+
+.sl-markdown-content {
+	line-height: 1.7;
+}
+
+.sl-markdown-content img {
+	border-radius: 0.4rem;
+	max-height: 80vh;
+	width: auto;
+	margin-inline: auto;
+	display: block;
+}
+
+/* Pies de foto (cursiva justo bajo la imagen). */
+.sl-markdown-content > p:has(img) + p > em {
+	display: block;
+	text-align: center;
+	font-size: 0.9em;
+	color: var(--sl-color-gray-3);
+}
