@@ -4,6 +4,10 @@ description: Tratamiento del término reforzador en el interconductismo, según 
 sidebar:
   order: 15
 ---
+![¿Y dónde está mi queso (reforzador)?: el laboratorio y el campo.](../../../assets/portadas/reforzador-queso.jpg)
+
+*¿Y dónde está mi queso (reforzador)?: el laboratorio y el campo.*
+
 
 Cita de [¿Y DONDE ESTÁ MI QUESO (REFORZADOR)?](../temas/y-donde-esta-mi-queso-reforzador/):
 

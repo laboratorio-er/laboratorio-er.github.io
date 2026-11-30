@@ -5,6 +5,10 @@ sidebar:
   order: 14
   label: "[Historia] Dato Histórico"
 ---
+![El elefante esculpe a otro elefante en piedra (potencia y acto).](../../../assets/portadas/filosofia-aristotelica.jpg)
+
+*El elefante esculpe a otro elefante en piedra (potencia y acto).*
+
 Kantor organiza su modelo de análisis del comportamiento desde conocimientos griegos, específicamente de propuestas de Aristóteles.
 
 Kantor retoma, reinterpreta y naturaliza estos conceptos para elaborar una psicología científica sin apelar a entidades internas (mente, alma, intelecto) como causas explicativas.

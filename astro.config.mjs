@@ -17,6 +17,8 @@ import starlight from '@astrojs/starlight';
 // ---------------------------------------------------------------------------
 const site = process.env.SITE || 'https://USUARIO.github.io';
 const base = process.env.BASE || '/laboratorio-er/';
+const withBase = (path) =>
+	`${base.replace(/\/+$/, '')}/${path.replace(/^\/+/, '')}`;
 
 // https://astro.build/config
 export default defineConfig({
@@ -27,6 +29,31 @@ export default defineConfig({
 			title: 'Laboratorio E↔R',
 			description:
 				'Wiki de interconductismo: recopilación del canal de WhatsApp Laboratorio E<->R (Interconducteams).',
+			logo: {
+				src: './src/assets/brand/emblema-er.png',
+				alt: 'Laboratorio E↔R',
+				replacesTitle: false,
+			},
+			favicon: '/favicon.svg',
+			head: [
+				{
+					tag: 'link',
+					attrs: {
+						rel: 'icon',
+						href: withBase('favicon.png'),
+						type: 'image/png',
+						sizes: '64x64',
+					},
+				},
+				{
+					tag: 'link',
+					attrs: { rel: 'apple-touch-icon', href: withBase('apple-touch-icon.png') },
+				},
+				{
+					tag: 'meta',
+					attrs: { name: 'theme-color', content: '#F3F0E4' },
+				},
+			],
 			defaultLocale: 'root',
 			locales: {
 				root: { label: 'Español', lang: 'es-MX' },

@@ -4,6 +4,10 @@ description: Definición de evento psicológico según las publicaciones sobre K
 sidebar:
   order: 11
 ---
+![Infografía «Evento psicológico» con el Dr. Elefantor.](../../../assets/portadas/evento-psicologico.jpg)
+
+*Infografía «Evento psicológico» con el Dr. Elefantor.*
+
 
 Cita de [EVENTO PSICOLÓGICO](../kantor/evento-psicologico/):
 

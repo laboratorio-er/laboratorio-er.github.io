@@ -5,6 +5,10 @@ sidebar:
   order: 11
   label: "[Historia] MINI BIOGRAFÍA DE EMILIO RIBES."
 ---
+![Emilio Ribes, ilustración en una galería de arte.](../../../assets/portadas/emilio-ribes.jpg)
+
+*Emilio Ribes, ilustración en una galería de arte.*
+
 Un joven recién graduado del bachillerato pensó en dedicarse a una de sus mayores pasiones: la música, y de no ser posible entonces se dedicaría a la química que también era una de sus conocimientos de interés, pero un buen dia, una tarde de 1957 una película protagonizada por Joanne Woodward le cambiaría sus planes para siempre. La película trataba de una joven con personalidad múltiple, y fue ahí donde este joven empezó a preguntarse si esto era real, y de ser así él quería saber las respuestas. Fue así que inició el viaje al estudio de la psicología de nuestro protagonista de esta nota: Emilio Ribes Iñesta.
 
 El trabajo de Ribes, es una profunda crítica y una propuesta teórica alternativa a las concepciones psicológicas tradicionales, se puede dividir en varias etapas significativas, marcadas tanto por la consolidación de proyectos institucionales como por el desarrollo de su marco teórico, evolucionando desde la teoría operante hacia una perspectiva de campo interconductual, pero resumimos muchos de estos puntos en esta nota.

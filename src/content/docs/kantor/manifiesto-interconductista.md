@@ -5,6 +5,10 @@ sidebar:
   order: 11
   label: "[Libro] MANIFIESTO INTERCONDUCTISTA"
 ---
+![Jacob Robert Kantor (1888-1984), creador del interconductismo, con el libro Interconductismo: Fundamentos.](../../../assets/portadas/kantor-estatua.jpg)
+
+*Jacob Robert Kantor (1888-1984), creador del interconductismo, con el libro Interconductismo: Fundamentos.*
+
 ### J. R. Kantor
 
 Traducción: Jorge Márquez Lozomio

@@ -1,0 +1,31 @@
+---
+title: Conceptos
+description: Páginas de concepto basadas en citas literales de las publicaciones del canal.
+sidebar:
+  order: 1
+  label: Índice
+---
+
+
+import PortadasSeccion from '../../../components/PortadasSeccion.astro';
+import imgEvento from '../../../assets/portadas/evento-psicologico.jpg';
+import imgPrivado from '../../../assets/portadas/evento-privado.jpg';
+import imgQueso from '../../../assets/portadas/reforzador-queso.jpg';
+import imgAC from '../../../assets/portadas/analisis-contingencial-libro.jpg';
+
+<PortadasSeccion items={[
+	{ href: './evento-psicologico/', title: 'Evento psicológico', img: imgEvento, alt: 'Infografía «Evento psicológico» con el Dr. Elefantor.' },
+	{ href: './evento-privado/', title: 'Evento privado', img: imgPrivado, alt: 'La interconducta del «evento privado».' },
+	{ href: './reforzador/', title: 'Reforzador', img: imgQueso, alt: '¿Y dónde está mi queso (reforzador)?' },
+	{ href: './analisis-contingencial/', title: 'Análisis contingencial', img: imgAC, alt: 'El elefante lee el libro Análisis Contingencial.' },
+]} />
+
+Estas páginas recogen definiciones **tal como aparecen** en las publicaciones del canal, con enlace a la fuente. No son resúmenes nuevos.
+
+- [Interconducta](./interconducta/)
+- [Evento psicológico](./evento-psicologico/)
+- [Campo interconductual](./campo-interconductual/)
+- [Segmento conductual](./segmento-conductual/)
+- [Evento privado](./evento-privado/)
+- [Reforzador](./reforzador/)
+- [Análisis contingencial](./analisis-contingencial/)

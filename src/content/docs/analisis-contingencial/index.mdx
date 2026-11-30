@@ -6,6 +6,16 @@ sidebar:
   label: Índice
 ---
 
+
+import PortadasSeccion from '../../../components/PortadasSeccion.astro';
+import imgLibro from '../../../assets/portadas/analisis-contingencial-libro.jpg';
+import imgLab from '../../../assets/portadas/analisis-contingencial-laboratorio.jpg';
+
+<PortadasSeccion items={[
+	{ href: './analisis-contingencial-ac-la-clave-para-una-practica-psicologica-verdaderamente/', title: 'Análisis Contingencial (AC)', img: imgLibro, alt: 'El elefante lee el libro Análisis Contingencial, de Ma. Lourdes Rodríguez Campuzano.' },
+	{ href: './estimada-comunidad/', title: 'Estimada comunidad', img: imgLab, alt: 'El elefantito lee Análisis Contingencial en el laboratorio.' },
+]} />
+
 Publicaciones de esta sección:
 
 - [[Concepto] Análisis Contingencial (AC): ¿La clave para una práctica psicológica verdaderamente científica y contextualizada?](./analisis-contingencial-ac-la-clave-para-una-practica-psicologica-verdaderamente/)

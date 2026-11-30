@@ -5,6 +5,10 @@ sidebar:
   order: 16
   label: "[Comentario Admin] NOCHES DE SANGRE"
 ---
+![Póster conceptual «Noches de sangre», de Interconductismo Films.](../../../assets/portadas/noches-de-sangre.jpg)
+
+*Póster conceptual «Noches de sangre», de Interconductismo Films.*
+
 > El siguiente texto fue realizado originalmente como un pequeño mapa conceptual con un ejemplo aplicable, pero en el intento de tratar de hacerlo interactivo se terminó por optar el hacer un diminuta literatura entretenida, que explique todos los elementos del interconductismo respecto al segmento interconductual... Y no pude resistir y le hice un poster , en fin :3 espero les guste.
 
 La puerta del quirófano se abrió de golpe. El cuerpo ensangrentado de un joven llegó rodeado de voces urgentes y miradas tensas. Valeria, experta cirujana, estaba lista para la urgencia. Había realizado cirugías como esta docenas de veces, cada paso, cada movimiento necesario, cada herramienta, era como respirar, automático (Historia interconductual).

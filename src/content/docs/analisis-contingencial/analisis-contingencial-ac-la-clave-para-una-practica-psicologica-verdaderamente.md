@@ -5,6 +5,10 @@ sidebar:
   order: 11
   label: "[Concepto] Análisis Contingencial (AC): ¿La clave para una práctica psicológica verdaderamente científica y contextualizada?"
 ---
+![El elefante lee el libro Análisis Contingencial, de Ma. Lourdes Rodríguez Campuzano.](../../../assets/portadas/analisis-contingencial-libro.jpg)
+
+*El elefante lee el libro Análisis Contingencial, de Ma. Lourdes Rodríguez Campuzano.*
+
 El AC es una metodología para el análisis y la modificación del comportamiento humano desarrollado por Maria Lourdes Rodriguez, Díaz-González, Landa, Rodríguez y Ribes en 1986 , el AC no es solo un conjunto de técnicas, sino una metodología completa para el análisis y cambio del comportamiento individual, fundamentada sólidamente en la teoría interconductual de Kantor y en la taxonomía funcional de Ribes y López.
 
 Este modelo sirve tanto para intervención como para investigación

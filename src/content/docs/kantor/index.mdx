@@ -6,6 +6,18 @@ sidebar:
   label: Índice
 ---
 
+
+import PortadasSeccion from '../../../components/PortadasSeccion.astro';
+import imgManifiesto from '../../../assets/portadas/kantor-estatua.jpg';
+import imgAristoteles from '../../../assets/portadas/filosofia-aristotelica.jpg';
+import imgEvento from '../../../assets/portadas/evento-psicologico.jpg';
+
+<PortadasSeccion items={[
+	{ href: './manifiesto-interconductista/', title: 'Manifiesto Interconductista', img: imgManifiesto, alt: 'Jacob Robert Kantor (1888-1984), creador del interconductismo.' },
+	{ href: './dato-historico/', title: 'Dato Histórico', img: imgAristoteles, alt: 'El elefante esculpe a otro elefante en piedra (potencia y acto).' },
+	{ href: './evento-psicologico/', title: 'Evento psicológico', img: imgEvento, alt: 'Infografía «Evento psicológico» con el Dr. Elefantor.' },
+]} />
+
 Publicaciones de esta sección:
 
 - [[Libro] MANIFIESTO INTERCONDUCTISTA](./manifiesto-interconductista/)

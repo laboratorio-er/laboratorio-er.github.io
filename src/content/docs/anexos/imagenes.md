@@ -5,9 +5,7 @@ sidebar:
   order: 2
   label: Imágenes
 ---
-![Póster conceptual "Noches de sangre", de Interconductismo Films.](../../../assets/imagenes/p179-poster-conceptual-noches-de-sangre-de-interconductismo-films.jpg)
-
-*Póster conceptual "Noches de sangre", de Interconductismo Films.*
+Las portadas de las entradas que pudimos identificar con certeza están ahora al inicio de cada publicación (y como miniatura en el índice de su sección). Aquí quedan las imágenes del canal que no se pudieron asignar a una entrada sin adivinar, junto con las matrices y tablas de anexo.
 
 ![Anexo 1. Matriz de combinaciones SsE / OsE.](../../../assets/imagenes/p179-anexo-1-matriz-de-combinaciones-sse-ose.jpg)
 
@@ -61,10 +59,6 @@ sidebar:
 
 *Ilustración "Psico-log-Oh!": carta "Alineación psico fantasmal".*
 
-![Infografía "Génesis de la ciencia": fundamentos, marcos y práctica.](../../../assets/imagenes/p186-infografia-genesis-de-la-ciencia-fundamentos-marcos-y-practica.jpg)
-
-*Infografía "Génesis de la ciencia": fundamentos, marcos y práctica.*
-
 ![Ilustración de un elefantito en un prado al atardecer.](../../../assets/imagenes/p186-ilustracion-de-un-elefantito-en-un-prado-al-atardecer.jpg)
 
 *Ilustración de un elefantito en un prado al atardecer.*
@@ -73,25 +67,9 @@ sidebar:
 
 *Ilustración de dos elefantitos astronautas en la Luna.*
 
-![Infografía "Evento psicológico" con el Dr. Elefantor.](../../../assets/imagenes/p187-infografia-evento-psicologico-con-el-dr-elefantor.jpg)
-
-*Infografía "Evento psicológico" con el Dr. Elefantor.*
-
-![Infografía "El evento vs. el constructo": realidad bruta y herramienta de abstracción.](../../../assets/imagenes/p188-infografia-el-evento-vs-el-constructo-realidad-bruta-y-herramienta-de-abstraccio.jpg)
-
-*Infografía "El evento vs. el constructo": realidad bruta y herramienta de abstracción.*
-
 ![Ilustración festiva "Feiz otoño" con elefantitos en un picnic.](../../../assets/imagenes/p188-ilustracion-festiva-feiz-otono-con-elefantitos-en-un-picnic.jpg)
 
 *Ilustración festiva "Feiz otoño" con elefantitos en un picnic.*
-
-![El lenguaje como "estímulo sustituto" de la realidad (Man-Sah-Nah).](../../../assets/imagenes/p189-el-lenguaje-como-estimulo-sustituto-de-la-realidad-man-sah-nah.jpg)
-
-*El lenguaje como "estímulo sustituto" de la realidad (Man-Sah-Nah).*
-
-![Ilustración "Emilio Ribes" en una galería de arte.](../../../assets/imagenes/p189-ilustracion-emilio-ribes-en-una-galeria-de-arte.jpg)
-
-*Ilustración "Emilio Ribes" en una galería de arte.*
 
 ![Anexo A1-N2. De las cuatro causas a los conceptos del campo psicológico.](../../../assets/imagenes/p190-anexo-a1-n2-de-las-cuatro-causas-a-los-conceptos-del-campo-psicologico.jpg)
 

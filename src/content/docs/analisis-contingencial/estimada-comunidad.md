@@ -5,6 +5,10 @@ sidebar:
   order: 26
   label: "ESTIMADA COMUNIDAD."
 ---
+![Ilustración del elefantito leyendo «Análisis Contingencial», de Ma. Lourdes Rodríguez Campuzano.](../../../assets/portadas/analisis-contingencial-laboratorio.jpg)
+
+*Ilustración del elefantito leyendo «Análisis Contingencial», de Ma. Lourdes Rodríguez Campuzano.*
+
 A lo largo de estos días, hemos explorado el Análisis Contingencial, una poderosa herramienta para generar cambios significativos, tanto a nivel microcontingencial como macrocontingencial y ayudar a las personas a solucionar conflictos en su presente.
 
 Nuestro objetivo principal ha sido despertar el interés en este tema y en el libro que lo aborda.
@@ -21,6 +25,3 @@ Agradecemos sinceramente su participación e interés. Esperamos que esta introd
 
 -El Aris
 
-![Ilustración del elefantito leyendo "Análisis Contingencial", de Ma. Lourdes Rodríguez Campuzano.](../../../assets/imagenes/p070-ilustracion-del-elefantito-leyendo-analisis-contingencial-de-ma-lourdes-rodrigue.jpg)
-
-*Ilustración del elefantito leyendo "Análisis Contingencial", de Ma. Lourdes Rodríguez Campuzano.*

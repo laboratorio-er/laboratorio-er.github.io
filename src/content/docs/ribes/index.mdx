@@ -6,6 +6,16 @@ sidebar:
   label: Índice
 ---
 
+
+import PortadasSeccion from '../../../components/PortadasSeccion.astro';
+import imgRibes from '../../../assets/portadas/emilio-ribes.jpg';
+import imgTP from '../../../assets/portadas/teoria-de-la-psicologia.jpg';
+
+<PortadasSeccion items={[
+	{ href: './mini-biografia-de-emilio-ribes/', title: 'Mini biografía de Emilio Ribes', img: imgRibes, alt: 'Emilio Ribes, ilustración en una galería de arte.' },
+	{ href: './teoria-de-la-psicologia-tp/', title: 'Teoría de la Psicología (TP)', img: imgTP, alt: 'El elefante lee Teoría de la Psicología, de Emilio Ribes Iñesta.' },
+]} />
+
 Publicaciones de esta sección:
 
 - [[Historia] MINI BIOGRAFÍA DE EMILIO RIBES.](./mini-biografia-de-emilio-ribes/)

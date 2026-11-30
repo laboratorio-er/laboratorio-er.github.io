@@ -5,6 +5,10 @@ sidebar:
   order: 12
   label: "[Concepto] TEORÍA DE LA PSICOLOGÍA (TP) (1)"
 ---
+![El elefante lee Teoría de la Psicología, de Emilio Ribes Iñesta.](../../../assets/portadas/teoria-de-la-psicologia.jpg)
+
+*El elefante lee Teoría de la Psicología, de Emilio Ribes Iñesta.*
+
 **ACTUALIZACIONES CONCEPTUALES DEL INTERCONDUCTISMO QUE LE DAN FORMA A LA TEORÍA DE LA PSICOLOGÍA**
 
 ### Parte I.

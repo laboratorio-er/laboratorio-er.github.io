@@ -5,6 +5,10 @@ sidebar:
   order: 27
   label: "EVENTOS VS. CONSTRUCTOS"
 ---
+![Infografía «El evento vs. el constructo»: realidad bruta y herramienta de abstracción.](../../../assets/portadas/eventos-vs-constructos.jpg)
+
+*Infografía «El evento vs. el constructo»: realidad bruta y herramienta de abstracción.*
+
 > Esta es una nota desarrollada mientras estaba participando en un curso de Evaluación Psicológica dirigida por el Mtro. Wilson Mendoza Cabrera. Donde se habló de niveles de inferencia propuestas por Sundberg en 1973. Que permiten identificar el nivel explicativo de los eventos observados. Esto me hizo referencia a las propuestas de kantor sobre la realización de una psicóloga científica.
 
 En psicología, es crucial diferenciar entre dos conceptos clave: los eventos y los constructos.

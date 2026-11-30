@@ -5,6 +5,10 @@ sidebar:
   order: 28
   label: "[Comentario Admin] EL LENGUAJE COMO ESTÍMULO SUSTITUTO DE LA REALIDAD."
 ---
+![El lenguaje como estímulo sustituto de la realidad (Man-Sah-Nah).](../../../assets/portadas/lenguaje-estimulo-sustituto.jpg)
+
+*El lenguaje como estímulo sustituto de la realidad (Man-Sah-Nah).*
+
 Hice una revisión de los temas vistos y creo que es menester hablar de algunos temas antes de pasar a los temas de Emilio Ribes y su aportación a la psicología.
 
 Para el interconductismo las reglas científicas requieren que los aspectos relacionales de los eventos se representen totalmente en proposiciones descriptivas. Dicho de otro modo, la ciencia tiene que basarse en la descripción de la realidad.

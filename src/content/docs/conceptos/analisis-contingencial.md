@@ -4,6 +4,10 @@ description: Definición de análisis contingencial según la introducción del 
 sidebar:
   order: 16
 ---
+![El elefante lee el libro Análisis Contingencial, de Ma. Lourdes Rodríguez Campuzano.](../../../assets/portadas/analisis-contingencial-libro.jpg)
+
+*El elefante lee el libro Análisis Contingencial, de Ma. Lourdes Rodríguez Campuzano.*
+
 
 Cita de [Análisis Contingencial (AC)](../analisis-contingencial/analisis-contingencial-ac-la-clave-para-una-practica-psicologica-verdaderamente/):
 

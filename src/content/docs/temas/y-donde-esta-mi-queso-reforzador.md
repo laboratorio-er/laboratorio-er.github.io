@@ -5,6 +5,10 @@ sidebar:
   order: 11
   label: "[Comentario Admin] ¿Y DONDE ESTÁ MI QUESO (REFORZADOR)?"
 ---
+![¿Y dónde está mi queso (reforzador)?: el laboratorio y el campo.](../../../assets/portadas/reforzador-queso.jpg)
+
+*¿Y dónde está mi queso (reforzador)?: el laboratorio y el campo.*
+
 El interconductismo no utiliza los términos como Reforzador, Castigo y Extinción, debido a que estos términos son de otra propuesta de análisis del comportamiento propuesta por Skinner, **El conductismo operante**. Dónde pretenden describir un proceso del aprendizaje (selección) por consecuencias. No es que el interconductismo niegue su funcionalidad, si no que menciona que es limitada la explicación si se pretende explicar el comportamiento humano bajo esos conceptos (Peña, 2010).
 
 Estos términos surgieron en ambientes controlados y hay variables que no considera: como el ambiente en su totalidad y los cambios fisico-quimicos en la interacción de los individuos con la pluralidad de contactos que existen en su entorno.

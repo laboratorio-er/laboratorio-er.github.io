@@ -1,0 +1,101 @@
+Asignación de portadas (v2)
+===========================
+
+Criterio: solo se asignó una portada cuando el título superpuesto, el orden
+en el PDF o la página de Google Sites coincidían con una entrada, sin adivinar.
+
+Tabla entrada → portada
+-----------------------
+| Entrada | Archivo de la entrada | Portada | Fuente |
+| [Libro] MANIFIESTO INTERCONDUCTISTA | kantor/manifiesto-interconductista | kantor-estatua.jpg (estatua de J. R. Kantor, 1888-1984, con Interconductismo: Fundamentos) | Google Sites (alta resolución); no estaba entre las imágenes extraídas del PDF |
+| [Historia] Dato Histórico | kantor/dato-historico | filosofia-aristotelica.jpg (elefante esculpiendo, potencia y acto) | Google Sites, página de filosofía aristotélica; no estaba en el PDF |
+| [Concepto] EVENTO PSICOLÓGICO | kantor/evento-psicologico | evento-psicologico.jpg / p187 (Dr. Elefantor, título «EVENTO PSICOLÓGICO») | Anexos del PDF, título superpuesto |
+| [Comentario Admin] ¿Y DÓNDE ESTÁ MI QUESO (REFORZADOR)? | temas/y-donde-esta-mi-queso-reforzador | reforzador-queso.jpg (laboratorio vs. campo, título coincidente) | Google Sites; no estaba en el PDF |
+| [Comentario Admin] EL EVENTO PRIVADO | temas/el-evento-privado | evento-privado.jpg (título «La interconducta del evento privado») | Google Sites; no estaba en el PDF |
+| [Comentario Admin] NOCHES DE SANGRE | temas/noches-de-sangre | noches-de-sangre.jpg / p179 (póster) | Anexos del PDF + Google Sites |
+| [Comentario Admin] EXPLICACIÓN DE LA GENESIS DE LA CIENCIA | temas/explicacion-de-la-genesis-de-la-ciencia | genesis-de-la-ciencia.jpg / p186 (infografía con ese título) | Anexos del PDF |
+| EVENTOS VS. CONSTRUCTOS | temas/eventos-vs-constructos | eventos-vs-constructos.jpg / p188 (infografía «El evento vs. el constructo») | Anexos del PDF |
+| [Comentario Admin] EL LENGUAJE COMO ESTÍMULO SUSTITUTO DE LA REALIDAD | temas/el-lenguaje-como-estimulo-sustituto-de-la-realidad | lenguaje-estimulo-sustituto.jpg / p189 (Man-Sah-Nah) | Anexos del PDF |
+| [Concepto] Análisis Contingencial (AC): ¿La clave…? | analisis-contingencial/analisis-contingencial-ac-… | analisis-contingencial-libro.jpg (elefante con lentes en biblioteca, libro azul oficial de Ma. Lourdes Rodríguez Campuzano) | Google Sites (img p070 del PDF es OTRA ilustración, ver abajo) |
+| ESTIMADA COMUNIDAD | analisis-contingencial/estimada-comunidad | analisis-contingencial-laboratorio.jpg / p070 (elefante en laboratorio nocturno leyendo Análisis Contingencial). Ya estaba al final de esta entrada en el PDF; se movió al inicio como cabecera. | PDF, página 70, justo con este texto |
+| [Historia] MINI BIOGRAFÍA DE EMILIO RIBES | ribes/mini-biografia-de-emilio-ribes | emilio-ribes.jpg / p189 (elefante en museo frente al retrato, texto «Emilio Ribes») | Anexos del PDF + Google Sites (versión de alta resolución) |
+| [Concepto] TEORÍA DE LA PSICOLOGÍA (TP) — primera entrega | ribes/teoria-de-la-psicologia-tp | teoria-de-la-psicologia.jpg (elefante en sillón leyendo TP de Emilio Ribes Iñesta) | Google Sites; no estaba en el PDF |
+
+Las páginas de concepto del wiki que corresponden a esos mismos temas
+(evento psicológico, evento privado, reforzador, análisis contingencial)
+reutilizan la misma portada, solo como cabecera de consulta.
+
+Imágenes revisadas y dejadas en Anexos (sin asignar)
+----------------------------------------------------
+- Matrices y tablas de anexo (Anexos 1, 4, 6, 6.1, 7, 8, 9, 10, A1-N2, A2-N2, A1-N3, permutaciones y matrices del caso): son material didáctico de las sesiones de AC/Ribes, no portadas con título de entrada.
+- p185 «Psico-log-Oh! / Alineación psico fantasmal»: no coincide con el título de ninguna entrada.
+- p186 elefantito en un prado al atardecer: sin título superpuesto.
+- p187 dos elefantitos astronautas en la Luna: sin título superpuesto.
+- p188 «Feiz otoño» (picnic): ilustración festiva, no es portada de una entrada.
+- p191 rata en laboratorio; p192 aula; p192 Pavlov; p193 castor; p194 elefantito mecánico / ruta mala; p194 caja de Skinner: viñetas didácticas sin título de entrada. No se adivinó a qué ejemplo de Ribes o Roca pertenecen.
+
+Imágenes de Google Sites no usadas
+----------------------------------
+- Elefante en un campo rompiendo cadenas y engranajes (sin título): no hay entrada evidente.
+- Libro «Interconductismo para Dummies» (Phanphy, El Aris, José Pachacama): no aparece como publicación en el PDF de la recopilación.
+- Diagrama del segmento conductual: ya está dentro de la entrada «¡Hola!», como figura del post, no como portada tipográfica.
+
+p019 (segmento conductual) y los diagramas RB-1 / RB-2 se mantienen como
+figuras dentro de sus publicaciones, no se promovieron a portada.
+
+Entradas del canal que quedaron sin portada
+-------------------------------------------
+Hace falta que Aris envíe la portada de cada una (o confirme si alguna de
+las ilustraciones sin título le pertenece). Todas las demás publicaciones
+del canal, salvo las 13 de la tabla anterior, están sin portada. Entre ellas,
+de forma destacada (biografías, aperturas de sección y textos de tema propio):
+
+Inicio
+- Bienvenida
+
+I. Kantor (todas excepto Manifiesto, Dato Histórico y Evento psicológico)
+- Campo Interconductual, partes I y II
+- Función de estímulo y función de respuesta
+- Medio de contacto
+- Factores ambientales (contextuales)
+- Límite de campo
+- Historia interconductual / Segmento posterior / Evolución de estímulo
+- Segmento de conductal
+- Diferencias entre segmento conductual, historia interconductual y evento psicológico
+- Segmento siguiente
+- Referencias
+- ¡Hola!
+
+II. Temas (todas excepto las seis asignadas)
+- El liderazgo desde el interconductismo
+- Link directo a
+- Un vídeo de José Pachacama
+- ¿Cómo se aplica el interconductismo?
+- ¿Qué es el pensamiento?
+- La ineficiencia del dualismo y la inexistencia del mentalismo
+- El mentalismo. El infinito y mitologización
+- Nivel 2: Marco / Nivel 3: Práctica
+- ¿Al no tener fórmulas el interconductismo es sencillo?
+- ¿Qué es el duelo para el interconductismo?
+- La insustancialidad del amor
+
+III. Análisis Contingencial (todas excepto la intro y Estimada comunidad)
+- Bibliografía que sustenta el AC
+- Pasos 1 a 5 y sus ejemplos (1.5, 2, 2.5.1, 2.5.2, 3, 3.3, 4, 4.2, 5)
+- Interludio
+- Entonces cuál es el Génesis del comportamiento mi aris?
+- Paréntesis
+
+IV. Ribes (todas excepto la mini biografía y la primera entrega de TP)
+- Las demás entregas de TP, el primer capítulo, Niveles 1 a 4 y sus ejemplos,
+  disculpas, dato random, corolarios TP2, reflexiones TP3, colección de papers, etc.
+
+V. Roca (todas, incluida la mini biografía de Joseph Roca i Balasch)
+- No se encontró ninguna portada con su nombre o el título de su libro
+  entre las imágenes del PDF ni en la portada de Google Sites.
+
+Cierre
+- Sobre el canal, Felicidades, Enlaces, aporte de José Pachacama
+
+VI. Diagramas
+- RB-1 y RB-2 (tienen figura propia, no portada tipográfica)

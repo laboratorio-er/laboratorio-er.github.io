@@ -1,0 +1,29 @@
+---
+import type { ImageMetadata } from 'astro';
+
+export interface PortadaItem {
+	href: string;
+	title: string;
+	img: ImageMetadata;
+	alt: string;
+}
+
+interface Props {
+	items: PortadaItem[];
+}
+
+const { items } = Astro.props;
+---
+
+<ul class="er-portadas">
+	{
+		items.map((item) => (
+			<li>
+				<a class="er-index-card" href={item.href}>
+					<img src={item.img.src} alt={item.alt} width={item.img.width} height={item.img.height} />
+					<span>{item.title}</span>
+				</a>
+			</li>
+		))
+	}
+</ul>

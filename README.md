@@ -45,4 +45,4 @@ Un dominio propio (por ejemplo `laboratorioer.com`) se puede conectar después a
 
 ## Contenido
 
-Las publicaciones están en `src/content/docs/`, agrupadas por sección. Las imágenes están en `src/assets/imagenes/`. El script `scripts/extraer_pdf.py` sirve para volver a extraer el texto del PDF de la recopilación; no hace falta ejecutarlo para construir el sitio.
+Las publicaciones están en `src/content/docs/`, agrupadas por sección. Las imágenes del canal están en `src/assets/imagenes/`. El logotipo, el banner oficial y la mascota están en `src/assets/brand/`; las portadas de las entradas, en `src/assets/portadas/`. El script `scripts/extraer_pdf.py` sirve para volver a extraer el texto del PDF de la recopilación; no hace falta ejecutarlo para construir el sitio.

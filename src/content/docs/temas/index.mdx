@@ -6,6 +6,24 @@ sidebar:
   label: Índice
 ---
 
+
+import PortadasSeccion from '../../../components/PortadasSeccion.astro';
+import imgQueso from '../../../assets/portadas/reforzador-queso.jpg';
+import imgPrivado from '../../../assets/portadas/evento-privado.jpg';
+import imgNoches from '../../../assets/portadas/noches-de-sangre.jpg';
+import imgGenesis from '../../../assets/portadas/genesis-de-la-ciencia.jpg';
+import imgConstructos from '../../../assets/portadas/eventos-vs-constructos.jpg';
+import imgLenguaje from '../../../assets/portadas/lenguaje-estimulo-sustituto.jpg';
+
+<PortadasSeccion items={[
+	{ href: './y-donde-esta-mi-queso-reforzador/', title: '¿Y dónde está mi queso (reforzador)?', img: imgQueso, alt: '¿Y dónde está mi queso (reforzador)?: el laboratorio y el campo.' },
+	{ href: './el-evento-privado/', title: 'El evento privado', img: imgPrivado, alt: 'La interconducta del «evento privado».' },
+	{ href: './noches-de-sangre/', title: 'Noches de sangre', img: imgNoches, alt: 'Póster conceptual «Noches de sangre».' },
+	{ href: './explicacion-de-la-genesis-de-la-ciencia/', title: 'Génesis de la ciencia', img: imgGenesis, alt: 'Infografía «Génesis de la ciencia».' },
+	{ href: './eventos-vs-constructos/', title: 'Eventos vs. constructos', img: imgConstructos, alt: 'Infografía «El evento vs. el constructo».' },
+	{ href: './el-lenguaje-como-estimulo-sustituto-de-la-realidad/', title: 'El lenguaje como estímulo sustituto', img: imgLenguaje, alt: 'El lenguaje como estímulo sustituto de la realidad.' },
+]} />
+
 Publicaciones de esta sección:
 
 - [[Comentario Admin] ¿Y DONDE ESTÁ MI QUESO (REFORZADOR)?](./y-donde-esta-mi-queso-reforzador/)

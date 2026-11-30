@@ -2,21 +2,51 @@
 title: Laboratorio E↔R
 description: Wiki de interconductismo. Recopilación del canal de WhatsApp Laboratorio E<->R (Interconducteams).
 template: splash
-hero:
-  title: Laboratorio E&lt;-&gt;R
-  tagline: Interconductismo — recopilación del canal. Un wiki con las publicaciones de Laboratorio E&lt;-&gt;R (Interconducteams).
-  actions:
-    - text: Unirse al canal de WhatsApp
-      link: https://whatsapp.com/channel/0029Vb6lhj5KWEKq7frFJz0J
-      icon: external
-      variant: primary
-    - text: Empezar por Kantor
-      link: kantor/
-      icon: right-arrow
-      variant: minimal
 ---
 
-import { Card, CardGrid, LinkButton } from '@astrojs/starlight/components';
+import { LinkButton } from '@astrojs/starlight/components';
+import banner from '../../assets/brand/banner-oficial.jpg';
+import mascota from '../../assets/brand/elefante-mascota.png';
+import portadaKantor from '../../assets/portadas/kantor-estatua.jpg';
+import portadaTemas from '../../assets/portadas/reforzador-queso.jpg';
+import portadaAC from '../../assets/portadas/analisis-contingencial-libro.jpg';
+import portadaRibes from '../../assets/portadas/emilio-ribes.jpg';
+
+<div class="er-home">
+	<div class="er-banner">
+		<img
+			src={banner.src}
+			alt="Página oficial Laboratorio E-R: el logotipo, un círculo rojo y un cuadrado navy, y dos elefantes ilustrados, uno con una lupa."
+			width={banner.width}
+			height={banner.height}
+			class="er-banner-img"
+		/>
+	</div>
+	<div class="er-welcome">
+		<img
+			src={mascota.src}
+			alt="Mascota de Interconducteams: un elefante gris de mirada curiosa."
+			class="er-mascota"
+			width={mascota.width}
+			height={mascota.height}
+		/>
+		<div class="er-welcome-text">
+			<p class="er-kicker">Interconducteams</p>
+			<h1 class="er-title">Laboratorio E↔R</h1>
+			<p class="er-tag">
+				¡Bienvenido, bienvenida, bienvenide! Un espacio para adentrarse en el interconductismo, con rigor y en un lenguaje accesible.
+			</p>
+			<div class="er-actions">
+				<LinkButton href="https://whatsapp.com/channel/0029Vb6lhj5KWEKq7frFJz0J" icon="external" variant="primary">
+					Unirse al canal de WhatsApp
+				</LinkButton>
+				<LinkButton href="kantor/" icon="right-arrow" variant="minimal">
+					Empezar por Kantor
+				</LinkButton>
+			</div>
+		</div>
+	</div>
+</div>
 
 La conducta, como evento psicológico, debe entenderse como interconducta (Kantor, 1924), que significa la interacción de los organismos con otros organismos, eventos y objetos –y sus propiedades atribuidas–, delimitada en un campo contigencial en el cual diversos factores participan y probabilizan la ocurrencia de las interacciones psicológicas (Kantor, 1959; Kantor & Smith, 1975).
 
@@ -28,36 +58,69 @@ Reconocemos que la literatura científica puede ser densa; por ello, nuestro obj
 
 Los textos se reproducen tal como se publicaron en el canal, sin resumir ni reescribir. La [bienvenida completa y la simbología](inicio/bienvenida/) están en el wiki.
 
-<LinkButton href="https://whatsapp.com/channel/0029Vb6lhj5KWEKq7frFJz0J" icon="external" variant="primary">
-	Canal de WhatsApp Laboratorio E&lt;-&gt;R
-</LinkButton>
-
 ## Secciones
 
-<CardGrid>
-	<Card title="I. Kantor" icon="open-book">
-		Manifiesto interconductista y campo interconductual.
-		[Entrar](kantor/)
-	</Card>
-	<Card title="II. Temas" icon="document">
-		Reforzador, evento privado, liderazgo, pensamiento, dualismo, génesis de la ciencia, fórmulas, duelo, amor, eventos y constructos, lenguaje.
-		[Entrar](temas/)
-	</Card>
-	<Card title="III. Análisis Contingencial" icon="puzzle">
-		Introducción, bibliografía y pasos 1 a 5, con el ejemplo de la violencia intrafamiliar.
-		[Entrar](analisis-contingencial/)
-	</Card>
-	<Card title="IV. Ribes" icon="star">
-		Teoría de la Psicología: biografía, actualizaciones conceptuales, niveles 1 a 4, corolarios y reflexiones últimas.
-		[Entrar](ribes/)
-	</Card>
-	<Card title="V. Roca" icon="information">
-		Biografía, Ciencia General, niveles 1 a 3, taxonomía y ejemplos.
-		[Entrar](roca/)
-	</Card>
-	<Card title="Conceptos, diagramas y anexos" icon="list-format">
-		[Conceptos](conceptos/) · [Diagramas RB-1 y RB-2](diagramas/) · [Anexos](anexos/) · [Cierre](cierre/)
-	</Card>
-</CardGrid>
+<ul class="er-secs">
+	<li>
+		<a class="er-sec" href="kantor/">
+			<img src={portadaKantor.src} alt="Jacob Robert Kantor, creador del interconductismo." width={portadaKantor.width} height={portadaKantor.height} />
+			<div class="er-sec-body">
+				<h2>I. Kantor</h2>
+				<p>Manifiesto interconductista y campo interconductual.</p>
+			</div>
+		</a>
+	</li>
+	<li>
+		<a class="er-sec" href="temas/">
+			<img src={portadaTemas.src} alt="¿Y dónde está mi queso (reforzador)?" width={portadaTemas.width} height={portadaTemas.height} />
+			<div class="er-sec-body">
+				<h2>II. Temas</h2>
+				<p>Reforzador, evento privado, liderazgo, pensamiento, dualismo, génesis de la ciencia, duelo, amor, eventos y constructos, lenguaje.</p>
+			</div>
+		</a>
+	</li>
+	<li>
+		<a class="er-sec" href="analisis-contingencial/">
+			<img src={portadaAC.src} alt="El elefante lee el libro Análisis Contingencial." width={portadaAC.width} height={portadaAC.height} />
+			<div class="er-sec-body">
+				<h2>III. Análisis Contingencial</h2>
+				<p>Introducción, bibliografía y pasos 1 a 5, con el ejemplo de la violencia intrafamiliar.</p>
+			</div>
+		</a>
+	</li>
+	<li>
+		<a class="er-sec" href="ribes/">
+			<img src={portadaRibes.src} alt="Mini biografía de Emilio Ribes." width={portadaRibes.width} height={portadaRibes.height} />
+			<div class="er-sec-body">
+				<h2>IV. Ribes</h2>
+				<p>Teoría de la Psicología: biografía, actualizaciones conceptuales, niveles 1 a 4, corolarios y reflexiones últimas.</p>
+			</div>
+		</a>
+	</li>
+	<li>
+		<a class="er-sec" href="roca/">
+			<div class="er-sec-empty">
+				<img src={mascota.src} alt="" width="180" height="200" />
+			</div>
+			<div class="er-sec-body">
+				<h2>V. Roca</h2>
+				<p>Biografía, Ciencia General, niveles 1 a 3, taxonomía y ejemplos.</p>
+			</div>
+		</a>
+	</li>
+	<li>
+		<a class="er-sec" href="conceptos/">
+			<div class="er-sec-empty">
+				<img src={mascota.src} alt="" width="180" height="200" />
+			</div>
+			<div class="er-sec-body">
+				<h2>Conceptos, diagramas y anexos</h2>
+				<p>Índice de conceptos, diagramas RB-1 y RB-2, anexos y cierre del canal.</p>
+			</div>
+		</a>
+	</li>
+</ul>
+
+También puedes ir directo a [Conceptos](conceptos/), [Diagramas RB-1 y RB-2](diagramas/), [Anexos](anexos/) o el [Cierre](cierre/).
 
 El sitio original en Google Sites es [Laboratorio E-R](https://sites.google.com/view/laboratorioer/home). Este wiki es una recopilación para consulta, con buscador y navegación por secciones.

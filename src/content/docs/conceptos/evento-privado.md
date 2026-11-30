@@ -4,6 +4,10 @@ description: Definición de evento privado según las publicaciones del canal.
 sidebar:
   order: 14
 ---
+![La interconducta del «evento privado»: regulación social y cultural.](../../../assets/portadas/evento-privado.jpg)
+
+*La interconducta del «evento privado»: regulación social y cultural.*
+
 
 Cita de [EL EVENTO PRIVADO](../temas/el-evento-privado/):
 

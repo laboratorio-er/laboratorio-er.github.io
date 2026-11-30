@@ -5,6 +5,10 @@ sidebar:
   order: 21
   label: "[Comentario Admin] EXPLICACIÓN DE LA GENESIS DE LA CIENCIA."
 ---
+![Infografía «Génesis de la ciencia»: fundamentos, marcos y práctica.](../../../assets/portadas/genesis-de-la-ciencia.jpg)
+
+*Infografía «Génesis de la ciencia»: fundamentos, marcos y práctica.*
+
 1⃣ **NIVEL 1: FUNDAMENTOS FILOSOFICOS**
 
 (El "Porqué" filosófico)
