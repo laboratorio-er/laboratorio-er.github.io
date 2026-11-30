@@ -5,18 +5,18 @@ import starlight from '@astrojs/starlight';
 // ---------------------------------------------------------------------------
 // Publicación
 // ---------------------------------------------------------------------------
-// GitHub Pages (recomendado para empezar):
-//   SITE = 'https://USUARIO.github.io'
-//   BASE = '/laboratorio-er/'
+// GitHub Pages (sitio de la organización, este repositorio):
+//   SITE = 'https://laboratorio-er.github.io'
+//   BASE = '/'
 // Cloudflare Pages (dominio *.pages.dev o dominio propio):
 //   SITE = 'https://laboratorio-er.pages.dev'
 //   BASE = '/'
 // Puedes pasarlos como variables de entorno al hacer el build, por ejemplo:
-//   SITE=https://tu-usuario.github.io BASE=/laboratorio-er/ npm run build
+//   SITE=https://laboratorio-er.github.io BASE=/ npm run build
 // El flujo de trabajo en .github/workflows/deploy.yml ya lo hace solo.
 // ---------------------------------------------------------------------------
-const site = process.env.SITE || 'https://USUARIO.github.io';
-const base = process.env.BASE || '/laboratorio-er/';
+const site = process.env.SITE || 'https://laboratorio-er.github.io';
+const base = process.env.BASE || '/';
 const withBase = (path) =>
 	`${base.replace(/\/+$/, '')}/${path.replace(/^\/+/, '')}`;
 

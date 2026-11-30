@@ -1,6 +1,4 @@
-# Despliegue en GitHub Pages. No está activo hasta que subas el repositorio
-# y habilites GitHub Pages con "GitHub Actions" como fuente.
-# No hagas push hasta que tú lo decidas.
+# Despliegue en GitHub Pages con Actions (sitio de la organización).
 name: Desplegar en GitHub Pages
 
 on:
@@ -28,13 +26,16 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - name: Configurar Pages
+        id: pages
+        uses: actions/configure-pages@v5
       - name: Instalar
         run: npm ci
       - name: Construir
         run: npm run build
         env:
-          SITE: https://${{ github.repository_owner }}.github.io
-          BASE: /${{ github.event.repository.name }}/
+          SITE: ${{ steps.pages.outputs.origin }}
+          BASE: ${{ steps.pages.outputs.base_path }}
       - name: Subir artefacto
         uses: actions/upload-pages-artifact@v3
         with:

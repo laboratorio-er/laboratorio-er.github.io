@@ -13,7 +13,7 @@ npm install
 npm run dev
 ```
 
-El sitio queda en `http://localhost:4321/laboratorio-er/` (la ruta incluye `/laboratorio-er/` porque está preparado para GitHub Pages).
+El sitio queda en `http://localhost:4321/`.
 
 Para generar la versión de producción y previsualizarla:
 
@@ -28,12 +28,9 @@ El proyecto es un sitio estático. Puedes subirlo a **GitHub Pages** o **Cloudfl
 
 ### GitHub Pages
 
-1. Crea un repositorio (por ejemplo `laboratorio-er`) y súbelo. Aún no hace falta un dominio.
-2. En el repositorio, ve a *Settings → Pages* y elige **GitHub Actions** como fuente.
-3. El flujo de trabajo `.github/workflows/deploy.yml` construye y publica en cada push a `main`.
-4. La dirección queda como `https://TU-USUARIO.github.io/laboratorio-er/`.
+El sitio público está en **[https://laboratorio-er.github.io/](https://laboratorio-er.github.io/)**, a partir del repositorio [`laboratorio-er/laboratorio-er.github.io`](https://github.com/laboratorio-er/laboratorio-er.github.io).
 
-Si el repositorio no se llama `laboratorio-er`, cambia la variable `BASE` en `astro.config.mjs` o al construir (el flujo de trabajo ya usa el nombre del repositorio).
+El flujo de trabajo `.github/workflows/deploy.yml` construye y publica en cada push a `main`, con GitHub Actions como fuente de Pages. El `site` es `https://laboratorio-er.github.io` y el `base` es `/`.
 
 ### Cloudflare Pages
 
