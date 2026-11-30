@@ -589,8 +589,13 @@ header.header {
 .er-mascota-wrap:focus-visible { outline: 3px solid var(--er-coral); outline-offset: 6px; border-radius: 1rem; }
 .er-globo {
 	position: absolute;
-	top: -9%;
-	right: 4%;
+	top: -16%;
+	right: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	line-height: 1.1;
+	white-space: nowrap;
 	z-index: 2;
 	padding: 0.35rem 0.8rem;
 	border-radius: 1rem;
@@ -627,3 +632,7 @@ header.header {
 	.saluda .er-globo { animation: er-globo-quieto 2s linear both; }
 	@keyframes er-globo-quieto { 0%, 85% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
 }
+
+.er-globo strong { font-size: 1.15rem; font-weight: 800; color: var(--er-red, #c8102e); }
+.er-globo small { font-size: 0.78rem; font-weight: 700; opacity: 0.75; }
+@media (max-width: 50rem) { .er-globo { top: -14%; right: -8%; } }
