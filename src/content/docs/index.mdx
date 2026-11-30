@@ -23,13 +23,35 @@ import portadaRibes from '../../assets/portadas/emilio-ribes.jpg';
 		/>
 	</div>
 	<div class="er-welcome">
-		<img
-			src={mascota.src}
-			alt="Mascota de Interconducteams: un elefante gris de mirada curiosa."
-			class="er-mascota"
-			width={mascota.width}
-			height={mascota.height}
-		/>
+		<span class="er-mascota-wrap" id="er-mascota" tabindex="0" title="¡Hola!">
+			<span class="er-globo" aria-hidden="true">¡Hola!</span>
+			<img
+				src={mascota.src}
+				alt="Mascota de Interconducteams: un elefante gris de mirada curiosa."
+				class="er-mascota"
+				width={mascota.width}
+				height={mascota.height}
+			/>
+		</span>
+		<script>
+			{`(() => {
+				const w = document.getElementById('er-mascota');
+				if (!w) return;
+				let ocupado = false;
+				const saludar = () => {
+					if (ocupado) return;
+					ocupado = true;
+					w.classList.remove('saluda');
+					void w.offsetWidth;
+					w.classList.add('saluda');
+					setTimeout(() => { w.classList.remove('saluda'); ocupado = false; }, 2600);
+				};
+				setTimeout(saludar, 500);
+				w.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') saludar(); });
+				w.addEventListener('click', saludar);
+				w.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); saludar(); } });
+			})();`}
+		</script>
 		<div class="er-welcome-text">
 			<p class="er-kicker">Interconducteams</p>
 			<h1 class="er-title">Laboratorio E↔R</h1>

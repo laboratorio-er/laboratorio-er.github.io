@@ -576,3 +576,66 @@ header.header {
 .er-migas-sep { color: var(--sl-color-gray-4); }
 .er-nota { border-inline-start: 3px solid var(--er-coral); padding: 0.4rem 0.9rem; background: color-mix(in srgb, var(--er-coral) 8%, transparent); border-radius: 0 0.6rem 0.6rem 0; }
 .er-card-extra { font-size: 0.78rem; color: var(--sl-color-gray-3); }
+
+/* v5: saludo de la mascota en la portada (misma imagen, solo movimiento) */
+.er-mascota-wrap {
+	position: relative;
+	display: inline-block;
+	flex: 0 0 auto;
+	cursor: pointer;
+	-webkit-tap-highlight-color: transparent;
+	outline: none;
+}
+.er-mascota-wrap:focus-visible { outline: 3px solid var(--er-coral); outline-offset: 6px; border-radius: 1rem; }
+.er-globo {
+	position: absolute;
+	top: 2%;
+	right: -14%;
+	z-index: 2;
+	padding: 0.35rem 0.8rem;
+	border-radius: 1rem;
+	background: #fff;
+	color: var(--er-navy-deep, #1e2a3e);
+	font-family: var(--sl-font);
+	font-weight: 800;
+	font-size: 1.05rem;
+	box-shadow: 0 6px 16px rgba(20, 28, 40, 0.18);
+	opacity: 0;
+	transform: scale(0.6) translateY(6px);
+	transform-origin: 15% 100%;
+	pointer-events: none;
+}
+.er-globo::after {
+	content: '';
+	position: absolute;
+	left: 14%;
+	bottom: -7px;
+	border: 8px solid transparent;
+	border-top-color: #fff;
+	border-bottom: 0;
+}
+.saluda .er-globo { animation: er-globo 2.6s ease-out both; }
+@keyframes er-globo {
+	0% { opacity: 0; transform: scale(0.6) translateY(6px); }
+	12% { opacity: 1; transform: scale(1.08) translateY(0); }
+	20%, 75% { opacity: 1; transform: scale(1); }
+	100% { opacity: 0; transform: scale(0.9) translateY(-4px); }
+}
+@media (prefers-reduced-motion: no-preference) {
+	.saluda .er-mascota { animation: er-saludo 2.4s ease-in-out both; transform-origin: 50% 95%; }
+}
+@keyframes er-saludo {
+	0% { transform: translateY(0) rotate(0); }
+	8% { transform: translateY(-10px) rotate(0) scale(1.03); }
+	20% { transform: translateY(-6px) rotate(-9deg); }
+	33% { transform: translateY(-6px) rotate(7deg); }
+	46% { transform: translateY(-6px) rotate(-9deg); }
+	59% { transform: translateY(-6px) rotate(7deg); }
+	72% { transform: translateY(-4px) rotate(-5deg); }
+	86% { transform: translateY(-2px) rotate(2deg); }
+	100% { transform: translateY(0) rotate(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+	.saluda .er-globo { animation: er-globo-quieto 2s linear both; }
+	@keyframes er-globo-quieto { 0%, 85% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+}
