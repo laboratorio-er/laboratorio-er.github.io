@@ -1,9 +1,12 @@
 ---
-title: "[Concepto] TEORÍA DE LA PSICOLOGÍA."
+title: "Teoría de la Psicología: plan de revisión"
+tituloOriginal: "[Concepto] TEORÍA DE LA PSICOLOGÍA."
+tipo: "Concepto"
+seccion: "ribes"
+grupo: "La obra: plan y primer capítulo"
 description: "-Plan de revisión de la obra."
 sidebar:
-  order: 16
-  label: "[Concepto] TEORÍA DE LA PSICOLOGÍA."
+  order: 58
 ---
 -Plan de revisión de la obra.
 

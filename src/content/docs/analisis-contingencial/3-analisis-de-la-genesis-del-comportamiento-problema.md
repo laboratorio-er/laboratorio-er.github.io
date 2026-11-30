@@ -1,9 +1,15 @@
 ---
-title: "◆ 3.- ANÁLISIS DE LA GENESIS DEL COMPORTAMIENTO (PROBLEMA).◆"
+title: "Paso 3. Análisis de la génesis del comportamiento (problema)"
+tituloOriginal: "◆ 3.- ANÁLISIS DE LA GENESIS DEL COMPORTAMIENTO (PROBLEMA).◆"
+tipo: "Paso"
+serie: "Análisis Contingencial"
+numero: 3
+total: 5
+seccion: "analisis-contingencial"
+grupo: "Pasos 1 a 5"
 description: "En la microcontinencia ya vimos cómo interactúa el individuo con su entorno y cómo su entorno lo afecta a él en"
 sidebar:
-  order: 18
-  label: "◆ 3.- ANÁLISIS DE LA GENESIS DEL COMPORTAMIENTO (PROBLEMA).◆"
+  order: 43
 ---
 En la microcontinencia ya vimos cómo interactúa el individuo con su entorno y cómo su entorno lo afecta a él en su comportamiento. En la macrocontinencia ya pudimos evaluar qué cuestiones morales son las que están en conflicto sobre sobre la situación de la conducta del individuo, dicho de otra forma: ya establecimos su dimensión moral. Ya identificados estos elementos, ahora si, toca revisar la génesis del comportamiento problema.
 

@@ -1,9 +1,12 @@
 ---
-title: "[Comentario Admin] ¿QUE ES EL DUELO PARA EL INTERCONDUCTISMO?"
+title: "¿Qué es el duelo para el interconductismo?"
+tituloOriginal: "[Comentario Admin] ¿QUE ES EL DUELO PARA EL INTERCONDUCTISMO?"
+tipo: "Comentario"
+seccion: "temas"
+grupo: "Aplicaciones"
 description: "Una propuesta explicativa de las 5 etapas."
 sidebar:
-  order: 25
-  label: "[Comentario Admin] ¿QUE ES EL DUELO PARA EL INTERCONDUCTISMO?"
+  order: 33
 ---
 Una propuesta explicativa de las 5 etapas.
 

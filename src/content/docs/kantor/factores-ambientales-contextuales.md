@@ -1,9 +1,12 @@
 ---
-title: "[Concepto] FACTORES AMBIENTALES (CONTEXTUALES)"
+title: "Factores ambientales (contextuales)"
+tituloOriginal: "[Concepto] FACTORES AMBIENTALES (CONTEXTUALES)"
+tipo: "Concepto"
+seccion: "kantor"
+grupo: "Conceptos del campo interconductual"
 description: "Definición"
 sidebar:
-  order: 17
-  label: "[Concepto] FACTORES AMBIENTALES (CONTEXTUALES)"
+  order: 8
 ---
 Definición
 

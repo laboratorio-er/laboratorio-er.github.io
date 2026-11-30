@@ -1,9 +1,12 @@
 ---
-title: "[Comentario Admin]LA INEFICIENCIA DEL DUALISMO Y LA INEXISTENCIA DEL MENTALISMO."
+title: "La ineficiencia del dualismo y la inexistencia del mentalismo"
+tituloOriginal: "[Comentario Admin]LA INEFICIENCIA DEL DUALISMO Y LA INEXISTENCIA DEL MENTALISMO."
+tipo: "Comentario"
+seccion: "temas"
+grupo: "Filosofía y ciencia"
 description: "El dualismo y el mentalismo son considerados \"malos\" o problemáticos dentro de ciertas perspectivas de la"
 sidebar:
-  order: 19
-  label: "[Comentario Admin]LA INEFICIENCIA DEL DUALISMO Y LA INEXISTENCIA DEL MENTALISMO."
+  order: 22
 ---
 El dualismo y el mentalismo son considerados "malos" o problemáticos dentro de ciertas perspectivas de la psicología (como el interconductismo) porque introducen **fallas lógicas y conceptuales** profundas, que obstaculizan el avance científico de la disciplina y acarrea limitaciones significativas en la aplicación y comprensión de los fenómenos psicológicos. Otro mal para la psicologia ha sido el planteamiento de constructos realizados sin fundamento alguno o utilizando comparativas computacionales pero eso sera tema de otra entrada.
 

@@ -1,9 +1,15 @@
 ---
-title: "Ejemplo complejo de alteración con interacciones linguisticas:"
+title: "Alteración: ejemplo complejo con interacciones lingüísticas"
+tituloOriginal: "Ejemplo complejo de alteración con interacciones linguisticas:"
+tipo: "Ejemplo"
+serie: "Nivel 3. Contactos funcionales"
+numero: 5
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "Un ejemplo de Contingencia de Alteración que depende de la mediación lingüística"
 sidebar:
-  order: 40
-  label: "Ejemplo complejo de alteración con interacciones linguisticas:"
+  order: 81
 ---
 Un ejemplo de Contingencia de Alteración que depende de la mediación lingüística
 

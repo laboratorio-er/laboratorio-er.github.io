@@ -1,9 +1,15 @@
 ---
-title: "◆ 1. ANALISIS MICROCONTINGENCIAL"
+title: "Paso 1. Análisis microcontingencial"
+tituloOriginal: "◆ 1. ANALISIS MICROCONTINGENCIAL"
+tipo: "Paso"
+serie: "Análisis Contingencial"
+numero: 1
+total: 5
+seccion: "analisis-contingencial"
+grupo: "Pasos 1 a 5"
 description: "Microcontingencia: Relaciones inmediatas en la interacción."
 sidebar:
-  order: 13
-  label: "◆ 1. ANALISIS MICROCONTINGENCIAL"
+  order: 37
 ---
 Microcontingencia: Relaciones inmediatas en la interacción.
 

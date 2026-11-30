@@ -1,9 +1,12 @@
 ---
-title: "[Enlace] COLECCION DE PAPERS Y LIBROS DE EMILIO RIBES."
+title: "Colección de papers y libros de Emilio Ribes"
+tituloOriginal: "[Enlace] COLECCION DE PAPERS Y LIBROS DE EMILIO RIBES."
+tipo: "Enlace"
+seccion: "ribes"
+grupo: "Corolarios y reflexiones"
 description: "Les debo el orden, quería dedicarle el tiempo a hacerlo pero, creo que será sobre la marcha :D perdón."
 sidebar:
-  order: 61
-  label: "[Enlace] COLECCION DE PAPERS Y LIBROS DE EMILIO RIBES."
+  order: 100
 ---
 Les debo el orden, quería dedicarle el tiempo a hacerlo pero, creo que será sobre la marcha :D perdón.
 

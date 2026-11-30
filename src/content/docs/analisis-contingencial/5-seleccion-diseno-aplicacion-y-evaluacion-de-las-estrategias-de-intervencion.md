@@ -1,9 +1,15 @@
 ---
-title: "◆ 5. SELECCIÓN, DISEÑO, APLICACIÓN Y EVALUACIÓN DE LAS ESTRATEGIAS DE INTERVENCIÓN ◆"
+title: "Paso 5. Selección, diseño, aplicación y evaluación de las estrategias de intervención"
+tituloOriginal: "◆ 5. SELECCIÓN, DISEÑO, APLICACIÓN Y EVALUACIÓN DE LAS ESTRATEGIAS DE INTERVENCIÓN ◆"
+tipo: "Paso"
+serie: "Análisis Contingencial"
+numero: 5
+total: 5
+seccion: "analisis-contingencial"
+grupo: "Pasos 1 a 5"
 description: "Antes de continuar es importante mencionar sobre:"
 sidebar:
-  order: 23
-  label: "◆ 5. SELECCIÓN, DISEÑO, APLICACIÓN Y EVALUACIÓN DE LAS ESTRATEGIAS DE INTERVENCIÓN ◆"
+  order: 48
 ---
 Antes de continuar es importante mencionar sobre:
 

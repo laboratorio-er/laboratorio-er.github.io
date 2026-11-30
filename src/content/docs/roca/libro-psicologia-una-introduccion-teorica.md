@@ -1,9 +1,12 @@
 ---
-title: "[Concepto] LIBRO: Psicología: una introducción teórica"
+title: "Libro: Psicología, una introducción teórica"
+tituloOriginal: "[Concepto] LIBRO: Psicología: una introducción teórica"
+tipo: "Concepto"
+seccion: "roca"
+grupo: "La obra"
 description: "por: Joseph Roca I Balash"
 sidebar:
-  order: 13
-  label: "[Concepto] LIBRO: Psicología: una introducción teórica"
+  order: 107
 ---
 por: Joseph Roca I Balash
 

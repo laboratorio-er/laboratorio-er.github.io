@@ -1,9 +1,12 @@
 ---
-title: "Ahora, vamos a explicar de forma sencilla el cuadro."
+title: "El cuadro, explicado de forma sencilla"
+tituloOriginal: "Ahora, vamos a explicar de forma sencilla el cuadro."
+tipo: "Comentario"
+seccion: "roca"
+grupo: "Nivel 3. Modelo de campo y taxonomía"
 description: "No quisiera darle mas vueltas al tema pero... igual no es como que en el libro lo expliquen... jajaja"
 sidebar:
-  order: 20
-  label: "Ahora, vamos a explicar de forma sencilla el cuadro."
+  order: 114
 ---
 No quisiera darle mas vueltas al tema pero... igual no es como que en el libro lo expliquen... jajaja
 

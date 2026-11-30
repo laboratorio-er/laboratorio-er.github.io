@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+title: "Nivel 3 · Parte 5. Contingencias de alteración"
+tituloOriginal: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+tipo: "Concepto"
+serie: "Nivel 3. Contactos funcionales"
+numero: 5
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "CONTINGENCIAS DE ALTERACIÓN"
 sidebar:
-  order: 37
-  label: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES (5)"
+  order: 78
 ---
 ### CONTINGENCIAS DE ALTERACIÓN
 

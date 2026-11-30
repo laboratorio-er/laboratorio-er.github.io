@@ -1,0 +1,774 @@
+[
+ {
+  "slug": "inicio",
+  "label": "Inicio",
+  "descripcion": "Presentación del canal y su simbología.",
+  "grupos": [
+   {
+    "slug": "presentacion",
+    "label": "Presentación",
+    "descripcion": "Mensaje de bienvenida del canal.",
+    "pagina": null,
+    "entradas": [
+     {
+      "slug": "inicio/bienvenida",
+      "label": "Bienvenida al canal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "kantor",
+  "label": "I. Kantor",
+  "descripcion": "Publicaciones sobre la obra de J. R. Kantor: el manifiesto interconductista, los antecedentes históricos y los conceptos del campo interconductual.",
+  "grupos": [
+   {
+    "slug": "libro",
+    "label": "Libro",
+    "descripcion": "El manifiesto con el que inicia el canal.",
+    "pagina": "kantor/libro",
+    "entradas": [
+     {
+      "slug": "kantor/manifiesto-interconductista",
+      "label": "Manifiesto interconductista"
+     }
+    ]
+   },
+   {
+    "slug": "historia",
+    "label": "Historia",
+    "descripcion": "Antecedentes históricos del modelo de Kantor.",
+    "pagina": "kantor/historia",
+    "entradas": [
+     {
+      "slug": "kantor/dato-historico",
+      "label": "Dato histórico: Kantor y Aristóteles"
+     }
+    ]
+   },
+   {
+    "slug": "conceptos",
+    "label": "Conceptos del campo interconductual",
+    "descripcion": "Los elementos del campo interconductual, en el orden en que se publicaron.",
+    "pagina": "kantor/conceptos",
+    "entradas": [
+     {
+      "slug": "kantor/campo-interconductual-parte-i",
+      "label": "Campo interconductual (parte I)"
+     },
+     {
+      "slug": "kantor/funcion-de-estimulo-y-funcion-de-respuesta",
+      "label": "Función de estímulo y función de respuesta"
+     },
+     {
+      "slug": "kantor/medio-de-contacto",
+      "label": "Medio de contacto"
+     },
+     {
+      "slug": "kantor/campo-interconductual-parte-ii",
+      "label": "Campo interconductual (parte II)"
+     },
+     {
+      "slug": "kantor/factores-ambientales-contextuales",
+      "label": "Factores ambientales (contextuales)"
+     },
+     {
+      "slug": "kantor/limite-de-campo",
+      "label": "Límite de campo"
+     },
+     {
+      "slug": "kantor/historia-interconductual-segmento-posterior-evolucion-de-estimulo",
+      "label": "Historia interconductual, segmento posterior y evolución de estímulo"
+     },
+     {
+      "slug": "kantor/evento-psicologico",
+      "label": "Evento psicológico"
+     },
+     {
+      "slug": "kantor/segmento-de-conductal",
+      "label": "Segmento conductual"
+     },
+     {
+      "slug": "kantor/diferencias-entre-segmento-conductual-historia-interconductual-y-evento-psicolog",
+      "label": "Diferencias entre segmento conductual, historia interconductual y evento psicológico"
+     },
+     {
+      "slug": "kantor/segmento-siguiente",
+      "label": "Segmento siguiente"
+     }
+    ]
+   },
+   {
+    "slug": "referencias",
+    "label": "Referencias y cierre",
+    "descripcion": "Bibliografía citada y la representación gráfica final de la sección.",
+    "pagina": "kantor/referencias",
+    "entradas": [
+     {
+      "slug": "kantor/referencias",
+      "label": "Referencias"
+     },
+     {
+      "slug": "kantor/hola",
+      "label": "¡Hola! Representación del segmento conductual"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "temas",
+  "label": "II. Temas",
+  "descripcion": "Publicaciones sobre temas específicos desde la perspectiva interconductual, agrupadas por afinidad.",
+  "grupos": [
+   {
+    "slug": "conceptos-basicos",
+    "label": "Conceptos en la vida diaria",
+    "descripcion": "Reforzador, evento privado, pensamiento, lenguaje, eventos y constructos.",
+    "pagina": "temas/conceptos-basicos",
+    "entradas": [
+     {
+      "slug": "temas/y-donde-esta-mi-queso-reforzador",
+      "label": "¿Y dónde está mi queso (reforzador)?"
+     },
+     {
+      "slug": "temas/el-evento-privado",
+      "label": "El evento privado"
+     },
+     {
+      "slug": "temas/que-es-elpensamiento",
+      "label": "¿Qué es el pensamiento?"
+     },
+     {
+      "slug": "temas/eventos-vs-constructos",
+      "label": "Eventos vs. constructos"
+     },
+     {
+      "slug": "temas/el-lenguaje-como-estimulo-sustituto-de-la-realidad",
+      "label": "El lenguaje como estímulo sustituto de la realidad"
+     }
+    ]
+   },
+   {
+    "slug": "filosofia-y-ciencia",
+    "label": "Filosofía y ciencia",
+    "descripcion": "Dualismo, mentalismo, la génesis de la ciencia y el uso de fórmulas.",
+    "pagina": "temas/filosofia-y-ciencia",
+    "entradas": [
+     {
+      "slug": "temas/la-ineficiencia-del-dualismo-y-la-inexistencia-del-mentalismo",
+      "label": "La ineficiencia del dualismo y la inexistencia del mentalismo"
+     },
+     {
+      "slug": "temas/el-mentalismo-el-infinito-y-mitologizacion",
+      "label": "El mentalismo: el infinito y la mitologización"
+     },
+     {
+      "slug": "temas/explicacion-de-la-genesis-de-la-ciencia",
+      "label": "Génesis de la ciencia (nivel 1: fundamentos)"
+     },
+     {
+      "slug": "temas/2-nivel-2-marco",
+      "label": "Génesis de la ciencia (nivel 2: marco)"
+     },
+     {
+      "slug": "temas/3-nivel-3-practica",
+      "label": "Génesis de la ciencia (nivel 3: práctica)"
+     },
+     {
+      "slug": "temas/al-no-tener-formulas-el-interconductismo-es-sencillo",
+      "label": "¿Al no tener fórmulas, el interconductismo es sencillo?"
+     }
+    ]
+   },
+   {
+    "slug": "aplicaciones",
+    "label": "Aplicaciones",
+    "descripcion": "Cómo se aplica el interconductismo: liderazgo, un relato, el duelo y el amor.",
+    "pagina": "temas/aplicaciones",
+    "entradas": [
+     {
+      "slug": "temas/como-se-aplica-el-interconductismo",
+      "label": "¿Cómo se aplica el interconductismo?"
+     },
+     {
+      "slug": "temas/el-liderazgo-desde-el-interconductismo",
+      "label": "El liderazgo desde el interconductismo"
+     },
+     {
+      "slug": "temas/link-directo-a",
+      "label": "Artículo sobre liderazgo (enlace)"
+     },
+     {
+      "slug": "temas/un-video-de-uno-de-nuestros-colaboradores-jose-pachacama",
+      "label": "Video de José Pachacama"
+     },
+     {
+      "slug": "temas/noches-de-sangre",
+      "label": "Noches de sangre (relato)"
+     },
+     {
+      "slug": "temas/que-es-el-duelo-para-el-interconductismo",
+      "label": "¿Qué es el duelo para el interconductismo?"
+     },
+     {
+      "slug": "temas/la-insustancialidad-del-amor-un-esbozo-de-la-perspectiva-interconductual-del-amo",
+      "label": "La insustancialidad del amor"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "analisis-contingencial",
+  "label": "III. Análisis Contingencial",
+  "descripcion": "Serie sobre el Análisis Contingencial: introducción, bibliografía, los cinco pasos con su ejemplo y notas de cierre.",
+  "grupos": [
+   {
+    "slug": "introduccion",
+    "label": "Introducción",
+    "descripcion": "Qué es el Análisis Contingencial y en qué bibliografía se sustenta.",
+    "pagina": "analisis-contingencial/introduccion",
+    "entradas": [
+     {
+      "slug": "analisis-contingencial/analisis-contingencial-ac-la-clave-para-una-practica-psicologica-verdaderamente",
+      "label": "Análisis Contingencial (AC): ¿la clave para una práctica psicológica científica?"
+     },
+     {
+      "slug": "analisis-contingencial/bibliografia-que-sustenta-el-analisis-contingencial",
+      "label": "Bibliografía que sustenta el Análisis Contingencial"
+     }
+    ]
+   },
+   {
+    "slug": "pasos",
+    "label": "Pasos 1 a 5",
+    "descripcion": "Los cinco pasos del análisis, cada uno con su ejemplo.",
+    "pagina": "analisis-contingencial/pasos",
+    "entradas": [
+     {
+      "slug": "analisis-contingencial/1-analisis-microcontingencial",
+      "label": "Paso 1. Análisis microcontingencial"
+     },
+     {
+      "slug": "analisis-contingencial/1-5-ejemplo-de-los-elementos-microcontingencial",
+      "label": "Paso 1.5. Ejemplo de los elementos microcontingenciales"
+     },
+     {
+      "slug": "analisis-contingencial/2-analisis-macro-contingencial",
+      "label": "Paso 2. Análisis macrocontingencial"
+     },
+     {
+      "slug": "analisis-contingencial/2-5-1-ejemplo-de-los-elementos-macrocontingencial",
+      "label": "Paso 2.5.1. Ejemplo de los elementos macrocontingenciales"
+     },
+     {
+      "slug": "analisis-contingencial/2-5-2-ejemplo-de-la-valoracion-usando-la-matriz-macro-contingencial",
+      "label": "Paso 2.5.2. Ejemplo de la valoración con la matriz macrocontingencial"
+     },
+     {
+      "slug": "analisis-contingencial/interludio-respiren-ahorita-seguimos-con-el-ac",
+      "label": "Interludio"
+     },
+     {
+      "slug": "analisis-contingencial/3-analisis-de-la-genesis-del-comportamiento-problema",
+      "label": "Paso 3. Análisis de la génesis del comportamiento (problema)"
+     },
+     {
+      "slug": "analisis-contingencial/3-3-comentario-sobre-la-genesis-antes-de-continuar",
+      "label": "Paso 3.3. Comentario sobre la génesis"
+     },
+     {
+      "slug": "analisis-contingencial/entonces-cual-es-el-genesis-del-comportamiento-mi-aris",
+      "label": "¿Entonces cuál es la génesis del comportamiento?"
+     },
+     {
+      "slug": "analisis-contingencial/4-analisis-de-soluciones",
+      "label": "Paso 4. Análisis de soluciones"
+     },
+     {
+      "slug": "analisis-contingencial/4-2-ejemplo-de-la-valoracion-usando-la-matriz-macro-contingencial",
+      "label": "Paso 4.2. Ejemplo de la valoración con la matriz macrocontingencial"
+     },
+     {
+      "slug": "analisis-contingencial/5-seleccion-diseno-aplicacion-y-evaluacion-de-las-estrategias-de-intervencion",
+      "label": "Paso 5. Selección, diseño, aplicación y evaluación de las estrategias de intervención"
+     }
+    ]
+   },
+   {
+    "slug": "notas",
+    "label": "Notas y cierre",
+    "descripcion": "Aclaraciones posteriores y mensaje de cierre de la serie.",
+    "pagina": "analisis-contingencial/notas",
+    "entradas": [
+     {
+      "slug": "analisis-contingencial/parentesis",
+      "label": "Paréntesis: el libro en mejor calidad"
+     },
+     {
+      "slug": "analisis-contingencial/estimada-comunidad",
+      "label": "Estimada comunidad (cierre de la serie)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ribes",
+  "label": "IV. Ribes",
+  "descripcion": "Publicaciones sobre Emilio Ribes y su Teoría de la Psicología (TP): biografía, actualizaciones conceptuales, los cuatro niveles de la obra, corolarios y reflexiones.",
+  "grupos": [
+   {
+    "slug": "biografia",
+    "label": "Biografía",
+    "descripcion": "La vida y obra de Emilio Ribes.",
+    "pagina": "ribes/biografia",
+    "entradas": [
+     {
+      "slug": "ribes/mini-biografia-de-emilio-ribes",
+      "label": "Mini biografía de Emilio Ribes"
+     },
+     {
+      "slug": "ribes/dato-random-sobre-emilio-ribes",
+      "label": "Dato curioso sobre Emilio Ribes"
+     }
+    ]
+   },
+   {
+    "slug": "actualizaciones",
+    "label": "Actualizaciones conceptuales",
+    "descripcion": "Los conceptos de Kantor que Ribes actualiza, con los diagramas RB-1 y RB-2.",
+    "pagina": "ribes/actualizaciones",
+    "entradas": [
+     {
+      "slug": "ribes/teoria-de-la-psicologia-tp",
+      "label": "Actualizaciones conceptuales (parte I)"
+     },
+     {
+      "slug": "ribes/teoria-de-la-psicologia-tp-2",
+      "label": "Actualizaciones conceptuales (parte II)"
+     },
+     {
+      "slug": "ribes/teoria-de-la-psicologia-tp-3",
+      "label": "Actualizaciones conceptuales (parte III)"
+     },
+     {
+      "slug": "diagramas/diagrama-rb-1",
+      "label": "Diagrama RB-1"
+     },
+     {
+      "slug": "diagramas/diagrama-rb-2",
+      "label": "Diagrama RB-2"
+     }
+    ]
+   },
+   {
+    "slug": "la-obra",
+    "label": "La obra: plan y primer capítulo",
+    "descripcion": "El plan de revisión de Teoría de la Psicología, su primer capítulo y un artículo recomendado.",
+    "pagina": "ribes/la-obra",
+    "entradas": [
+     {
+      "slug": "ribes/teoria-de-la-psicologia",
+      "label": "Teoría de la Psicología: plan de revisión"
+     },
+     {
+      "slug": "ribes/primer-capitulo-de-teoria-de-la-psicologia-tp",
+      "label": "Primer capítulo de Teoría de la Psicología"
+     },
+     {
+      "slug": "ribes/la-funcion-logica-del-medio-de-contacto",
+      "label": "La función lógica del medio de contacto"
+     }
+    ]
+   },
+   {
+    "slug": "nivel-1",
+    "label": "Nivel 1. Marco fundacional",
+    "descripcion": "Modelo interconductual, interconducta, contingencias y desligamiento funcional.",
+    "pagina": "ribes/nivel-1",
+    "entradas": [
+     {
+      "slug": "ribes/nivel-1-marco-fundacional",
+      "label": "Parte 1. Modelo interconductual (1 de 3)"
+     },
+     {
+      "slug": "ribes/nivel-1-marco-fundacional-2",
+      "label": "Parte 2. Modelo interconductual (2 de 3)"
+     },
+     {
+      "slug": "ribes/nivel-1-marco-fundacional-3",
+      "label": "Parte 3. Modelo interconductual (3 de 3)"
+     },
+     {
+      "slug": "ribes/nivel-1-marco-fundacional-4",
+      "label": "Parte 4. Interconducta: lo psicológico"
+     },
+     {
+      "slug": "ribes/nivel-1-marco-fundacional-5",
+      "label": "Parte 5. Contingencia de ocurrencia y de función"
+     },
+     {
+      "slug": "ribes/nivel-1-marco-fundacional-6",
+      "label": "Parte 6. Desligamiento funcional"
+     },
+     {
+      "slug": "ribes/ejemplo-del-diagrama",
+      "label": "Ejemplo del diagrama (la ducha con toallitas húmedas)"
+     }
+    ]
+   },
+   {
+    "slug": "nivel-2",
+    "label": "Nivel 2. Categorías explicativas",
+    "descripcion": "Las causas aristotélicas y su actualización en la teoría.",
+    "pagina": "ribes/nivel-2",
+    "entradas": [
+     {
+      "slug": "ribes/nivel-2-categorias-explicativas",
+      "label": "Parte 1. Las causas aristotélicas"
+     },
+     {
+      "slug": "ribes/nivel-2-categorias-explicativas-2",
+      "label": "Parte 2. Actualización conceptual"
+     },
+     {
+      "slug": "ribes/ahora-vamos-paso-a-paso-para-explicar",
+      "label": "Nivel 2, paso a paso: la mediación"
+     }
+    ]
+   },
+   {
+    "slug": "nivel-3",
+    "label": "Nivel 3. Contactos funcionales",
+    "descripcion": "Los cinco contactos funcionales, su contraste con otros paradigmas y sus ejemplos.",
+    "pagina": "ribes/nivel-3",
+    "entradas": [
+     {
+      "slug": "ribes/nivel-3-contactos-funcionales",
+      "label": "Parte 1. Preámbulo"
+     },
+     {
+      "slug": "ribes/nivel-3-contactos-funcionales-2",
+      "label": "Parte 2. Comportamiento biológico, ecológico y psicológico"
+     },
+     {
+      "slug": "ribes/nivel-3-contactos-funcionales-3",
+      "label": "Parte 3. Contingencias de acoplamiento"
+     },
+     {
+      "slug": "ribes/ejemplo-laxo-con-animales",
+      "label": "Acoplamiento: ejemplo laxo con animales"
+     },
+     {
+      "slug": "ribes/ejemplo-simple-del-acoplamiento-con-comportamiento-humano",
+      "label": "Acoplamiento: ejemplo simple con comportamiento humano"
+     },
+     {
+      "slug": "ribes/ejemplo-complejo-del-acoplamiento-con-interacciones-linguisticas",
+      "label": "Acoplamiento: ejemplo complejo con interacciones lingüísticas"
+     },
+     {
+      "slug": "ribes/nivel-3-contactos-funcionales-4",
+      "label": "Parte 4. Contraste: condicionamiento clásico"
+     },
+     {
+      "slug": "ribes/nivel-3-contactos-funcionales-5",
+      "label": "Parte 5. Contingencias de alteración"
+     },
+     {
+      "slug": "ribes/ejemplo-laxo-con-animales-2",
+      "label": "Alteración: ejemplo laxo con animales"
+     },
+     {
+      "slug": "ribes/ejemplo-simple-de-alteracion-con-comportamiento-humano",
+      "label": "Alteración: ejemplo simple con comportamiento humano"
+     },
+     {
+      "slug": "ribes/ejemplo-complejo-de-alteracion-con-interacciones-linguisticas",
+      "label": "Alteración: ejemplo complejo con interacciones lingüísticas"
+     },
+     {
+      "slug": "ribes/nivel-3-contactos-funcionales-6",
+      "label": "Parte 6. Contraste: condicionamiento operante"
+     },
+     {
+      "slug": "ribes/nivel-3-contactos-funcionales-7",
+      "label": "Parte 7. Contacto de comparación"
+     },
+     {
+      "slug": "ribes/ejemplo-laxo-con-animales-3",
+      "label": "Comparación: ejemplo laxo con animales"
+     },
+     {
+      "slug": "ribes/ejemplo-humano-sin-interaccion-linguistica",
+      "label": "Comparación: ejemplo humano sin interacción lingüística"
+     },
+     {
+      "slug": "ribes/nivel-3-contactos-funcionales-8",
+      "label": "Parte 8. Contraste: Gestalt, TMR y equivalencia de estímulos"
+     },
+     {
+      "slug": "ribes/nivel-3-contactos-funcionales-9",
+      "label": "Parte 9. Contacto de extensión"
+     },
+     {
+      "slug": "ribes/ejemplo-del-contacto-de-extension",
+      "label": "Extensión: ejemplo"
+     },
+     {
+      "slug": "ribes/nivel-3-contactos-funcionales-10",
+      "label": "Parte 10. Contacto de transformación"
+     },
+     {
+      "slug": "ribes/ejemplo-del-contacto-de-transformacion",
+      "label": "Transformación: ejemplo"
+     },
+     {
+      "slug": "ribes/una-ultima-cosa-que-aclarar-sobre-el-contacto-de-extension-y-de-transformacion",
+      "label": "Aclaración sobre los contactos de extensión y transformación"
+     },
+     {
+      "slug": "ribes/ejemplo-final-final-ahora-este-si-es-el-ejemplo-maximo-final-definitivo-asdasdas",
+      "label": "Ejemplo final integrador"
+     },
+     {
+      "slug": "ribes/nivel-3-contactos-funcionales-11",
+      "label": "Parte 11. Contraste con extensión y transformación"
+     }
+    ]
+   },
+   {
+    "slug": "nivel-4",
+    "label": "Nivel 4. Factores adicionales y medidas molares",
+    "descripcion": "Factores que configuran el campo, dimensiones molares y un capítulo extra sobre sentimientos morales.",
+    "pagina": "ribes/nivel-4",
+    "entradas": [
+     {
+      "slug": "ribes/nivel-4-factores-adicionales-y-medidas-molares",
+      "label": "Parte 1. Factores adicionales que configuran el campo"
+     },
+     {
+      "slug": "ribes/nivel-4-factores-adicionales-y-medidas-molares-2",
+      "label": "Parte 2. Dimensiones del campo"
+     },
+     {
+      "slug": "ribes/nivel-4-factores-adicionales-y-medidas-molares-3",
+      "label": "Parte 3. Relación con los contactos funcionales"
+     },
+     {
+      "slug": "ribes/nivel-4-factores-adicionales-y-medidas-molares-4",
+      "label": "Parte 4. Capítulo extra: sentimientos morales y micro y macrocontingencias"
+     }
+    ]
+   },
+   {
+    "slug": "corolarios",
+    "label": "Corolarios y reflexiones",
+    "descripcion": "Los libros complementarios TP2 y TP3 y la colección de textos de Ribes.",
+    "pagina": "ribes/corolarios",
+    "entradas": [
+     {
+      "slug": "ribes/libro-tp-colorarios-tp2",
+      "label": "Libro: TP Corolarios (TP2)"
+     },
+     {
+      "slug": "ribes/libro-tp-reflexiones-ultimas-tp3",
+      "label": "Libro: TP Reflexiones últimas (TP3)"
+     },
+     {
+      "slug": "ribes/coleccion-de-papers-y-libros-de-emilio-ribes",
+      "label": "Colección de papers y libros de Emilio Ribes"
+     }
+    ]
+   },
+   {
+    "slug": "avisos",
+    "label": "Avisos del canal",
+    "descripcion": "Mensajes del administrador publicados durante la serie.",
+    "pagina": "ribes/avisos",
+    "entradas": [
+     {
+      "slug": "ribes/una-disculpota-semana-dificil-pero-ya-volvemos-a-subir-contenido",
+      "label": "Una disculpa: semana difícil"
+     },
+     {
+      "slug": "ribes/buenos-dias-a-todos",
+      "label": "Buenos días a todos (año nuevo)"
+     },
+     {
+      "slug": "ribes/disculpen-todas-las-notificaciones",
+      "label": "Disculpen todas las notificaciones"
+     },
+     {
+      "slug": "ribes/una-disculpa-ya-cambie-los-permisos",
+      "label": "Una disculpa: permisos corregidos"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "roca",
+  "label": "V. Roca",
+  "descripcion": "Publicaciones sobre Josep Roca i Balasch: biografía, Ciencia General y los niveles de «Psicología: una introducción teórica».",
+  "grupos": [
+   {
+    "slug": "biografia",
+    "label": "Biografía",
+    "descripcion": "La vida y obra de Josep Roca i Balasch.",
+    "pagina": "roca/biografia",
+    "entradas": [
+     {
+      "slug": "roca/mini-biografia-de-joseph-roca-i-balasch",
+      "label": "Mini biografía de Josep Roca i Balasch"
+     }
+    ]
+   },
+   {
+    "slug": "ciencia-general",
+    "label": "Ciencia general",
+    "descripcion": "El ensayo sobre la Ciencia General.",
+    "pagina": "roca/ciencia-general",
+    "entradas": [
+     {
+      "slug": "roca/pero-antes",
+      "label": "¡Pero antes! El ensayo de la Ciencia General"
+     }
+    ]
+   },
+   {
+    "slug": "la-obra",
+    "label": "La obra",
+    "descripcion": "Términos clásicos actualizados y plan de revisión de «Psicología: una introducción teórica».",
+    "pagina": "roca/la-obra",
+    "entradas": [
+     {
+      "slug": "roca/libro-psicologia-una-introduccion-teorica",
+      "label": "Libro: Psicología, una introducción teórica"
+     },
+     {
+      "slug": "roca/psicologia-una-introduccion-teorica",
+      "label": "Psicología, una introducción teórica: plan de revisión"
+     }
+    ]
+   },
+   {
+    "slug": "nivel-1",
+    "label": "Nivel 1. Clasificación de las ciencias",
+    "descripcion": "Los tipos de conocimiento y de ciencias.",
+    "pagina": "roca/nivel-1",
+    "entradas": [
+     {
+      "slug": "roca/nivel-1-clasificacion-de-las-ciencias",
+      "label": "Parte 1. Clasificación de las ciencias"
+     },
+     {
+      "slug": "roca/nivel-1-clasificacion-de-las-ciencias-2",
+      "label": "Parte 2. Comentario para repasar"
+     }
+    ]
+   },
+   {
+    "slug": "nivel-2",
+    "label": "Nivel 2. Conocimiento ordinario y diferencial",
+    "descripcion": "Conocimiento psicológico ordinario y psicología diferencial.",
+    "pagina": "roca/nivel-2",
+    "entradas": [
+     {
+      "slug": "roca/nivel-2-conocimiento-psicologico-ordinario-y-psicologia-diferencial",
+      "label": "Nivel 2. Conocimiento psicológico ordinario y psicología diferencial"
+     }
+    ]
+   },
+   {
+    "slug": "nivel-3",
+    "label": "Nivel 3. Modelo de campo y taxonomía",
+    "descripcion": "El modelo de campo, sus postulados, el cuadro explicado y la taxonomía funcional.",
+    "pagina": "roca/nivel-3",
+    "entradas": [
+     {
+      "slug": "roca/nivel-3-el-modelo-de-campo",
+      "label": "Parte 1. El modelo de campo"
+     },
+     {
+      "slug": "roca/nivel-3-postulados-explicativos-del-modelo-de-campo",
+      "label": "Parte 2. Postulados explicativos del modelo de campo"
+     },
+     {
+      "slug": "roca/ahora-vamos-a-explicar-de-forma-sencilla-el-cuadro",
+      "label": "El cuadro, explicado de forma sencilla"
+     },
+     {
+      "slug": "roca/nivel-3-taxonomia-funcional-psicologica",
+      "label": "Parte 3. Taxonomía funcional psicológica"
+     }
+    ]
+   },
+   {
+    "slug": "ejemplos",
+    "label": "Ejemplos",
+    "descripcion": "Ejemplos didácticos de la sección.",
+    "pagina": "roca/ejemplos",
+    "entradas": [
+     {
+      "slug": "roca/ejemplos-didacticos",
+      "label": "Ejemplos didácticos"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "cierre",
+  "label": "Cierre",
+  "descripcion": "Publicaciones finales del canal: enlaces, aportes y despedida.",
+  "grupos": [
+   {
+    "slug": "cierre",
+    "label": "Cierre del canal",
+    "descripcion": "Enlaces, el aporte de un colaborador y la despedida.",
+    "pagina": null,
+    "entradas": [
+     {
+      "slug": "cierre/enlaces",
+      "label": "Enlaces del canal"
+     },
+     {
+      "slug": "cierre/aporte-de-uno-de-los-colaboradores-jose-pachacama",
+      "label": "Aporte de José Pachacama"
+     },
+     {
+      "slug": "cierre/felicidades",
+      "label": "¡Felicidades!"
+     },
+     {
+      "slug": "cierre/sobre-el-canal",
+      "label": "Sobre el canal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "anexos",
+  "label": "Anexos",
+  "descripcion": "Imágenes del canal sin título y matrices de anexo.",
+  "grupos": [
+   {
+    "slug": "imagenes",
+    "label": "Imágenes",
+    "descripcion": "Galería de imágenes sin asignar a una entrada.",
+    "pagina": null,
+    "entradas": [
+     {
+      "slug": "anexos/imagenes",
+      "label": "Imágenes y matrices de anexo"
+     }
+    ]
+   }
+  ]
+ }
+]

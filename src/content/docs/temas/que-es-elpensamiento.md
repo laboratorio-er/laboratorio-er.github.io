@@ -1,9 +1,12 @@
 ---
-title: "[Comentario Admin] ¿QUÉ ES ELPENSAMIENTO?"
+title: "¿Qué es el pensamiento?"
+tituloOriginal: "[Comentario Admin] ¿QUÉ ES ELPENSAMIENTO?"
+tipo: "Comentario"
+seccion: "temas"
+grupo: "Conceptos en la vida diaria"
 description: "UNA EXPLICACIÓN INTERCONDUCTUAL."
 sidebar:
-  order: 18
-  label: "[Comentario Admin] ¿QUÉ ES ELPENSAMIENTO?"
+  order: 19
 ---
 UNA EXPLICACIÓN INTERCONDUCTUAL.
 

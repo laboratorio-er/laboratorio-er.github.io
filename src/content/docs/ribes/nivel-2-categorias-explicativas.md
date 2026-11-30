@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 2. CATEGORÍAS EXPLICATIVAS"
+title: "Nivel 2 · Parte 1. Las causas aristotélicas"
+tituloOriginal: "[Concepto] NIVEL 2. CATEGORÍAS EXPLICATIVAS"
+tipo: "Concepto"
+serie: "Nivel 2. Categorías explicativas"
+numero: 1
+total: 2
+seccion: "ribes"
+grupo: "Nivel 2. Categorías explicativas"
 description: "LAS CAUSAS ARISTOTELICAS"
 sidebar:
-  order: 27
-  label: "[Concepto] NIVEL 2. CATEGORÍAS EXPLICATIVAS (1)"
+  order: 68
 ---
 ### LAS CAUSAS ARISTOTELICAS
 

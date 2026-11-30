@@ -1,9 +1,15 @@
 ---
-title: "◇ 2.5.2 EJEMPLO DE LA VALORACIÓN USANDO LA MATRIZ MACRO CONTINGENCIAL"
+title: "Paso 2.5.2. Ejemplo de la valoración con la matriz macrocontingencial"
+tituloOriginal: "◇ 2.5.2 EJEMPLO DE LA VALORACIÓN USANDO LA MATRIZ MACRO CONTINGENCIAL"
+tipo: "Ejemplo"
+serie: "Análisis Contingencial"
+numero: 2
+total: 5
+seccion: "analisis-contingencial"
+grupo: "Pasos 1 a 5"
 description: "> Una disculpa, se me pasó marcar de rosa el 5-8"
 sidebar:
-  order: 25
-  label: "◇ 2.5.2 EJEMPLO DE LA VALORACIÓN USANDO LA MATRIZ MACRO CONTINGENCIAL"
+  order: 41
 ---
 > Una disculpa, se me pasó marcar de rosa el 5-8
 

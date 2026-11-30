@@ -1,9 +1,12 @@
 ---
-title: "[Concepto] SEGMENTO SIGUIENTE"
+title: "Segmento siguiente"
+tituloOriginal: "[Concepto] SEGMENTO SIGUIENTE"
+tipo: "Concepto"
+seccion: "kantor"
+grupo: "Conceptos del campo interconductual"
 description: "Aunque cortemos un segmento del evento psicológico, la vida de la persona continúa, todos los eventos"
 sidebar:
-  order: 23
-  label: "[Concepto] SEGMENTO SIGUIENTE"
+  order: 14
 ---
 Aunque cortemos un segmento del evento psicológico, la vida de la persona continúa, todos los eventos psicológicos que sucedan después del segmento que seccionamos, son el segmento siguiente.
 

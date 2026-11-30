@@ -1,0 +1,54 @@
+---
+// Índice de sección o de subgrupo: tarjetas con portada (o la mascota) e insignia.
+import { getCollection } from 'astro:content';
+import { Image } from 'astro:assets';
+import estructura from '../data/estructura.json';
+import mascota from '../assets/brand/elefante-mascota-256.png';
+
+interface Props { seccion: string; grupo?: string }
+const { seccion, grupo } = Astro.props;
+const sec = estructura.find((s) => s.slug === seccion)!;
+const grupos = grupo ? sec.grupos.filter((g) => g.slug === grupo) : sec.grupos;
+const docs = await getCollection('docs');
+const porId = new Map(docs.map((d) => [d.id, d]));
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = (slug: string) => `${base}/${slug}/`;
+---
+
+<p class="er-intro">{grupo ? grupos[0].descripcion : sec.descripcion}</p>
+
+{
+	grupos.map((g) => (
+		<section class="er-grupo-bloque">
+			{!grupo && (
+				<h2>
+					{g.pagina ? <a href={href(g.pagina)}>{g.label}</a> : g.label}
+				</h2>
+			)}
+			{!grupo && <p class="er-grupo-desc">{g.descripcion}</p>}
+			<ul class="er-portadas not-content">
+				{g.entradas.map((e) => {
+					const doc = porId.get(e.slug);
+					const d: any = doc?.data ?? {};
+					return (
+						<li>
+							<a class="er-index-card" href={href(e.slug)}>
+								{d.cover ? (
+									<Image src={d.cover} alt={d.coverAlt ?? ''} width={360} />
+								) : (
+									<span class="er-card-sin-portada">
+										<img src={mascota.src} alt="" width="120" />
+									</span>
+								)}
+								<span class="er-card-texto">
+									{d.tipo && <span class="er-badge">{d.tipo}</span>}
+									<span class="er-card-titulo">{d.title ?? e.label}</span>
+								</span>
+							</a>
+						</li>
+					);
+				})}
+			</ul>
+		</section>
+	))
+}

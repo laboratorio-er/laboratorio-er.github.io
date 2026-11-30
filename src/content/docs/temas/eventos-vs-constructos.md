@@ -1,9 +1,15 @@
 ---
-title: "EVENTOS VS. CONSTRUCTOS"
+title: "Eventos vs. constructos"
+tituloOriginal: "EVENTOS VS. CONSTRUCTOS"
+tipo: "Comentario"
+seccion: "temas"
+grupo: "Conceptos en la vida diaria"
+cover: "../../../assets/portadas/eventos-vs-constructos.jpg"
+coverAlt: "Infografía «El evento vs. el constructo»: realidad bruta y herramienta de abstracción."
+coverEnCuerpo: true
 description: "> Esta es una nota desarrollada mientras estaba participando en un curso de Evaluación Psicológica dirigida por el"
 sidebar:
-  order: 27
-  label: "EVENTOS VS. CONSTRUCTOS"
+  order: 20
 ---
 ![Infografía «El evento vs. el constructo»: realidad bruta y herramienta de abstracción.](../../../assets/portadas/eventos-vs-constructos.jpg)
 

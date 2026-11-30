@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 1. MARCO FUNDACIONAL"
+title: "Nivel 1 · Parte 5. Contingencia de ocurrencia y de función"
+tituloOriginal: "[Concepto] NIVEL 1. MARCO FUNDACIONAL"
+tipo: "Concepto"
+serie: "Nivel 1. Marco fundacional"
+numero: 5
+total: 6
+seccion: "ribes"
+grupo: "Nivel 1. Marco fundacional"
 description: "CONTINGENCIA DE OCURRENCIA Y CONTINGENCIA DE FUNCIÓN."
 sidebar:
-  order: 24
-  label: "[Concepto] NIVEL 1. MARCO FUNDACIONAL (5)"
+  order: 65
 ---
 **CONTINGENCIA DE OCURRENCIA Y CONTINGENCIA DE FUNCIÓN**.
 

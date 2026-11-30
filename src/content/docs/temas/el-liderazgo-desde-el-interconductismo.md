@@ -1,9 +1,12 @@
 ---
-title: "[Artículo] EL LIDERAZGO DESDE EL INTERCONDUCTISMO."
+title: "El liderazgo desde el interconductismo"
+tituloOriginal: "[Artículo] EL LIDERAZGO DESDE EL INTERCONDUCTISMO."
+tipo: "Artículo"
+seccion: "temas"
+grupo: "Aplicaciones"
 description: "Cordero-Beltrán, I."
 sidebar:
-  order: 13
-  label: "[Artículo] EL LIDERAZGO DESDE EL INTERCONDUCTISMO."
+  order: 29
 ---
 Cordero-Beltrán, I.
 

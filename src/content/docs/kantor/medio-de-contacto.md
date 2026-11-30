@@ -1,9 +1,12 @@
 ---
-title: "[Concepto] MEDIO DE CONTACTO."
+title: "Medio de contacto"
+tituloOriginal: "[Concepto] MEDIO DE CONTACTO."
+tipo: "Concepto"
+seccion: "kantor"
+grupo: "Conceptos del campo interconductual"
 description: "La interacción ER solo es posible a través de un Medio."
 sidebar:
-  order: 15
-  label: "[Concepto] MEDIO DE CONTACTO."
+  order: 6
 ---
 La interacción ER solo es posible a través de un Medio.
 

@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 4 FACTORES ADICIONALES Y MEDIDAS MOLARES"
+title: "Nivel 4 · Parte 4. Capítulo extra: sentimientos morales y micro y macrocontingencias"
+tituloOriginal: "[Concepto] NIVEL 4 FACTORES ADICIONALES Y MEDIDAS MOLARES"
+tipo: "Concepto"
+serie: "Nivel 4. Factores adicionales"
+numero: 4
+total: 4
+seccion: "ribes"
+grupo: "Nivel 4. Factores adicionales y medidas molares"
 description: "CAPITULO EXTRA: LOS SENTIMIENTOS MORALES Y LAS MICRO Y MACROCONTINGENCIAS."
 sidebar:
-  order: 57
-  label: "[Concepto] NIVEL 4 FACTORES ADICIONALES Y MEDIDAS MOLARES (4)"
+  order: 97
 ---
 CAPITULO EXTRA: **LOS SENTIMIENTOS MORALES Y LAS MICRO Y MACROCONTINGENCIAS.**
 

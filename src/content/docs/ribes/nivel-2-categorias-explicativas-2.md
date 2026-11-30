@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 2. CATEGORÍAS EXPLICATIVAS"
+title: "Nivel 2 · Parte 2. Actualización conceptual"
+tituloOriginal: "[Concepto] NIVEL 2. CATEGORÍAS EXPLICATIVAS"
+tipo: "Concepto"
+serie: "Nivel 2. Categorías explicativas"
+numero: 2
+total: 2
+seccion: "ribes"
+grupo: "Nivel 2. Categorías explicativas"
 description: "ACTUALIZACIÓN CONCEPTUAL"
 sidebar:
-  order: 28
-  label: "[Concepto] NIVEL 2. CATEGORÍAS EXPLICATIVAS (2)"
+  order: 69
 ---
 ### ACTUALIZACIÓN CONCEPTUAL
 

@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 1. MARCO FUNDACIONAL"
+title: "Nivel 1 · Parte 6. Desligamiento funcional"
+tituloOriginal: "[Concepto] NIVEL 1. MARCO FUNDACIONAL"
+tipo: "Concepto"
+serie: "Nivel 1. Marco fundacional"
+numero: 6
+total: 6
+seccion: "ribes"
+grupo: "Nivel 1. Marco fundacional"
 description: "DESLIGAMIENTO FUNCIONAL"
 sidebar:
-  order: 25
-  label: "[Concepto] NIVEL 1. MARCO FUNDACIONAL (6)"
+  order: 66
 ---
 ### DESLIGAMIENTO FUNCIONAL
 

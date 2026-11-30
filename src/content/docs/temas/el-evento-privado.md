@@ -1,9 +1,15 @@
 ---
-title: "[Comentario Admin] EL EVENTO PRIVADO."
+title: "El evento privado"
+tituloOriginal: "[Comentario Admin] EL EVENTO PRIVADO."
+tipo: "Comentario"
+seccion: "temas"
+grupo: "Conceptos en la vida diaria"
+cover: "../../../assets/portadas/evento-privado.jpg"
+coverAlt: "La interconducta del «evento privado»: regulación social y cultural."
+coverEnCuerpo: true
 description: "Una perspectiva interconductista."
 sidebar:
-  order: 12
-  label: "[Comentario Admin] EL EVENTO PRIVADO."
+  order: 18
 ---
 ![La interconducta del «evento privado»: regulación social y cultural.](../../../assets/portadas/evento-privado.jpg)
 

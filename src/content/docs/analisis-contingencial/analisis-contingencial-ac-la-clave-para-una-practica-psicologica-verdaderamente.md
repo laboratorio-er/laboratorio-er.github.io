@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] Análisis Contingencial (AC): ¿La clave para una práctica psicológica verdaderamente científica y contextualizada?"
+title: "Análisis Contingencial (AC): ¿la clave para una práctica psicológica científica?"
+tituloOriginal: "[Concepto] Análisis Contingencial (AC): ¿La clave para una práctica psicológica verdaderamente científica y contextualizada?"
+tipo: "Concepto"
+seccion: "analisis-contingencial"
+grupo: "Introducción"
+cover: "../../../assets/portadas/analisis-contingencial-libro.jpg"
+coverAlt: "El elefante lee el libro Análisis Contingencial, de Ma. Lourdes Rodríguez Campuzano."
+coverEnCuerpo: true
 description: "El AC es una metodología para el análisis y la modificación del comportamiento humano desarrollado por Maria"
 sidebar:
-  order: 11
-  label: "[Concepto] Análisis Contingencial (AC): ¿La clave para una práctica psicológica verdaderamente científica y contextualizada?"
+  order: 35
 ---
 ![El elefante lee el libro Análisis Contingencial, de Ma. Lourdes Rodríguez Campuzano.](../../../assets/portadas/analisis-contingencial-libro.jpg)
 

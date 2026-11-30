@@ -1,9 +1,15 @@
 ---
-title: "[Historia] Dato Histórico"
+title: "Dato histórico: Kantor y Aristóteles"
+tituloOriginal: "[Historia] Dato Histórico"
+tipo: "Historia"
+seccion: "kantor"
+grupo: "Historia"
+cover: "../../../assets/portadas/filosofia-aristotelica.jpg"
+coverAlt: "El elefante esculpe a otro elefante en piedra (potencia y acto)."
+coverEnCuerpo: true
 description: "Kantor organiza su modelo de análisis del comportamiento desde conocimientos griegos, específicamente de"
 sidebar:
-  order: 14
-  label: "[Historia] Dato Histórico"
+  order: 3
 ---
 ![El elefante esculpe a otro elefante en piedra (potencia y acto).](../../../assets/portadas/filosofia-aristotelica.jpg)
 

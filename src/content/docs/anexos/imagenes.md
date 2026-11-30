@@ -1,9 +1,12 @@
 ---
-title: "Anexos"
+title: "Imágenes y matrices de anexo"
+tituloOriginal: "Anexos"
+tipo: "Galería"
+seccion: "anexos"
+grupo: "Imágenes"
 description: "Imágenes del canal sin título en el original"
 sidebar:
-  order: 2
-  label: Imágenes
+  order: 121
 ---
 Las portadas de las entradas que pudimos identificar con certeza están ahora al inicio de cada publicación (y como miniatura en el índice de su sección). Aquí quedan las imágenes del canal que no se pudieron asignar a una entrada sin adivinar, junto con las matrices y tablas de anexo.
 

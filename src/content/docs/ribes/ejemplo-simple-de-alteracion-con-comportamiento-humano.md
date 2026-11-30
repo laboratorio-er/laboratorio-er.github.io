@@ -1,9 +1,15 @@
 ---
-title: "Ejemplo simple de Alteración con comportamiento humano."
+title: "Alteración: ejemplo simple con comportamiento humano"
+tituloOriginal: "Ejemplo simple de Alteración con comportamiento humano."
+tipo: "Ejemplo"
+serie: "Nivel 3. Contactos funcionales"
+numero: 5
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "Un adulto está intentando encender el motor de un automóvil antiguo que requiere un ajuste fino del carburador"
 sidebar:
-  order: 39
-  label: "Ejemplo simple de Alteración con comportamiento humano."
+  order: 80
 ---
 Un adulto está intentando encender el motor de un automóvil antiguo que requiere un ajuste fino del carburador para arrancar.
 

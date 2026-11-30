@@ -1,9 +1,15 @@
 ---
-title: "UNA ULTIMA COSA QUE ACLARAR SOBRE EL CONTACTO DE EXTENSIÓN Y DE TRANSFORMACIÓN."
+title: "Aclaración sobre los contactos de extensión y transformación"
+tituloOriginal: "UNA ULTIMA COSA QUE ACLARAR SOBRE EL CONTACTO DE EXTENSIÓN Y DE TRANSFORMACIÓN."
+tipo: "Comentario"
+serie: "Nivel 3. Contactos funcionales"
+numero: 10
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "En ambos se utiliza el DOMINIO"
 sidebar:
-  order: 51
-  label: "UNA ULTIMA COSA QUE ACLARAR SOBRE EL CONTACTO DE EXTENSIÓN Y DE TRANSFORMACIÓN."
+  order: 91
 ---
 En ambos se utiliza el **DOMINIO**
 

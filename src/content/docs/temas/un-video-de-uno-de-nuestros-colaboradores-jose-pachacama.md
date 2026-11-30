@@ -1,9 +1,12 @@
 ---
-title: "Un vídeo de uno de nuestros colaboradores ¡José Pachacama!"
+title: "Video de José Pachacama"
+tituloOriginal: "Un vídeo de uno de nuestros colaboradores ¡José Pachacama!"
+tipo: "Enlace"
+seccion: "temas"
+grupo: "Aplicaciones"
 description: "Sobre la naturaleza del alma desde la visión griega de Aristóteles"
 sidebar:
-  order: 15
-  label: "Un vídeo de uno de nuestros colaboradores ¡José Pachacama!"
+  order: 31
 ---
 Sobre la naturaleza del alma desde la visión griega de Aristóteles
 

@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 1. MARCO FUNDACIONAL"
+title: "Nivel 1 · Parte 4. Interconducta: lo psicológico"
+tituloOriginal: "[Concepto] NIVEL 1. MARCO FUNDACIONAL"
+tipo: "Concepto"
+serie: "Nivel 1. Marco fundacional"
+numero: 4
+total: 6
+seccion: "ribes"
+grupo: "Nivel 1. Marco fundacional"
 description: "INTERCONDUCTA / LO PSICOLOGICO"
 sidebar:
-  order: 22
-  label: "[Concepto] NIVEL 1. MARCO FUNDACIONAL (4)"
+  order: 64
 ---
 ### INTERCONDUCTA / LO PSICOLOGICO
 

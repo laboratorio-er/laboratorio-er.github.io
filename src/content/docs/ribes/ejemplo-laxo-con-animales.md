@@ -1,9 +1,15 @@
 ---
-title: "Ejemplo laxo con animales:"
+title: "Acoplamiento: ejemplo laxo con animales"
+tituloOriginal: "Ejemplo laxo con animales:"
+tipo: "Ejemplo"
+serie: "Nivel 3. Contactos funcionales"
+numero: 3
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "Piensa en una rata que tiene hambre y está en un laboratorio con varios dispensadores de comida y agua. Los"
 sidebar:
-  order: 33
-  label: "Ejemplo laxo con animales: (1)"
+  order: 74
 ---
 Piensa en una rata que tiene hambre y está en un laboratorio con varios dispensadores de comida y agua. Los cuales le dan comida cada cierto tiempo.
 

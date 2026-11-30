@@ -1,9 +1,15 @@
 ---
-title: "◇ 2.5.1 EJEMPLO DE LOS ELEMENTOS MACROCONTINGENCIAL."
+title: "Paso 2.5.1. Ejemplo de los elementos macrocontingenciales"
+tituloOriginal: "◇ 2.5.1 EJEMPLO DE LOS ELEMENTOS MACROCONTINGENCIAL."
+tipo: "Ejemplo"
+serie: "Análisis Contingencial"
+numero: 2
+total: 5
+seccion: "analisis-contingencial"
+grupo: "Pasos 1 a 5"
 description: "Siguiendo el caso de caso de violencia intrafamiliar, vamos a agrear estos elementos."
 sidebar:
-  order: 16
-  label: "◇ 2.5.1 EJEMPLO DE LOS ELEMENTOS MACROCONTINGENCIAL."
+  order: 40
 ---
 Siguiendo el caso de caso de violencia intrafamiliar, vamos a agrear estos elementos.
 

@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 4 FACTORES ADICIONALES Y MEDIDAS MOLARES"
+title: "Nivel 4 · Parte 3. Relación con los contactos funcionales"
+tituloOriginal: "[Concepto] NIVEL 4 FACTORES ADICIONALES Y MEDIDAS MOLARES"
+tipo: "Concepto"
+serie: "Nivel 4. Factores adicionales"
+numero: 3
+total: 4
+seccion: "ribes"
+grupo: "Nivel 4. Factores adicionales y medidas molares"
 description: "Y ¿Cómo se relaciona esto con los contactos funcionales?"
 sidebar:
-  order: 56
-  label: "[Concepto] NIVEL 4 FACTORES ADICIONALES Y MEDIDAS MOLARES (3)"
+  order: 96
 ---
 Y ¿Cómo se relaciona esto con los contactos funcionales?
 

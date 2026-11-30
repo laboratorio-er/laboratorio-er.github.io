@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+title: "Nivel 3 · Parte 1. Preámbulo"
+tituloOriginal: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+tipo: "Concepto"
+serie: "Nivel 3. Contactos funcionales"
+numero: 1
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "Preámbulo."
 sidebar:
-  order: 30
-  label: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES (1)"
+  order: 71
 ---
 Preámbulo.
 

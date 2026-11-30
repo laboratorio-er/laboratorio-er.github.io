@@ -1,9 +1,12 @@
 ---
-title: "=== PARENTESIS ===="
+title: "Paréntesis: el libro en mejor calidad"
+tituloOriginal: "=== PARENTESIS ===="
+tipo: "Nota"
+seccion: "analisis-contingencial"
+grupo: "Notas y cierre"
 description: "Hace ya algunos meses hablamos del análisis contingencial."
 sidebar:
-  order: 24
-  label: "=== PARENTESIS ===="
+  order: 49
 ---
 Hace ya algunos meses hablamos del análisis contingencial.
 

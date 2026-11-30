@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 1: CLASIFICACIÓN DE LAS CIENCIAS."
+title: "Nivel 1 · Parte 2. Comentario para repasar"
+tituloOriginal: "[Concepto] NIVEL 1: CLASIFICACIÓN DE LAS CIENCIAS."
+tipo: "Concepto"
+serie: "Nivel 1. Clasificación de las ciencias"
+numero: 2
+total: 2
+seccion: "roca"
+grupo: "Nivel 1. Clasificación de las ciencias"
 description: "COMENTARIO para repasar el tema"
 sidebar:
-  order: 16
-  label: "[Concepto] NIVEL 1: CLASIFICACIÓN DE LAS CIENCIAS. (2)"
+  order: 110
 ---
 ### COMENTARIO para repasar el tema
 

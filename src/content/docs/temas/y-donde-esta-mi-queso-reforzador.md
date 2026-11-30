@@ -1,9 +1,15 @@
 ---
-title: "[Comentario Admin] ¿Y DONDE ESTÁ MI QUESO (REFORZADOR)?"
+title: "¿Y dónde está mi queso (reforzador)?"
+tituloOriginal: "[Comentario Admin] ¿Y DONDE ESTÁ MI QUESO (REFORZADOR)?"
+tipo: "Comentario"
+seccion: "temas"
+grupo: "Conceptos en la vida diaria"
+cover: "../../../assets/portadas/reforzador-queso.jpg"
+coverAlt: "¿Y dónde está mi queso (reforzador)?: el laboratorio y el campo."
+coverEnCuerpo: true
 description: "El interconductismo no utiliza los términos como Reforzador, Castigo y Extinción, debido a que estos términos"
 sidebar:
-  order: 11
-  label: "[Comentario Admin] ¿Y DONDE ESTÁ MI QUESO (REFORZADOR)?"
+  order: 17
 ---
 ![¿Y dónde está mi queso (reforzador)?: el laboratorio y el campo.](../../../assets/portadas/reforzador-queso.jpg)
 

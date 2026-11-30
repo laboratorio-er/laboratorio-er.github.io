@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] TEORÍA DE LA PSICOLOGÍA (TP)"
+title: "Actualizaciones conceptuales (parte II)"
+tituloOriginal: "[Concepto] TEORÍA DE LA PSICOLOGÍA (TP)"
+tipo: "Concepto"
+serie: "Actualizaciones conceptuales"
+numero: 2
+total: 3
+seccion: "ribes"
+grupo: "Actualizaciones conceptuales"
 description: "ACTUALIZACIONES CONCEPTUALES DEL INTERCONDUCTISMO QUE LE DAN FORMA A LA"
 sidebar:
-  order: 13
-  label: "[Concepto] TEORÍA DE LA PSICOLOGÍA (TP) (2)"
+  order: 54
 ---
 **ACTUALIZACIONES CONCEPTUALES DEL INTERCONDUCTISMO QUE LE DAN FORMA A LA TEORÍA DE LA PSICOLOGÍA**
 

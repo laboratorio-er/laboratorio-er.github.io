@@ -1,9 +1,15 @@
 ---
-title: "[Historia] MINI BIOGRAFÍA DE EMILIO RIBES."
+title: "Mini biografía de Emilio Ribes"
+tituloOriginal: "[Historia] MINI BIOGRAFÍA DE EMILIO RIBES."
+tipo: "Historia"
+seccion: "ribes"
+grupo: "Biografía"
+cover: "../../../assets/portadas/emilio-ribes.jpg"
+coverAlt: "Emilio Ribes, ilustración en una galería de arte."
+coverEnCuerpo: true
 description: "Un joven recién graduado del bachillerato pensó en dedicarse a una de sus mayores pasiones: la música, y de no"
 sidebar:
-  order: 11
-  label: "[Historia] MINI BIOGRAFÍA DE EMILIO RIBES."
+  order: 51
 ---
 ![Emilio Ribes, ilustración en una galería de arte.](../../../assets/portadas/emilio-ribes.jpg)
 

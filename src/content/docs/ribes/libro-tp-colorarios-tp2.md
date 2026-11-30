@@ -1,9 +1,12 @@
 ---
-title: "[Comentario Admin] LIBRO: TP COLORARIOS (TP2)"
+title: "Libro: TP Corolarios (TP2)"
+tituloOriginal: "[Comentario Admin] LIBRO: TP COLORARIOS (TP2)"
+tipo: "Comentario"
+seccion: "ribes"
+grupo: "Corolarios y reflexiones"
 description: "Este libro es una colección de ensayos que sirven como una extensión del sistema que ya revisamos la Teoría de la"
 sidebar:
-  order: 59
-  label: "[Comentario Admin] LIBRO: TP COLORARIOS (TP2)"
+  order: 98
 ---
 Este libro es una colección de ensayos que sirven como una extensión del sistema que ya revisamos la Teoría de la Psicología.
 

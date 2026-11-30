@@ -1,9 +1,15 @@
 ---
-title: "Ejemplo humano sin interacción linguistica."
+title: "Comparación: ejemplo humano sin interacción lingüística"
+tituloOriginal: "Ejemplo humano sin interacción linguistica."
+tipo: "Ejemplo"
+serie: "Nivel 3. Contactos funcionales"
+numero: 7
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "Un artesano que, trabajando en silencio, busca entre un montón de trozos de madera aquel que sea el más recto y"
 sidebar:
-  order: 45
-  label: "Ejemplo humano sin interacción linguistica."
+  order: 85
 ---
 Un artesano que, trabajando en silencio, busca entre un montón de trozos de madera aquel que sea el más recto y largo para fabricar el mango de una herramienta. El artesano no reacciona a una madera por su medida absoluta (por ejemplo, 50 cm), sino por su relación de longitud y rectitud respecto a todas las demás piezas disponibles en las contingencias de ocurrencia.
 

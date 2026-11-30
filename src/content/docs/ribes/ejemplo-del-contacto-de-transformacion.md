@@ -1,9 +1,15 @@
 ---
-title: "EJEMPLO DEL CONTACTO DE TRANSFORMACIÓN:"
+title: "Transformación: ejemplo"
+tituloOriginal: "EJEMPLO DEL CONTACTO DE TRANSFORMACIÓN:"
+tipo: "Ejemplo"
+serie: "Nivel 3. Contactos funcionales"
+numero: 10
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "La redacción de una nueva Constitución Política."
 sidebar:
-  order: 50
-  label: "EJEMPLO DEL CONTACTO DE TRANSFORMACIÓN:"
+  order: 90
 ---
 La redacción de una nueva Constitución Política.
 

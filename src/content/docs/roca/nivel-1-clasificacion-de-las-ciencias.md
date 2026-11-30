@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 1: CLASIFICACIÓN DE LAS CIENCIAS."
+title: "Nivel 1 · Parte 1. Clasificación de las ciencias"
+tituloOriginal: "[Concepto] NIVEL 1: CLASIFICACIÓN DE LAS CIENCIAS."
+tipo: "Concepto"
+serie: "Nivel 1. Clasificación de las ciencias"
+numero: 1
+total: 2
+seccion: "roca"
+grupo: "Nivel 1. Clasificación de las ciencias"
 description: "> Si leiste el PDF de Ciencia General, entenderás esto de forma muy rapida. Si no, te invito a leerlo, realmente le"
 sidebar:
-  order: 15
-  label: "[Concepto] NIVEL 1: CLASIFICACIÓN DE LAS CIENCIAS. (1)"
+  order: 109
 ---
 > Si leiste el PDF de Ciencia General, entenderás esto de forma muy rapida. Si no, te invito a leerlo, realmente le da mucho "jugo" a este Nivel.
 

@@ -1,9 +1,12 @@
 ---
-title: "[Historia] EL MENTALISMO. El infinito y Mitologización."
+title: "El mentalismo: el infinito y la mitologización"
+tituloOriginal: "[Historia] EL MENTALISMO. El infinito y Mitologización."
+tipo: "Historia"
+seccion: "temas"
+grupo: "Filosofía y ciencia"
 description: "El mentalismo le confiere potencia causal asumiendo que las acciones humanas son el resultado de lo que sucede"
 sidebar:
-  order: 20
-  label: "[Historia] EL MENTALISMO. El infinito y Mitologización."
+  order: 23
 ---
 El mentalismo le confiere **potencia causal** asumiendo que las acciones humanas son el resultado de lo que sucede en la mente. Esta posición genera problemas irresolubles:
 

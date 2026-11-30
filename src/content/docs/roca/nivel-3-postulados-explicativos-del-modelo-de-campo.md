@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 3: POSTULADOS EXPLICATIVOS DEL MODELO DE CAMPO"
+title: "Nivel 3 · Parte 2. Postulados explicativos del modelo de campo"
+tituloOriginal: "[Concepto] NIVEL 3: POSTULADOS EXPLICATIVOS DEL MODELO DE CAMPO"
+tipo: "Concepto"
+serie: "Nivel 3. Modelo de campo"
+numero: 2
+total: 3
+seccion: "roca"
+grupo: "Nivel 3. Modelo de campo y taxonomía"
 description: "Roca desarrolla a detalle 11 postulados que sustentan el modelo explicativo de campo y definen científicamente"
 sidebar:
-  order: 19
-  label: "[Concepto] NIVEL 3: POSTULADOS EXPLICATIVOS DEL MODELO DE CAMPO"
+  order: 113
 ---
 Roca desarrolla a detalle **11 postulados** que sustentan el modelo explicativo de campo y definen científicamente los fenómenos psicológicos.
 

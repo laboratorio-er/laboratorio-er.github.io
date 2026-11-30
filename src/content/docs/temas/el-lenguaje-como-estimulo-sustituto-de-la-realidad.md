@@ -1,9 +1,15 @@
 ---
-title: "[Comentario Admin] EL LENGUAJE COMO ESTÍMULO SUSTITUTO DE LA REALIDAD."
+title: "El lenguaje como estímulo sustituto de la realidad"
+tituloOriginal: "[Comentario Admin] EL LENGUAJE COMO ESTÍMULO SUSTITUTO DE LA REALIDAD."
+tipo: "Comentario"
+seccion: "temas"
+grupo: "Conceptos en la vida diaria"
+cover: "../../../assets/portadas/lenguaje-estimulo-sustituto.jpg"
+coverAlt: "El lenguaje como estímulo sustituto de la realidad (Man-Sah-Nah)."
+coverEnCuerpo: true
 description: "Hice una revisión de los temas vistos y creo que es menester hablar de algunos temas antes de pasar a los temas de"
 sidebar:
-  order: 28
-  label: "[Comentario Admin] EL LENGUAJE COMO ESTÍMULO SUSTITUTO DE LA REALIDAD."
+  order: 21
 ---
 ![El lenguaje como estímulo sustituto de la realidad (Man-Sah-Nah).](../../../assets/portadas/lenguaje-estimulo-sustituto.jpg)
 

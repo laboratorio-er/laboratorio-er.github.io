@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 4 FACTORES ADICIONALES Y MEDIDAS MOLARES"
+title: "Nivel 4 · Parte 1. Factores adicionales que configuran el campo"
+tituloOriginal: "[Concepto] NIVEL 4 FACTORES ADICIONALES Y MEDIDAS MOLARES"
+tipo: "Concepto"
+serie: "Nivel 4. Factores adicionales"
+numero: 1
+total: 4
+seccion: "ribes"
+grupo: "Nivel 4. Factores adicionales y medidas molares"
 description: "Factores Adicionales que Configuran el Campo"
 sidebar:
-  order: 54
-  label: "[Concepto] NIVEL 4 FACTORES ADICIONALES Y MEDIDAS MOLARES (1)"
+  order: 94
 ---
 ### Factores Adicionales que Configuran el Campo
 

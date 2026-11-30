@@ -1,9 +1,12 @@
 ---
-title: "[Concepto] Historia interconductual / Segmento posterior / Evolución de estimulo"
+title: "Historia interconductual, segmento posterior y evolución de estímulo"
+tituloOriginal: "[Concepto] Historia interconductual / Segmento posterior / Evolución de estimulo"
+tipo: "Concepto"
+seccion: "kantor"
+grupo: "Conceptos del campo interconductual"
 description: "Definición"
 sidebar:
-  order: 19
-  label: "[Concepto] Historia interconductual / Segmento posterior / Evolución de estimulo"
+  order: 10
 ---
 Definición
 

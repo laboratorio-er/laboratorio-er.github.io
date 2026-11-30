@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+title: "Nivel 3 · Parte 9. Contacto de extensión"
+tituloOriginal: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+tipo: "Concepto"
+serie: "Nivel 3. Contactos funcionales"
+numero: 9
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "CONTACTO DE EXTENSIÓN"
 sidebar:
-  order: 47
-  label: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES (9)"
+  order: 87
 ---
 ### CONTACTO DE EXTENSIÓN
 

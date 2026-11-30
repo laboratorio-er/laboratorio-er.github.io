@@ -1,9 +1,18 @@
 ---
-title: "[Concepto] TEORÍA DE LA PSICOLOGÍA (TP)"
+title: "Actualizaciones conceptuales (parte I)"
+tituloOriginal: "[Concepto] TEORÍA DE LA PSICOLOGÍA (TP)"
+tipo: "Concepto"
+serie: "Actualizaciones conceptuales"
+numero: 1
+total: 3
+seccion: "ribes"
+grupo: "Actualizaciones conceptuales"
+cover: "../../../assets/portadas/teoria-de-la-psicologia.jpg"
+coverAlt: "El elefante lee Teoría de la Psicología, de Emilio Ribes Iñesta."
+coverEnCuerpo: true
 description: "ACTUALIZACIONES CONCEPTUALES DEL INTERCONDUCTISMO QUE LE DAN FORMA A LA"
 sidebar:
-  order: 12
-  label: "[Concepto] TEORÍA DE LA PSICOLOGÍA (TP) (1)"
+  order: 53
 ---
 ![El elefante lee Teoría de la Psicología, de Emilio Ribes Iñesta.](../../../assets/portadas/teoria-de-la-psicologia.jpg)
 

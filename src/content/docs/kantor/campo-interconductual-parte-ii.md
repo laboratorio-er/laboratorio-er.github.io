@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] Campo Interconductual, parte II."
+title: "Campo interconductual (parte II)"
+tituloOriginal: "[Concepto] Campo Interconductual, parte II."
+tipo: "Concepto"
+serie: "Campo interconductual"
+numero: 2
+total: 2
+seccion: "kantor"
+grupo: "Conceptos del campo interconductual"
 description: "Componentes del Campo interconductual:"
 sidebar:
-  order: 16
-  label: "[Concepto] Campo Interconductual, parte II."
+  order: 7
 ---
 Componentes del Campo interconductual:
 

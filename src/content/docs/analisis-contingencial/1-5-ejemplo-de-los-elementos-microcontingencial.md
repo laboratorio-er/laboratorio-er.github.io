@@ -1,9 +1,15 @@
 ---
-title: "◇ 1.5 Ejemplo de los elementos Microcontingencial."
+title: "Paso 1.5. Ejemplo de los elementos microcontingenciales"
+tituloOriginal: "◇ 1.5 Ejemplo de los elementos Microcontingencial."
+tipo: "Ejemplo"
+serie: "Análisis Contingencial"
+numero: 1
+total: 5
+seccion: "analisis-contingencial"
+grupo: "Pasos 1 a 5"
 description: "Para hacerlo de forma dinámica realizaremos una localización de los elementos en un reporte situacional ficticio."
 sidebar:
-  order: 14
-  label: "◇ 1.5 Ejemplo de los elementos Microcontingencial."
+  order: 38
 ---
 Para hacerlo de forma dinámica realizaremos una localización de los elementos en un reporte situacional ficticio.
 

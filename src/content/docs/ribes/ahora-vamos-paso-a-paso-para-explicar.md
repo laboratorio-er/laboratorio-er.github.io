@@ -1,9 +1,12 @@
 ---
-title: "Ahora vamos paso a paso, para explicar."
+title: "Nivel 2, paso a paso: la mediación"
+tituloOriginal: "Ahora vamos paso a paso, para explicar."
+tipo: "Comentario"
+seccion: "ribes"
+grupo: "Nivel 2. Categorías explicativas"
 description: "> Ojo al dato, antes de que continúes con esto, debes tener claro que no debes echarle tanta cabeza ahorita a la"
 sidebar:
-  order: 29
-  label: "Ahora vamos paso a paso, para explicar."
+  order: 70
 ---
 > Ojo al dato, antes de que continúes con esto, debes tener claro que no debes echarle tanta cabeza ahorita a la siguiente información, en el nivel 3 cuando hablemos específicamente de cada nivel de la taxonomía, todo será explicado con mayor sentido, esto es para que comprendas de forma didáctica lo que se avecina en el Nivel 3. > Nuevamente, todo esto que veremos lo entenderemos mejor en su momento. Te repito, no le pongas tanta cabeza a esto, solo entendamos porqué existe.
 

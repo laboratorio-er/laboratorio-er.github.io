@@ -1,9 +1,12 @@
 ---
-title: "[Comentario Admin] DIFERENCIAS ENTRE SEGMENTO CONDUCTUAL, HISTORIA INTERCONDUCTUAL Y EVENTO PSICOLÓGICO."
+title: "Diferencias entre segmento conductual, historia interconductual y evento psicológico"
+tituloOriginal: "[Comentario Admin] DIFERENCIAS ENTRE SEGMENTO CONDUCTUAL, HISTORIA INTERCONDUCTUAL Y EVENTO PSICOLÓGICO."
+tipo: "Comentario"
+seccion: "kantor"
+grupo: "Conceptos del campo interconductual"
 description: "Los 3 conceptos observan las mismas interacciones: Funcion E-R, Medio de contacto, Limite de campo, Factores"
 sidebar:
-  order: 22
-  label: "[Comentario Admin] DIFERENCIAS ENTRE SEGMENTO CONDUCTUAL, HISTORIA INTERCONDUCTUAL Y EVENTO PSICOLÓGICO."
+  order: 13
 ---
 Los 3 conceptos observan las mismas interacciones: Funcion E-R, Medio de contacto, Limite de campo, Factores ambientales, segmentos posteriores (Historia interconductual), por eso luego las personas lo usan como sinonimo pero son diferentes:
 

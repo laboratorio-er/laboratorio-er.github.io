@@ -1,9 +1,15 @@
 ---
-title: "[Comentario Admin] Diagrama RB-2"
+title: "Diagrama RB-2"
+tituloOriginal: "[Comentario Admin] Diagrama RB-2"
+tipo: "Comentario"
+serie: "Diagramas"
+numero: 2
+total: 2
+seccion: "ribes"
+grupo: "Actualizaciones conceptuales"
 description: "-El Aris"
 sidebar:
-  order: 12
-  label: "[Comentario Admin] Diagrama RB-2"
+  order: 57
 ---
 -El Aris
 

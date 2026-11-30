@@ -1,9 +1,12 @@
 ---
-title: "[Concepto] LIMITE DE CAMPO"
+title: "Límite de campo"
+tituloOriginal: "[Concepto] LIMITE DE CAMPO"
+tipo: "Concepto"
+seccion: "kantor"
+grupo: "Conceptos del campo interconductual"
 description: "Definición"
 sidebar:
-  order: 18
-  label: "[Concepto] LIMITE DE CAMPO"
+  order: 9
 ---
 Definición
 

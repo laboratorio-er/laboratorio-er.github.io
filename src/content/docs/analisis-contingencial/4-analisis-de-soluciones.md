@@ -1,9 +1,15 @@
 ---
-title: "◆ 4.- ANÁLISIS DE SOLUCIONES ◆"
+title: "Paso 4. Análisis de soluciones"
+tituloOriginal: "◆ 4.- ANÁLISIS DE SOLUCIONES ◆"
+tipo: "Paso"
+serie: "Análisis Contingencial"
+numero: 4
+total: 5
+seccion: "analisis-contingencial"
+grupo: "Pasos 1 a 5"
 description: "El objetivo principal del Análisis de Soluciones es delinear los elementos considerados para la toma de"
 sidebar:
-  order: 21
-  label: "◆ 4.- ANÁLISIS DE SOLUCIONES ◆"
+  order: 46
 ---
 El objetivo principal del Análisis de Soluciones es **delinear los elementos considerados para la toma de decisiones relevantes que conduzcan al cambio conductual**.
 

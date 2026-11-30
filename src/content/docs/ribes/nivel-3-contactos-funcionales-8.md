@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+title: "Nivel 3 · Parte 8. Contraste: Gestalt, TMR y equivalencia de estímulos"
+tituloOriginal: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+tipo: "Concepto"
+serie: "Nivel 3. Contactos funcionales"
+numero: 8
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "COEXISTENCIA Y CONTRASTE DE PARADIGMAS CON LAS CONTINGENCIAS DE COMPARACIÓN"
 sidebar:
-  order: 46
-  label: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES (8)"
+  order: 86
 ---
 COEXISTENCIA Y CONTRASTE DE PARADIGMAS CON LAS CONTINGENCIAS DE COMPARACIÓN
 

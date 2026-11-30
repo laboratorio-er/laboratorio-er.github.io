@@ -1,9 +1,15 @@
 ---
-title: "2⃣ NIVEL 2: MARCO"
+title: "Génesis de la ciencia (nivel 2: marco)"
+tituloOriginal: "2⃣ NIVEL 2: MARCO"
+tipo: "Comentario"
+serie: "Génesis de la ciencia"
+numero: 2
+total: 3
+seccion: "temas"
+grupo: "Filosofía y ciencia"
 description: "(El \"Cómo\" estratégico)"
 sidebar:
-  order: 22
-  label: "2⃣ NIVEL 2: MARCO"
+  order: 25
 ---
 (El "Cómo" estratégico)
 

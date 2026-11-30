@@ -1,9 +1,12 @@
 ---
-title: "Interludio. Respiren, ahorita seguimos con el AC"
+title: "Interludio"
+tituloOriginal: "Interludio. Respiren, ahorita seguimos con el AC"
+tipo: "Nota"
+seccion: "analisis-contingencial"
+grupo: "Pasos 1 a 5"
 description: "Uno de nuestros colaboradores quiere compartirles un comentario interesante, de una de sus lecturas."
 sidebar:
-  order: 17
-  label: "Interludio. Respiren, ahorita seguimos con el AC"
+  order: 42
 ---
 Uno de nuestros colaboradores quiere compartirles un comentario interesante, de una de sus lecturas.
 

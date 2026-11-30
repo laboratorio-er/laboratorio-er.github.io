@@ -1,6 +1,32 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import { readFileSync } from 'node:fs';
+
+// Menú lateral generado desde src/data/estructura.json
+// (lo produce scripts/aplicar_estructura.py a partir de scripts/estructura.py).
+// Conceptos y Diagramas no aparecen aquí a propósito; sus páginas siguen existiendo.
+const estructura = JSON.parse(
+	readFileSync(new URL('./src/data/estructura.json', import.meta.url), 'utf8'),
+);
+const sidebar = estructura.map((s) => {
+	const entradas = (g) => g.entradas.map((e) => ({ slug: e.slug, label: e.label }));
+	if (s.grupos.length === 1) {
+		return { label: s.label, collapsed: true, items: [{ slug: s.slug, label: 'Índice' }, ...entradas(s.grupos[0])] };
+	}
+	return {
+		label: s.label,
+		collapsed: true,
+		items: [
+			{ slug: s.slug, label: 'Índice de la sección' },
+			...s.grupos.map((g) => ({
+				label: g.label,
+				collapsed: true,
+				items: [{ slug: g.pagina, label: 'Presentación' }, ...entradas(g)],
+			})),
+		],
+	};
+});
 
 // ---------------------------------------------------------------------------
 // Publicación
@@ -69,21 +95,8 @@ export default defineConfig({
 			editLink: undefined,
 			pagination: true,
 			credits: false,
-			sidebar: [
-				{ label: 'Inicio', items: [{ autogenerate: { directory: 'inicio' } }] },
-				{ label: 'Conceptos', items: [{ autogenerate: { directory: 'conceptos' } }] },
-				{ label: 'I. Kantor', items: [{ autogenerate: { directory: 'kantor' } }] },
-				{ label: 'II. Temas', items: [{ autogenerate: { directory: 'temas' } }] },
-				{
-					label: 'III. Análisis Contingencial',
-					items: [{ autogenerate: { directory: 'analisis-contingencial' } }],
-				},
-				{ label: 'IV. Ribes', items: [{ autogenerate: { directory: 'ribes' } }] },
-				{ label: 'V. Roca', items: [{ autogenerate: { directory: 'roca' } }] },
-				{ label: 'Cierre', items: [{ autogenerate: { directory: 'cierre' } }] },
-				{ label: 'VI. Diagramas', items: [{ autogenerate: { directory: 'diagramas' } }] },
-				{ label: 'Anexos', items: [{ autogenerate: { directory: 'anexos' } }] },
-			],
+			sidebar,
+			components: { PageTitle: './src/components/PageTitle.astro' },
 		}),
 	],
 });

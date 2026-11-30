@@ -1,9 +1,15 @@
 ---
-title: "[Comentario Admin] NOCHES DE SANGRE"
+title: "Noches de sangre (relato)"
+tituloOriginal: "[Comentario Admin] NOCHES DE SANGRE"
+tipo: "Comentario"
+seccion: "temas"
+grupo: "Aplicaciones"
+cover: "../../../assets/portadas/noches-de-sangre.jpg"
+coverAlt: "Póster conceptual «Noches de sangre», de Interconductismo Films."
+coverEnCuerpo: true
 description: "> El siguiente texto fue realizado originalmente como un pequeño mapa conceptual con un ejemplo aplicable,"
 sidebar:
-  order: 16
-  label: "[Comentario Admin] NOCHES DE SANGRE"
+  order: 32
 ---
 ![Póster conceptual «Noches de sangre», de Interconductismo Films.](../../../assets/portadas/noches-de-sangre.jpg)
 

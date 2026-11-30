@@ -1,9 +1,15 @@
 ---
-title: "3⃣ NIVEL 3: PRÁCTICA"
+title: "Génesis de la ciencia (nivel 3: práctica)"
+tituloOriginal: "3⃣ NIVEL 3: PRÁCTICA"
+tipo: "Comentario"
+serie: "Génesis de la ciencia"
+numero: 3
+total: 3
+seccion: "temas"
+grupo: "Filosofía y ciencia"
 description: "(El \"Qué\" operativo)"
 sidebar:
-  order: 23
-  label: "3⃣ NIVEL 3: PRÁCTICA"
+  order: 26
 ---
 (El "Qué" operativo)
 

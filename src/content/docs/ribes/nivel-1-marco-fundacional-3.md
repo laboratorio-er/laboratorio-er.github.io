@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 1. MARCO FUNDACIONAL"
+title: "Nivel 1 · Parte 3. Modelo interconductual (3 de 3)"
+tituloOriginal: "[Concepto] NIVEL 1. MARCO FUNDACIONAL"
+tipo: "Concepto"
+serie: "Nivel 1. Marco fundacional"
+numero: 3
+total: 6
+seccion: "ribes"
+grupo: "Nivel 1. Marco fundacional"
 description: "MODELO INTERCONDUCTUAL (Campo Interconductual)."
 sidebar:
-  order: 21
-  label: "[Concepto] NIVEL 1. MARCO FUNDACIONAL (3)"
+  order: 63
 ---
 **MODELO INTERCONDUCTUAL (Campo Interconductual)**.
 

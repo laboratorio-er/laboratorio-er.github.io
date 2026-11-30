@@ -1,9 +1,15 @@
 ---
-title: "Ejemplo complejo del acoplamiento con interacciones linguisticas:"
+title: "Acoplamiento: ejemplo complejo con interacciones lingüísticas"
+tituloOriginal: "Ejemplo complejo del acoplamiento con interacciones linguisticas:"
+tipo: "Ejemplo"
+serie: "Nivel 3. Contactos funcionales"
+numero: 3
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "Se supone que las interacciones verbales son completamente humanas y estas son parte de los últimos niveles de"
 sidebar:
-  order: 35
-  label: "Ejemplo complejo del acoplamiento con interacciones linguisticas:"
+  order: 76
 ---
 Se supone que las interacciones verbales son completamente humanas y estas son parte de los últimos niveles de la taxonomía que son puramente cuestión de lenguaje, pero resulta también que las normas ya estabilizadas son objetos disposicionales pertinentes que van a mediar el comportamiento, a través del medio de contacto convencional.
 

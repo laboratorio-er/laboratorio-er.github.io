@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+title: "Nivel 3 · Parte 3. Contingencias de acoplamiento"
+tituloOriginal: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+tipo: "Concepto"
+serie: "Nivel 3. Contactos funcionales"
+numero: 3
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "CONTINGENCIAS DE ACOPLAMIENTO"
 sidebar:
-  order: 32
-  label: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES (3)"
+  order: 73
 ---
 ### CONTINGENCIAS DE ACOPLAMIENTO
 

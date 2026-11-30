@@ -1,37 +1,11 @@
 ---
 title: "I. Kantor"
-description: "I. Kantor"
+description: "Publicaciones sobre la obra de J. R. Kantor: el manifiesto interconductista, los antecedentes históricos y los conceptos del campo interconductual."
+tipo: "Sección"
 sidebar:
-  order: 1
-  label: Índice
+  order: 0
 ---
 
+import IndiceSeccion from '../../../components/IndiceSeccion.astro';
 
-import PortadasSeccion from '../../../components/PortadasSeccion.astro';
-import imgManifiesto from '../../../assets/portadas/kantor-estatua.jpg';
-import imgAristoteles from '../../../assets/portadas/filosofia-aristotelica.jpg';
-import imgEvento from '../../../assets/portadas/evento-psicologico.jpg';
-
-<PortadasSeccion items={[
-	{ href: './manifiesto-interconductista/', title: 'Manifiesto Interconductista', img: imgManifiesto, alt: 'Jacob Robert Kantor (1888-1984), creador del interconductismo.' },
-	{ href: './dato-historico/', title: 'Dato Histórico', img: imgAristoteles, alt: 'El elefante esculpe a otro elefante en piedra (potencia y acto).' },
-	{ href: './evento-psicologico/', title: 'Evento psicológico', img: imgEvento, alt: 'Infografía «Evento psicológico» con el Dr. Elefantor.' },
-]} />
-
-Publicaciones de esta sección:
-
-- [[Libro] MANIFIESTO INTERCONDUCTISTA](./manifiesto-interconductista/)
-- [[Concepto] Campo Interconductual, parte I.](./campo-interconductual-parte-i/)
-- [[Concepto] FUNCION DE ESTIMULO Y FUNCION DE RESPUESTA](./funcion-de-estimulo-y-funcion-de-respuesta/)
-- [[Historia] Dato Histórico](./dato-historico/)
-- [[Concepto] MEDIO DE CONTACTO.](./medio-de-contacto/)
-- [[Concepto] Campo Interconductual, parte II.](./campo-interconductual-parte-ii/)
-- [[Concepto] FACTORES AMBIENTALES (CONTEXTUALES)](./factores-ambientales-contextuales/)
-- [[Concepto] LIMITE DE CAMPO](./limite-de-campo/)
-- [[Concepto] Historia interconductual / Segmento posterior / Evolución de estimulo](./historia-interconductual-segmento-posterior-evolucion-de-estimulo/)
-- [[Concepto] EVENTO PSICOLÓGICO](./evento-psicologico/)
-- [[Concepto] SEGMENTO DE CONDUCTAL.](./segmento-de-conductal/)
-- [[Comentario Admin] DIFERENCIAS ENTRE SEGMENTO CONDUCTUAL, HISTORIA INTERCONDUCTUAL Y EVENTO PSICOLÓGICO.](./diferencias-entre-segmento-conductual-historia-interconductual-y-evento-psicolog/)
-- [[Concepto] SEGMENTO SIGUIENTE](./segmento-siguiente/)
-- [[Cita]Referencias :](./referencias/)
-- [¡Hola!](./hola/)
+<IndiceSeccion seccion="kantor" />

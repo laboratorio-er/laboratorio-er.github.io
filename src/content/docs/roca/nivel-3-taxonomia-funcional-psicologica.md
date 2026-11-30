@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 3: TAXONOMIA FUNCIONAL PSICOLOGICA"
+title: "Nivel 3 · Parte 3. Taxonomía funcional psicológica"
+tituloOriginal: "[Concepto] NIVEL 3: TAXONOMIA FUNCIONAL PSICOLOGICA"
+tipo: "Concepto"
+serie: "Nivel 3. Modelo de campo"
+numero: 3
+total: 3
+seccion: "roca"
+grupo: "Nivel 3. Modelo de campo y taxonomía"
 description: "El primer objetivo de una ciencia funcional es definir qué tipo de fenómenos estudia, puesto que esto significa"
 sidebar:
-  order: 21
-  label: "[Concepto] NIVEL 3: TAXONOMIA FUNCIONAL PSICOLOGICA"
+  order: 115
 ---
 El primer objetivo de una ciencia funcional es definir qué tipo de fenómenos estudia, puesto que esto significa identificarlos y mostrarlos como diferentes respecto de otros fenómenos naturales.
 

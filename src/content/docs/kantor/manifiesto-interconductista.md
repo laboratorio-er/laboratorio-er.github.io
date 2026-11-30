@@ -1,9 +1,15 @@
 ---
-title: "[Libro] MANIFIESTO INTERCONDUCTISTA"
+title: "Manifiesto interconductista"
+tituloOriginal: "[Libro] MANIFIESTO INTERCONDUCTISTA"
+tipo: "Libro"
+seccion: "kantor"
+grupo: "Libro"
+cover: "../../../assets/portadas/kantor-estatua.jpg"
+coverAlt: "Jacob Robert Kantor (1888-1984), creador del interconductismo, con el libro Interconductismo: Fundamentos."
+coverEnCuerpo: true
 description: "J. R. Kantor"
 sidebar:
-  order: 11
-  label: "[Libro] MANIFIESTO INTERCONDUCTISTA"
+  order: 2
 ---
 ![Jacob Robert Kantor (1888-1984), creador del interconductismo, con el libro Interconductismo: Fundamentos.](../../../assets/portadas/kantor-estatua.jpg)
 

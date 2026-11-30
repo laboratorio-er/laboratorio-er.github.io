@@ -1,9 +1,12 @@
 ---
-title: "EJEMPLOS DIDACTICOS"
+title: "Ejemplos didácticos"
+tituloOriginal: "EJEMPLOS DIDACTICOS"
+tipo: "Ejemplo"
+seccion: "roca"
+grupo: "Ejemplos"
 description: "De forma estricta, estos ejemplos, son contra intuitivos. Dijimos que la teoría se basa en puras cuestiones"
 sidebar:
-  order: 22
-  label: "EJEMPLOS DIDACTICOS"
+  order: 116
 ---
 De forma estricta, estos ejemplos, son contra intuitivos. Dijimos que la teoría se basa en puras cuestiones funcionales y no morfológicas.
 

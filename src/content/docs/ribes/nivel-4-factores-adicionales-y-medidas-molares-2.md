@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 4 FACTORES ADICIONALES Y MEDIDAS MOLARES"
+title: "Nivel 4 · Parte 2. Dimensiones del campo"
+tituloOriginal: "[Concepto] NIVEL 4 FACTORES ADICIONALES Y MEDIDAS MOLARES"
+tipo: "Concepto"
+serie: "Nivel 4. Factores adicionales"
+numero: 2
+total: 4
+seccion: "ribes"
+grupo: "Nivel 4. Factores adicionales y medidas molares"
 description: "Las dimensiones que hablamos en la nota anterior no son simples metricas, sino indicadores del Campo"
 sidebar:
-  order: 55
-  label: "[Concepto] NIVEL 4 FACTORES ADICIONALES Y MEDIDAS MOLARES (2)"
+  order: 95
 ---
 Las dimensiones que hablamos en la nota anterior no son simples metricas, sino indicadores del Campo Interconductual.
 

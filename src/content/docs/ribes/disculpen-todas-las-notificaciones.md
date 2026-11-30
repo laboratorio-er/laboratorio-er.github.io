@@ -1,9 +1,12 @@
 ---
-title: "DISCULPEN TODAS LAS NOTIFICACIONES"
+title: "Disculpen todas las notificaciones"
+tituloOriginal: "DISCULPEN TODAS LAS NOTIFICACIONES"
+tipo: "Aviso"
+seccion: "ribes"
+grupo: "Avisos del canal"
 description: "Había tenido atrasos para publicar el contenido porque siempre lo reescribo dos o tres veces de ser necesario y en"
 sidebar:
-  order: 58
-  label: "DISCULPEN TODAS LAS NOTIFICACIONES"
+  order: 103
 ---
 Había tenido atrasos para publicar el contenido porque siempre lo reescribo dos o tres veces de ser necesario y en año nuevo había mencionado que en esos días subiría todo esto, pero... no me dio tiempo, fue un inicio de año muy cargado de proyectos.
 

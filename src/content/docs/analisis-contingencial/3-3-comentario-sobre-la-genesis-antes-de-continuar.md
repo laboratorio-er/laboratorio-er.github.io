@@ -1,9 +1,15 @@
 ---
-title: "3.3 COMENTARIO SOBRE LA GENESIS ANTES DE CONTINUAR."
+title: "Paso 3.3. Comentario sobre la génesis"
+tituloOriginal: "3.3 COMENTARIO SOBRE LA GENESIS ANTES DE CONTINUAR."
+tipo: "Comentario"
+serie: "Análisis Contingencial"
+numero: 3
+total: 5
+seccion: "analisis-contingencial"
+grupo: "Pasos 1 a 5"
 description: "Existen opiniones de aplicantes de AC que primero tenemos que abarcar el origen del comportamiento o problema"
 sidebar:
-  order: 19
-  label: "3.3 COMENTARIO SOBRE LA GENESIS ANTES DE CONTINUAR."
+  order: 44
 ---
 Existen opiniones de aplicantes de AC que primero tenemos que abarcar el origen del comportamiento o problema como primer paso del AC.
 

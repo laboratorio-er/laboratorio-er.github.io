@@ -1,9 +1,12 @@
 ---
-title: "[Enlace] Link directo a:"
+title: "Artículo sobre liderazgo (enlace)"
+tituloOriginal: "[Enlace] Link directo a:"
+tipo: "Enlace"
+seccion: "temas"
+grupo: "Aplicaciones"
 description: "Cordero-Beltrán, I. (2022). Relaciones de liderazgo desde la perspectiva interconductual: La influencia social y la"
 sidebar:
-  order: 14
-  label: "[Enlace] Link directo a:"
+  order: 30
 ---
 Cordero-Beltrán, I. (2022). Relaciones de liderazgo desde la perspectiva interconductual: La influencia social y la exclusión del poder coaccionado. Revista Venezolana De Gerencia, 27(Especial 8), 1461-1475
 

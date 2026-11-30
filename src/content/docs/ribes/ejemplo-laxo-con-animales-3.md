@@ -1,9 +1,15 @@
 ---
-title: "Ejemplo laxo con animales"
+title: "Comparación: ejemplo laxo con animales"
+tituloOriginal: "Ejemplo laxo con animales"
+tipo: "Ejemplo"
+serie: "Nivel 3. Contactos funcionales"
+numero: 7
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "Una hembra pavo real en la selva que debe elegir a su pareja entre un grupo de machos que despliegan sus colas"
 sidebar:
-  order: 44
-  label: "Ejemplo laxo con animales"
+  order: 84
 ---
 Una hembra pavo real en la selva que debe elegir a su pareja entre un grupo de machos que despliegan sus colas simultáneamente.
 

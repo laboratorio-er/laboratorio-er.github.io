@@ -1,9 +1,15 @@
 ---
-title: "◆ 2.- ANÁLISIS MACRO CONTINGENCIAL."
+title: "Paso 2. Análisis macrocontingencial"
+tituloOriginal: "◆ 2.- ANÁLISIS MACRO CONTINGENCIAL."
+tipo: "Paso"
+serie: "Análisis Contingencial"
+numero: 2
+total: 5
+seccion: "analisis-contingencial"
+grupo: "Pasos 1 a 5"
 description: "> Advertencia: En este apartado, se ha editado de tal forma que pueda ser entendida sin tener que mencionar"
 sidebar:
-  order: 15
-  label: "◆ 2.- ANÁLISIS MACRO CONTINGENCIAL."
+  order: 39
 ---
 > Advertencia: En este apartado, se ha editado de tal forma que pueda ser entendida sin tener que mencionar teorías que no hemos observado en este canal (propuesta de ribes), Por lo tanto antes de leer esta entrada, te recomiendo ampliamente leerlo completo primero, no hagas conjeturas mientras vas leyendo, que podrías perderte, enfócate en leer y entender primero el contenido y luego ya lo relacionas.
 

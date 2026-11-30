@@ -1,9 +1,12 @@
 ---
-title: "[Concepto] PSICOLOGÍA: UNA INTRODUCCIÓN TEÓRICA."
+title: "Psicología, una introducción teórica: plan de revisión"
+tituloOriginal: "[Concepto] PSICOLOGÍA: UNA INTRODUCCIÓN TEÓRICA."
+tipo: "Concepto"
+seccion: "roca"
+grupo: "La obra"
 description: "- Plan de revisión de la obra."
 sidebar:
-  order: 14
-  label: "[Concepto] PSICOLOGÍA: UNA INTRODUCCIÓN TEÓRICA."
+  order: 108
 ---
 ### - Plan de revisión de la obra.
 

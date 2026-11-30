@@ -1,9 +1,12 @@
 ---
-title: "[Por definir] LA INSUSTANCIALIDAD DEL AMOR. UN ESBOZO DE LA PERSPECTIVA INTERCONDUCTUAL DEL AMOR."
+title: "La insustancialidad del amor"
+tituloOriginal: "[Por definir] LA INSUSTANCIALIDAD DEL AMOR. UN ESBOZO DE LA PERSPECTIVA INTERCONDUCTUAL DEL AMOR."
+tipo: "Por definir"
+seccion: "temas"
+grupo: "Aplicaciones"
 description: "> Ensayo en desarrollo."
 sidebar:
-  order: 26
-  label: "[Por definir] LA INSUSTANCIALIDAD DEL AMOR. UN ESBOZO DE LA PERSPECTIVA INTERCONDUCTUAL DEL AMOR."
+  order: 34
 ---
 > Ensayo en desarrollo.
 

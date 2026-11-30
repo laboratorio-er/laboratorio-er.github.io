@@ -1,9 +1,12 @@
 ---
-title: "¡FELICIDADES!"
+title: "¡Felicidades!"
+tituloOriginal: "¡FELICIDADES!"
+tipo: "Nota"
+seccion: "cierre"
+grupo: "Cierre del canal"
 description: "Felicidades, habéis desbloquiao todos los conceptos fundamentales del interconductismo."
 sidebar:
-  order: 13
-  label: "¡FELICIDADES!"
+  order: 119
 ---
 Felicidades, habéis desbloquiao todos los conceptos fundamentales del interconductismo.
 

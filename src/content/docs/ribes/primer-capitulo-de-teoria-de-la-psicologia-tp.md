@@ -1,9 +1,12 @@
 ---
-title: "[Concepto] PRIMER CAPITULO DE TEORIA DE LA PSICOLOGÍA (TP)"
+title: "Primer capítulo de Teoría de la Psicología"
+tituloOriginal: "[Concepto] PRIMER CAPITULO DE TEORIA DE LA PSICOLOGÍA (TP)"
+tipo: "Concepto"
+seccion: "ribes"
+grupo: "La obra: plan y primer capítulo"
 description: "LOS FENÓMENOS PSICOLÓGICOS Y EL LENGUAJE ORDINARIO."
 sidebar:
-  order: 17
-  label: "[Concepto] PRIMER CAPITULO DE TEORIA DE LA PSICOLOGÍA (TP)"
+  order: 59
 ---
 ### LOS FENÓMENOS PSICOLÓGICOS Y EL LENGUAJE ORDINARIO.
 

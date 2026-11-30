@@ -1,9 +1,12 @@
 ---
-title: "Bienvenida"
+title: "Bienvenida al canal"
+tituloOriginal: "Bienvenida"
+tipo: "Nota"
+seccion: "inicio"
+grupo: "Presentación"
 description: "La conducta, como evento psicológico, debe entenderse como interconducta (Kantor, 1924), que significa la"
 sidebar:
-  order: 11
-  label: "Bienvenida"
+  order: 1
 ---
 La conducta, como evento psicológico, debe entenderse como interconducta (Kantor, 1924), que significa la interacción de los organismos con otros organismos, eventos y objetos –y sus propiedades atribuidas–, delimitada en un campo contigencial en el cual diversos factores participan y probabilizan la ocurrencia de las interacciones psicológicas (Kantor, 1959; Kantor & Smith, 1975).
 

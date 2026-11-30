@@ -1,9 +1,15 @@
 ---
-title: "ESTIMADA COMUNIDAD."
+title: "Estimada comunidad (cierre de la serie)"
+tituloOriginal: "ESTIMADA COMUNIDAD."
+tipo: "Nota"
+seccion: "analisis-contingencial"
+grupo: "Notas y cierre"
+cover: "../../../assets/portadas/analisis-contingencial-laboratorio.jpg"
+coverAlt: "Ilustración del elefantito leyendo «Análisis Contingencial», de Ma. Lourdes Rodríguez Campuzano."
+coverEnCuerpo: true
 description: "A lo largo de estos días, hemos explorado el Análisis Contingencial, una poderosa herramienta para generar"
 sidebar:
-  order: 26
-  label: "ESTIMADA COMUNIDAD."
+  order: 50
 ---
 ![Ilustración del elefantito leyendo «Análisis Contingencial», de Ma. Lourdes Rodríguez Campuzano.](../../../assets/portadas/analisis-contingencial-laboratorio.jpg)
 

@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 3: EL MODELO DE CAMPO"
+title: "Nivel 3 · Parte 1. El modelo de campo"
+tituloOriginal: "[Concepto] NIVEL 3: EL MODELO DE CAMPO"
+tipo: "Concepto"
+serie: "Nivel 3. Modelo de campo"
+numero: 1
+total: 3
+seccion: "roca"
+grupo: "Nivel 3. Modelo de campo y taxonomía"
 description: "Ya alcanzamos el nivel 3, donde empezaremos a hablar de la psicologia funcional, osea la parte fuerte y nutritiva"
 sidebar:
-  order: 18
-  label: "[Concepto] NIVEL 3: EL MODELO DE CAMPO"
+  order: 112
 ---
 Ya alcanzamos el nivel 3, donde empezaremos a hablar de la psicologia funcional, osea la parte fuerte y nutritiva de la teoría interconductual de Roca.
 

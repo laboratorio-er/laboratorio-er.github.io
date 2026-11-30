@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES."
+title: "Nivel 3 · Parte 11. Contraste con extensión y transformación"
+tituloOriginal: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES."
+tipo: "Concepto"
+serie: "Nivel 3. Contactos funcionales"
+numero: 11
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "COEXISTENCIA Y CONTRASTE DE PARADIGMAS CON LAS CONTINGENCIAS DE EXTENCION"
 sidebar:
-  order: 53
-  label: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES."
+  order: 93
 ---
 **COEXISTENCIA Y CONTRASTE DE PARADIGMAS CON LAS CONTINGENCIAS DE EXTENCION Y TRANSFORMACIÓN.**
 

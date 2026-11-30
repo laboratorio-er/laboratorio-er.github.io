@@ -1,9 +1,12 @@
 ---
-title: "¡Hola!"
+title: "¡Hola! Representación del segmento conductual"
+tituloOriginal: "¡Hola!"
+tipo: "Nota"
+seccion: "kantor"
+grupo: "Referencias y cierre"
 description: "Gracias por haber llegado hasta aquí."
 sidebar:
-  order: 25
-  label: "¡Hola!"
+  order: 16
 ---
 Gracias por haber llegado hasta aquí.
 

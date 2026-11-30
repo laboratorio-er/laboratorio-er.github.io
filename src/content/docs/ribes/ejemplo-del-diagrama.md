@@ -1,9 +1,12 @@
 ---
-title: "[Comentario Admin] Ejemplo del diagrama."
+title: "Ejemplo del diagrama (la ducha con toallitas húmedas)"
+tituloOriginal: "[Comentario Admin] Ejemplo del diagrama."
+tipo: "Ejemplo"
+seccion: "ribes"
+grupo: "Nivel 1. Marco fundacional"
 description: "Usaremos uno de los ejemplos que usamos en el Nivel 1."
 sidebar:
-  order: 26
-  label: "[Comentario Admin] Ejemplo del diagrama."
+  order: 67
 ---
 Usaremos uno de los ejemplos que usamos en el Nivel 1.
 

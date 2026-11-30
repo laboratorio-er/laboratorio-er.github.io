@@ -1,9 +1,15 @@
 ---
-title: "Ejemplo laxo con animales:"
+title: "Alteración: ejemplo laxo con animales"
+tituloOriginal: "Ejemplo laxo con animales:"
+tipo: "Ejemplo"
+serie: "Nivel 3. Contactos funcionales"
+numero: 5
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "Castor la construcción de una presa como Contingencia de Alteración"
 sidebar:
-  order: 38
-  label: "Ejemplo laxo con animales: (2)"
+  order: 79
 ---
 Castor la construcción de una presa como Contingencia de Alteración
 

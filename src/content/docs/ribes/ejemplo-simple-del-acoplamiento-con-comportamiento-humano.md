@@ -1,9 +1,15 @@
 ---
-title: "Ejemplo simple del acoplamiento con comportamiento humano:"
+title: "Acoplamiento: ejemplo simple con comportamiento humano"
+tituloOriginal: "Ejemplo simple del acoplamiento con comportamiento humano:"
+tipo: "Ejemplo"
+serie: "Nivel 3. Contactos funcionales"
+numero: 3
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "Imagina que es la primera vez que entras a una habitación oscura, y que nunca has usado un interruptor para"
 sidebar:
-  order: 34
-  label: "Ejemplo simple del acoplamiento con comportamiento humano:"
+  order: 75
 ---
 Imagina que es la primera vez que entras a una habitación oscura, y que nunca has usado un interruptor para prender la luz, pero sabes que ese objeto existe, así que empiezas a buscar en la pared hasta encontrarte con un objeto de plástico extraño, lo presionas y se prende la luz.
 

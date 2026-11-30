@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+title: "Nivel 3 · Parte 2. Comportamiento biológico, ecológico y psicológico"
+tituloOriginal: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+tipo: "Concepto"
+serie: "Nivel 3. Contactos funcionales"
+numero: 2
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "COMPORTAMIENTO BIOLÓGICO, ECOLÓGICO Y PSICOLÓGICO"
 sidebar:
-  order: 31
-  label: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES (2)"
+  order: 72
 ---
 ### COMPORTAMIENTO BIOLÓGICO, ECOLÓGICO Y PSICOLÓGICO
 

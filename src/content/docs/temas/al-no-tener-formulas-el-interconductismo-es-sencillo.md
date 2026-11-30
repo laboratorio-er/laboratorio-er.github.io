@@ -1,9 +1,12 @@
 ---
-title: "[Por definir] ¿AL NO TENER FÓRMULAS EL INTERCONDUCTISMO ES SENCILLO?"
+title: "¿Al no tener fórmulas, el interconductismo es sencillo?"
+tituloOriginal: "[Por definir] ¿AL NO TENER FÓRMULAS EL INTERCONDUCTISMO ES SENCILLO?"
+tipo: "Por definir"
+seccion: "temas"
+grupo: "Filosofía y ciencia"
 description: "Algunos dicen que el interconductismo es sencillo al no usar fórmulas complejas como el conductismo operante."
 sidebar:
-  order: 24
-  label: "[Por definir] ¿AL NO TENER FÓRMULAS EL INTERCONDUCTISMO ES SENCILLO?"
+  order: 27
 ---
 Algunos dicen que el interconductismo es sencillo al no usar fórmulas complejas como el conductismo operante.
 

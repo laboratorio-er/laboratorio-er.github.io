@@ -1,9 +1,12 @@
 ---
-title: "[Comentario Admin] LIBRO: TP Reflexiones ultimas TP3"
+title: "Libro: TP Reflexiones últimas (TP3)"
+tituloOriginal: "[Comentario Admin] LIBRO: TP Reflexiones ultimas TP3"
+tipo: "Comentario"
+seccion: "ribes"
+grupo: "Corolarios y reflexiones"
 description: "Con este libro cerramos la teoría Ribesiana de la teoría de la Psicología. Y con ello concluimos tambien este viaje"
 sidebar:
-  order: 60
-  label: "[Comentario Admin] LIBRO: TP Reflexiones ultimas TP3"
+  order: 99
 ---
 Con este libro cerramos la teoría Ribesiana de la teoría de la Psicología. Y con ello concluimos tambien este viaje tan largo sobre las propuestas de Ribes, la siguiente nota será un compendio de sus articulos y libros. Que de hecho ya ha sido rolado por ahi en varios grupos jaja, pero aqui se los traigo ordenado por temáticas. En fin, veamos entonces este ultimo libro sobre la Teoría de la Psicología.
 

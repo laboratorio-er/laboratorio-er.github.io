@@ -1,9 +1,12 @@
 ---
-title: "[Por definir] ‼Dato random sobre Emilio Ribes"
+title: "Dato curioso sobre Emilio Ribes"
+tituloOriginal: "[Por definir] ‼Dato random sobre Emilio Ribes"
+tipo: "Por definir"
+seccion: "ribes"
+grupo: "Biografía"
 description: "Sabías que Ribes dice explícitamente que no sabe mucho sobre Kantor (teóricamente hablando) y que en realidad"
 sidebar:
-  order: 15
-  label: "[Por definir] ‼Dato random sobre Emilio Ribes"
+  order: 52
 ---
 Sabías que Ribes dice explícitamente que no sabe mucho sobre Kantor (teóricamente hablando) y que en realidad no ha leído tanto sobre el.
 

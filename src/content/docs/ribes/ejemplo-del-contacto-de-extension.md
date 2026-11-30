@@ -1,9 +1,15 @@
 ---
-title: "Ejemplo del contacto de extensión:"
+title: "Extensión: ejemplo"
+tituloOriginal: "Ejemplo del contacto de extensión:"
+tipo: "Ejemplo"
+serie: "Nivel 3. Contactos funcionales"
+numero: 9
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "> Nótese que no usamos ejemplo con animales porque... no hay."
 sidebar:
-  order: 48
-  label: "Ejemplo del contacto de extensión:"
+  order: 88
 ---
 > Nótese que no usamos ejemplo con animales porque... no hay.
 

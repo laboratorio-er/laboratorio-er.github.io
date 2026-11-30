@@ -1,9 +1,12 @@
 ---
-title: "[Artículo] LA FUNCIÓN LÓGICA DEL MEDIO DE CONTACTO"
+title: "La función lógica del medio de contacto"
+tituloOriginal: "[Artículo] LA FUNCIÓN LÓGICA DEL MEDIO DE CONTACTO"
+tipo: "Artículo"
+seccion: "ribes"
+grupo: "La obra: plan y primer capítulo"
 description: "> Recomendación de artículo"
 sidebar:
-  order: 19
-  label: "[Artículo] LA FUNCIÓN LÓGICA DEL MEDIO DE CONTACTO"
+  order: 60
 ---
 > Recomendación de artículo
 

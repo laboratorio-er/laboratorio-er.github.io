@@ -1,9 +1,12 @@
 ---
-title: "¡Pero antes!"
+title: "¡Pero antes! El ensayo de la Ciencia General"
+tituloOriginal: "¡Pero antes!"
+tipo: "Nota"
+seccion: "roca"
+grupo: "Ciencia general"
 description: "Hace no mucho tiempo (hace 3 años) sacó un ensayo muy genial sobre La Ciencia General, es una reflexión"
 sidebar:
-  order: 12
-  label: "¡Pero antes!"
+  order: 106
 ---
 Hace no mucho tiempo (hace 3 años) sacó un ensayo muy genial sobre La Ciencia General, es una reflexión "metacientífica" y naturalista que busca unificar y organizar el conocimiento general, proponiendo integrar la física, la biología, la psicología y la sociología como las cuatro ciencias básicas que estudian el funcionamiento del mundo y del ser humano.
 

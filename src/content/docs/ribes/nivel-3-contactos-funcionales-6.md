@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+title: "Nivel 3 · Parte 6. Contraste: condicionamiento operante"
+tituloOriginal: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+tipo: "Concepto"
+serie: "Nivel 3. Contactos funcionales"
+numero: 6
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "COEXISTENCIA Y CONTRASTE DE PARADIGMAS"
 sidebar:
-  order: 41
-  label: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES (6)"
+  order: 82
 ---
 ### COEXISTENCIA Y CONTRASTE DE PARADIGMAS
 

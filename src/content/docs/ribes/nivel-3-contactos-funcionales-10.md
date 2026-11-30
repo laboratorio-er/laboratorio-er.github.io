@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+title: "Nivel 3 · Parte 10. Contacto de transformación"
+tituloOriginal: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+tipo: "Concepto"
+serie: "Nivel 3. Contactos funcionales"
+numero: 10
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "CONTACTO DE TRANSFORMACIÓN"
 sidebar:
-  order: 49
-  label: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES (10)"
+  order: 89
 ---
 ### CONTACTO DE TRANSFORMACIÓN
 

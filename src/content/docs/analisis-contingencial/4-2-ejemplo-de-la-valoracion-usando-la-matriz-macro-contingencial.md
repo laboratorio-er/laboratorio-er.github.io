@@ -1,9 +1,15 @@
 ---
-title: "◇ 4.2 EJEMPLO DE LA VALORACIÓN USANDO LA MATRIZ MACRO CONTINGENCIAL ◇"
+title: "Paso 4.2. Ejemplo de la valoración con la matriz macrocontingencial"
+tituloOriginal: "◇ 4.2 EJEMPLO DE LA VALORACIÓN USANDO LA MATRIZ MACRO CONTINGENCIAL ◇"
+tipo: "Ejemplo"
+serie: "Análisis Contingencial"
+numero: 4
+total: 5
+seccion: "analisis-contingencial"
+grupo: "Pasos 1 a 5"
 description: "En el siguiente ejemplo seguiremos usando el caso de violencia intrafamiliar, en este caso vamos a unir los"
 sidebar:
-  order: 22
-  label: "◇ 4.2 EJEMPLO DE LA VALORACIÓN USANDO LA MATRIZ MACRO CONTINGENCIAL ◇"
+  order: 47
 ---
 En el siguiente ejemplo seguiremos usando el caso de violencia intrafamiliar, en este caso vamos a unir los últimos dos temas, que vendría siendo la ubicación de los conflictos y y el elemento de la disposición de la historia de aprendizaje de la usuaria.
 

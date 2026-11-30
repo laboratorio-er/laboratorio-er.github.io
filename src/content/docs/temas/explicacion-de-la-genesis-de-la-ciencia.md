@@ -1,9 +1,18 @@
 ---
-title: "[Comentario Admin] EXPLICACIÓN DE LA GENESIS DE LA CIENCIA."
+title: "Génesis de la ciencia (nivel 1: fundamentos)"
+tituloOriginal: "[Comentario Admin] EXPLICACIÓN DE LA GENESIS DE LA CIENCIA."
+tipo: "Comentario"
+serie: "Génesis de la ciencia"
+numero: 1
+total: 3
+seccion: "temas"
+grupo: "Filosofía y ciencia"
+cover: "../../../assets/portadas/genesis-de-la-ciencia.jpg"
+coverAlt: "Infografía «Génesis de la ciencia»: fundamentos, marcos y práctica."
+coverEnCuerpo: true
 description: "1⃣ NIVEL 1: FUNDAMENTOS FILOSOFICOS"
 sidebar:
-  order: 21
-  label: "[Comentario Admin] EXPLICACIÓN DE LA GENESIS DE LA CIENCIA."
+  order: 24
 ---
 ![Infografía «Génesis de la ciencia»: fundamentos, marcos y práctica.](../../../assets/portadas/genesis-de-la-ciencia.jpg)
 

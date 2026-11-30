@@ -1,9 +1,15 @@
 ---
-title: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+title: "Nivel 3 · Parte 4. Contraste: condicionamiento clásico"
+tituloOriginal: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES"
+tipo: "Concepto"
+serie: "Nivel 3. Contactos funcionales"
+numero: 4
+total: 11
+seccion: "ribes"
+grupo: "Nivel 3. Contactos funcionales"
 description: "COEXISTENCIA Y CONTRASTE DE PARADIGMAS"
 sidebar:
-  order: 36
-  label: "[Concepto] NIVEL 3. CONTACTOS FUNCIONALES (4)"
+  order: 77
 ---
 ### COEXISTENCIA Y CONTRASTE DE PARADIGMAS
 

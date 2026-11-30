@@ -1,9 +1,12 @@
 ---
-title: "[Concepto] FUNCION DE ESTIMULO Y FUNCION DE RESPUESTA"
+title: "Función de estímulo y función de respuesta"
+tituloOriginal: "[Concepto] FUNCION DE ESTIMULO Y FUNCION DE RESPUESTA"
+tipo: "Concepto"
+seccion: "kantor"
+grupo: "Conceptos del campo interconductual"
 description: "E↔R"
 sidebar:
-  order: 13
-  label: "[Concepto] FUNCION DE ESTIMULO Y FUNCION DE RESPUESTA"
+  order: 5
 ---
 E↔R
 

@@ -1,9 +1,12 @@
 ---
-title: "[Comentario Admin] ¿COMO SE APLICA EL INTERCONDUCTISMO?"
+title: "¿Cómo se aplica el interconductismo?"
+tituloOriginal: "[Comentario Admin] ¿COMO SE APLICA EL INTERCONDUCTISMO?"
+tipo: "Comentario"
+seccion: "temas"
+grupo: "Aplicaciones"
 description: "El interconductismo es una metateoría, no busca explicar un fenómeno en concreto sino que examina los"
 sidebar:
-  order: 17
-  label: "[Comentario Admin] ¿COMO SE APLICA EL INTERCONDUCTISMO?"
+  order: 28
 ---
 El interconductismo es una **metateoría**, no busca explicar un fenómeno en concreto sino que examina los principios, supuestos y estructuras teóricas dentro de una disciplina.
 
